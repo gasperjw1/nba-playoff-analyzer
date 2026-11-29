@@ -128,7 +128,7 @@ Each item says what it asks, the data, what must be pre-registered, and what "do
   morning-1 is read at its own retire point (300 games, t ≥ 2 at season end).
 
 ### R2. Do big line moves overreact? (`move-1`, the best untested lead)
-**Status:** pre-registered 2026-11-26 in `LINE_MOVE_RESEARCH.md` (commit d2d5ea8); code `research-line-move.js` (7e69475), dry run only, not yet scored.
+**Status:** pre-registered 2026-11-26 in `LINE_MOVE_RESEARCH.md` (commit d2d5ea8); code `research-line-move.js` (7e69475). **Scored 2026-11-29: FAIL, closed.** The close was right or under-moved in both sets (k 1.21 in A and B; z +1.18 and +0.70); fading 8+ moves returned −12.9% on 2023-26. Results appended to `LINE_MOVE_RESEARCH.md`.
 
 **Re-check (2026-11-26):**
 - The maths was tested on simulated games: a right close gives k 0.99, a right open k 0.03, a half-real move k 0.49, and an under-move k 1.46. Swapping home and away gives identical numbers, and the betting returns check by hand.
@@ -209,7 +209,7 @@ play-by-play stages 0–4). This list ranks them alongside the market-structure 
 |---|---|---|---|---|
 | 1 | **B1 "live by the three":** game-specific variance | Books turn a spread into a moneyline with one fixed spread of outcomes, and so does our engine (12.5). In high-variance games (many threes, slow pace) the underdog's moneyline would be too long. It needs no better forecast of the margin, only of its spread. | box scores and closes, 2015-26 | not run; highest prior in the plan |
 | 2 | **Sharp book leads DraftKings and FanDuel** | DraftKings and FanDuel shade toward recreational money. Pinnacle prices for sharp bettors and moves first, so a gap between them is information DraftKings and FanDuel haven't priced yet. | odds-2 already pulls Pinnacle at no extra credit, but `.odds/odds-ledger.json` has Pinnacle on only 7 games (pulls stopped after Nov 18) | **built as shop-2** (SHOP2_SPEC.md, frozen 30178a2): the backfill (108 bets) shows the better of FanDuel and DraftKings lifts EV by 0.65 pts a bet; FanDuel and DraftKings almost never beat Pinnacle by 1%+ (1 side in 16 nights); live from Nov 27, needs the hour-before `--odds` pulls |
-| 3 | **move-1:** overreaction to big moves | Recreational money piles onto news | registered | ready to score |
+| 3 | **move-1:** overreaction to big moves | Recreational money piles onto news | registered | **scored 11-29: FAIL** (k 1.21 both sets; the close under-moves if anything); closed |
 | 4 | **Questionable players: who actually plays** | The open has to price the uncertainty. Predicting the resolution (player history, reason, back-to-back, team habits) beats it only before the news is out. | 579 cached report snapshots | R3; needs timestamped prices (R1) |
 | 5 | **B3 return ramp,** star-specific, first 3 games back | Minutes limits | box scores | prior lowered: returns and arrivals were priced right at team level (0.99 ± 0.16, `INJURY_PIECE_RESEARCH.md`) |
 | 6 | **B2 bench depth** behind b2b-1 | Extends the only pass | box scores | queued |
