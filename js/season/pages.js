@@ -75,6 +75,12 @@ function renderTodayTab() {
   const { rows, recorded } = seasonTodayRows(s);
   const p3 = pitch3Tonight(rows, s.date);
   const trustRec = typeof seasonTrustRecord === 'function' ? seasonTrustRecord(loadSeasonLedger()) : {};
+  const p4 = typeof pitch4Tonight === 'function' ? pitch4Tonight(rows, s.date) : { calls: [], shadow: [] };
+  const upsets = `<div class="pg-ticket pg-main"><div class="pg-ticket-h"><b>Model upsets</b> <span class="res-tag replay">pitch-4</span> <span class="muted">our model makes the underdog the favourite by 8+ points</span></div>
+    ${p4.calls.length ? `<ul class="pg-legs">${p4.calls.map(c => `<li><b>${c.team} to win ${_pgOdds(c.odds)}</b> ${c.avoid ? '<span class="pg-warn">AVOID-flagged: bet and tracked anyway</span>' : c.rule ? seasonRuleNote(c.rule, trustRec) : ''}
+      <span class="muted">${c.matchup} · ours ${_pgPct(c.pModel)} · market ${_pgPct(c.pMarket)} · gap ${(c.gap * 100).toFixed(0)} pts</span></li>`).join('')}</ul>`
+      : '<div class="muted">No upset call tonight — most nights have none.</div>'}
+    <div class="muted pg-small">$25 straight on each, at the recorded price. Tracked from Nov 29 and read at 100 calls; 11 past seasons of the engine's ratings alone showed no edge, so this tests the injury-aware live model. ${p4.shadow.length ? `2025-26-ratings shadow: ${p4.shadow.map(c => c.team).join(', ')}.` : ''}</div></div>`;
   const floor = pitch.tickets.find(t => t.recipe === 'floor'), edge = pitch.tickets.find(t => t.recipe === 'edge');
   const straights = p3.legs.length ? `<div class="pg-ticket"><div class="pg-ticket-h"><b>Single picks</b> <span class="muted">model 5+ points off the market (pitch-3)</span></div><ul class="pg-legs">${p3.legs.map(l => {
     const r = rows.find(x => String(x.id) === String(l.gameId));
@@ -93,13 +99,16 @@ function renderTodayTab() {
   return `<div class="ledger pg">
     <div class="pg-head"><h2>Today's bets — ${_pgDay(s.date)}</h2>
       <p class="muted">${p1 ? `Recorded ${p1.recordedAt ? seasonFmtTime(p1.recordedAt) : ''} by the daily run.` : '<span class="warn">Preview from the current slate — the daily run hasn\'t recorded tonight yet.</span>'}${stale ? ` <span class="warn">This slate is ${_pgDay(s.date)}, not today — run your daily routine.</span>` : ''}
-      From the frozen pitch rules; no proven edge, never a stake size. Before placing anything, run the hour-before odds pull: it checks each leg against Pinnacle's fair price and names the better of FanDuel and DraftKings.</p></div>
-    <div class="pg-tickets">
-      ${_pgTicket('Floor ticket', floor, 'Three props at the model\'s 90% line. Calibrated so far; FanDuel rarely offers these exact lines, so price it at your book.')}
+      From the frozen rules; no proven edge, never a stake size. Before placing anything, run the hour-before odds pull: it checks prices against Pinnacle's fair line and names the better of FanDuel and DraftKings.</p></div>
+    <div class="pg-tickets">${upsets}</div>
+    <details class="pg-details"><summary>Older tickets, still recorded for their own records (pitch-1, pitch-2, pitch-3)</summary>
+      <p class="muted pg-small">Kept running so their records stay complete; no longer the main bets. Player props are left to the ball-knower work.</p>
+      <div class="pg-tickets">
+      ${_pgTicket('Floor ticket', floor, 'Three props at the model\'s 90% line. Calibrated so far; FanDuel rarely offers these exact lines.')}
       ${_pgTicket('Favourites ticket', fav, fav && fav.label === 'safe' ? 'All three legs 75%+ by the market. It still pays the book\'s margin on every leg.' : 'Not all three legs reach 75% by the market.')}
       ${edge && edge.status === 'pitched' ? _pgTicket('Edge ticket', edge, 'Moneylines 8+ points off the market — an experiment; no edge against the closing line so far.') : ''}
       ${straights}
-    </div>
+      </div></details>
     <h3>Every game</h3>
     <div style="overflow-x:auto"><table class="parlay-legs"><tr><th>Game</th><th>Market favourite</th><th class="num">Market</th><th class="num">Our model${recorded ? '' : ' <span class="muted">(preview)</span>'}</th><th>Notes</th></tr>${games}</table></div>
     <p class="muted pg-small">Market = DraftKings' no-vig chance. Our model uses the official injury report when the daily run recorded it (the feed-only number shows beside it when they differ). Season so far, our model is level with the closing line, not ahead of it — see Models vs market.</p>
@@ -150,6 +159,9 @@ function renderProfitTab() {
     <div class="pg-hero"><div class="pg-hero-t">$${S.stake} on every parlay and leg since ${_pgDay(S.firstNight)}</div>
       <div class="pg-hero-v">${_pgMoney(A.profit)}</div>
       <div class="pg-hero-s">${A.won} of ${A.n} bets won · $${A.staked} staked · ROI ${_pgRoi(A.roi)} · ${L.nights} recorded nights</div></div>
+    ${typeof seasonPitch4Summary === 'function' ? (() => { const p4 = seasonPitch4Summary(rows), P = p4.all, P4 = SEASON_PITCH4_SPEC;
+      return `<div class="scorecard"><div class="score-tile"><div class="t">Model upsets — pitch-4, from ${_pgDay(P4.firstNight)}</div><div class="v">${P.n ? _pgMoney(P.profit) : '—'}</div>
+        <div class="s">${P.n ? `${P.won} of ${P.n} won vs ${P.expected} expected (z ${P.z}) · $${P.staked} staked` : 'no graded calls yet'}${P.open ? ` · ${P.open} open` : ''} · ${p4.read}. The main bet from Nov 29; the older tickets below keep their own record.</div></div></div>`; })() : ''}
     ${_pgRunningChart(sum.perNight)}
     <div class="pg-note"><b>Read this before the number.</b> At the prices we took, the market's own chances expected ${_pgMoney(A.expected)}${expPct != null ? ` (${_pgRoi(expPct)})` : ''} on these bets, and the price check against Pinnacle's sharper line (shop-2, Nov 8–18) put the same bets about 4% below fair.${luckLine}</div>
     <div style="overflow-x:auto"><table class="parlay-legs"><tr><th>Recorded nights</th><th class="num">Won</th><th class="num">Staked</th><th class="num">Profit</th><th class="num">ROI</th></tr>

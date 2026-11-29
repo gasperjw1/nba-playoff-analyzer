@@ -40,6 +40,7 @@ function loadCtx(withSnapshot, withUi) {
   load('js/season/pitch3.js');
   load('js/season/b2b.js');
   load('js/season/morning.js');
+  load('js/season/pitch4.js');
   load('js/season/all25.js');
   load('js/season/scoreboard.js');
   if (withUi) {
@@ -2006,6 +2007,45 @@ console.log('TEST 41: main pages and the models-vs-market scoreboard (pages.js, 
   c.seasonState.slate = c.SEASON_SLATE_SNAPSHOT;
   const today = c.renderTodayTab();
   assert(today.includes("Today's bets"), 'Today page renders (tickets, or the not-loaded-yet note for an old slate)');
+}
+
+console.log('TEST 42: model upset calls (pitch4.js, spec pitch-4)');
+{
+  const c = loadCtx(false, true);
+  const S = c.SEASON_PITCH4_SPEC;
+  assert(S.version === 'pitch-4' && S.firstNight === '2026-11-29' && S.minGap === 0.08 && S.stake === 25 && S.readAt === 100 && S.extendTo === 200, 'spec constants');
+  const row = (id, o) => ({ id, date: '2026-11-29', home: 'H' + id, away: 'A' + id, mlHome: 130, mlAway: -150, ...o });
+  const rows = [
+    row('a', { pMarket: 0.42, pOursReport: 0.55, pOurs: 0.50, result: { homeScore: 100, awayScore: 90 } }),                  // home dog, report 55% vs 42%: call, won
+    row('b', { pMarket: 0.45, pOurs: 0.52, result: { homeScore: 100, awayScore: 90 } }),                                     // gap 7: no call
+    row('c', { pMarket: 0.70, pOurs: 0.40, mlHome: -280, mlAway: 240, trust: { rule: 'AVOID', side: 'away' }, result: { homeScore: 110, awayScore: 100 } }),  // away dog 60% vs 30%: AVOID call, lost
+    row('d', { pMarket: 0.40, pOursReport: 0.48, pOurs: 0.60, pOursClean: 0.55, result: { homeScore: 90, awayScore: 100 } }),  // report under 50%: no call; shadow calls home
+    { ...row('e', { pMarket: 0.40, pOurs: 0.60, result: { homeScore: 100, awayScore: 90 } }), date: '2026-11-28' },           // before firstNight
+    row('f', { pMarket: 0.40, pOurs: 0.60 }),                                                                                // call, still open
+  ];
+  const ca = c.pitch4Call(rows[0]);
+  assert(ca && ca.team === 'Ha' && ca.side === 'home' && ca.odds === 130 && Math.abs(ca.gap - 0.13) < 1e-9 && ca.hit === true, 'the report model (55%) makes the 42% home underdog the favourite by 13 points');
+  assert(c.pitch4Call(rows[1]) === null, 'a 7-point gap is not a call');
+  const cc = c.pitch4Call(rows[2]);
+  assert(cc && cc.side === 'away' && cc.avoid && Math.abs(cc.gap - 0.30) < 1e-9 && cc.hit === false, 'AVOID-flagged calls are kept and tagged');
+  assert(c.pitch4Call(rows[3]) === null && c.pitch4Call(rows[3], r => r.pOursClean).team === 'Hd', 'the primary uses the report model; the shadow uses 2025-26 ratings');
+  const s = c.seasonPitch4Summary(rows), A = s.all;
+  assert(A.n === 2 && A.open === 1 && A.won === 1 && Math.abs(A.expected - 0.72) < 1e-9 && Math.abs(A.profit - (32.5 - 25)) < 1e-9, 'record from Nov 29: 1 of 2 graded (+$32.50 − $25), one open, Nov 28 left out');
+  assert(s.avoid.n === 1 && s.avoid.won === 0 && s.clean.n === 1 && s.clean.won === 1 && s.shadow.n === 1 && s.shadow.won === 0, 'AVOID split and shadow kept apart');
+  assert(s.read === '2 of 100 graded calls', 'read waits for 100 calls');
+  const many = Array.from({ length: 100 }, (_, i) => row('m' + i, { pMarket: 0.40, pOurs: 0.65, result: i < 80 ? { homeScore: 100, awayScore: 90 } : { homeScore: 90, awayScore: 100 } }));
+  assert(c.seasonPitch4Summary(many).read.startsWith('KEEP'), '80 of 100 at 40% expected: keep');
+  const few = many.map((r, i) => ({ ...r, result: i < 30 ? { homeScore: 100, awayScore: 90 } : { homeScore: 90, awayScore: 100 } }));
+  assert(c.seasonPitch4Summary(few).read.startsWith('RETIRE'), '30 of 100 at 40% expected: retire');
+  assert(c.pitch4Tonight(rows, '2026-11-29').calls.length === 3, 'tonight lists every call, graded or not');
+  // The Today page with calls on the night (one AVOID-flagged, one with another rule) renders the card.
+  const slate = { date: '2026-11-29', games: [], teams: {}, league: { ortg: 112, pace: 100, derived: true } };
+  c.seasonState.slate = slate; c.seasonTodayIso = () => '2026-11-29'; c.SEASON_PITCH_LEDGER = [{ date: '2026-11-29', tickets: [{ recipe: 'floor', status: 'no ticket', reason: 'x', legs: [] }, { recipe: 'edge', status: 'no ticket', reason: 'x', legs: [] }] }];
+  c.SEASON_PITCH2_LEDGER = [{ date: '2026-11-29', ticket: { status: 'no ticket', reason: 'x', legs: [] } }];
+  c.loadSeasonLedger = () => rows.map(r => (r.id === 'f' ? { ...r, trust: { rule: 'R2', side: 'home' } } : r));
+  slate.games = [{ id: 'a' }];   // non-empty so the page renders; rows come from the ledger
+  const html = c.renderTodayTab();
+  assert(html.includes('Model upsets') && html.includes('Ha to win +130') && html.includes('AVOID-flagged: bet and tracked anyway') && html.includes('Roster changes rule'), 'Today shows the night\'s upset calls with their AVOID and rule tags');
 }
 
 console.log(`\n${passed} passed, ${failed} failed`);

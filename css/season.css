@@ -183,6 +183,7 @@ button.res-cal-day:hover { border-color:var(--accent); }
 .pg-tickets { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:12px; margin-bottom:18px; }
 .pg-ticket { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px 14px; }
 .pg-ticket-h { margin-bottom:6px; }
+.pg-ticket.pg-main { border-color:var(--accent); }
 .pg-legs { margin:0; padding-left:18px; }
 .pg-legs li { margin:4px 0; }
 .pg-legs li .muted { display:block; font-size:11px; }

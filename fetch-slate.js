@@ -89,6 +89,7 @@ function loadSeasonContext() {
   load('js/season/flat.js');
   load('js/season/fade.js');
   load('js/season/pitch3.js');
+  load('js/season/pitch4.js');
   load('js/season/b2b.js');
   load('js/season/morning.js');
   load('js/season/odds.js');
@@ -314,6 +315,9 @@ async function main() {
     // pitch-3: moneylines 5+ points over DraftKings' no-vig price, from the rows just recorded, as straights and a pair.
     const p3 = ctx.pitch3Tonight(existing, slate.date), p3leg = (l) => `${l.team} ${l.odds > 0 ? '+' : ''}${l.odds} (${pct(l.pModel)} vs ${pct(l.pMarket)}, ${l.tier})`;
     console.log(`Pitch edge straights (pitch-3, 5+ pp over DK no-vig): ${p3.legs.length ? p3.legs.map(p3leg).join(' · ') : 'none'}${p3.pair ? ` · pair ${p3.pair.legs.map(l => l.team).join(' + ')} ${p3.pair.odds > 0 ? '+' : ''}${p3.pair.odds} (${pct(p3.pair.pModel)} vs ${pct(p3.pair.pMarket)})` : ''}`);
+    // pitch-4 (PITCH4_SPEC.md): the model's upset calls 8+ points off the market, $25 straight each.
+    const p4 = ctx.pitch4Tonight(existing, slate.date), p4c = (c) => `${c.team} ${c.odds > 0 ? '+' : ''}${c.odds} (ours ${pct(c.pModel)} vs ${pct(c.pMarket)}${c.avoid ? ', AVOID-flagged' : c.rule ? ', rule ' + c.rule : ''})`;
+    console.log(`Pitch model upsets (pitch-4, 8+ pp, underdog the model favours): ${p4.calls.length ? p4.calls.map(p4c).join(' · ') : 'none'}${p4.shadow.length ? ` · shadow (2025-26 ratings): ${p4.shadow.map(c => c.team).join(', ')}` : ''}`);
     // FanDuel's alternate PRA ladder for every game still to tip (odds-1 ladder pull, ODDS_SPEC.md): once per
     // game, 1 credit each, with the model as just recorded. Never blocks the record.
     if (!process.env.ODDS_API_KEY) console.log('Odds ladders: skipped (ODDS_API_KEY not set)');
@@ -581,6 +585,12 @@ async function settle(ctx) {
     console.log(`  shop-2 from ${ctx.SEASON_SHOP2_SPEC.firstNight}: ${s2.checked} of ${s2.graded} graded bets checked` +
       `${s2.checked ? ` · recorded ${ev(s2.recorded.roi)} · tracker price ${ev(s2.tracker.roi)} · with skips ${ev(s2.withSkips.roi)} on ${s2.withSkips.n} (skipped ${s2.skipped.n}, ${s2.skipped.won} won) · mean EV ${ev(s2.ev.tracker)}` : ''}` +
       `${s2.picks.n ? ` · tracker picks ${s2.picks.won}/${s2.picks.n} ${s2.picks.units >= 0 ? '+' : ''}${s2.picks.units}u` : ''} · ${s2.read}`);
+  }
+  // pitch-4 (PITCH4_SPEC.md): the model's upset calls, judged from 2026-11-29, read at 100 calls.
+  {
+    const p4 = ctx.seasonPitch4Summary(rows), A = p4.all, usd = (x) => `${x >= 0 ? '+' : '-'}$${Math.abs(x).toFixed(2)}`;
+    console.log(`  pitch-4 model upsets from ${ctx.SEASON_PITCH4_SPEC.firstNight}: ${A.n ? `${A.won}/${A.n} vs ${A.expected} expected (z ${A.z}) · ${usd(A.profit)} on $${A.staked}` : 'no graded calls yet'}` +
+      `${A.open ? ` · ${A.open} open` : ''}${p4.avoid.n ? ` · AVOID-flagged ${p4.avoid.won}/${p4.avoid.n}` : ''}${p4.shadow.n ? ` · shadow ${p4.shadow.won}/${p4.shadow.n}` : ''} · ${p4.read}`);
   }
   // all25-1 (ALL25_SPEC.md): $25 on every parlay and leg pitched since 2026-11-08, at the recorded prices.
   {
