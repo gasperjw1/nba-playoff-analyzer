@@ -2018,6 +2018,19 @@ console.log('TEST 41: main pages and the models-vs-market scoreboard (pages.js, 
   const profit = c.renderProfitTab();
   assert(profit.includes('on every parlay and leg since') && profit.includes('Read this before the number') && profit.includes('+$16.67'), 'Profit page renders the total (−150 win = +$16.67) with the expectation note');
   assert(!profit.includes('Backfilled nights —'), 'no backfill section without backfilled nights');
+  // Every bet, day by day: the parlay (−150, won +$16.67) and its −300 leg (won +$8.33) listed under their night.
+  assert(profit.includes('Every bet, day by day') && profit.includes('Favourites parlay') && profit.includes('H to win') && profit.includes('Leg · Favourites')
+    && profit.includes('+$8.33') && profit.includes('class="pg-res won"') && (profit.match(/<details class="pg-day"/g) || []).length === 1 && !profit.includes('undefined'),
+    'day-by-day list shows each bet with its ticket, price, result and profit');
+  // An open night lists its bets as open and the night as pending; an unpriced floor parlay shows no dollars.
+  {
+    const keep = c.SEASON_PITCH_LEDGER;
+    c.SEASON_PITCH_LEDGER = [{ date: '2026-11-12', tickets: [{ recipe: 'floor', status: 'pitched', result: null, legs: [{ type: 'prop', player: '9', name: 'P Nine', stat: 'pra', line: 20.5, p: 0.9 }] }] }];
+    const po = c.renderProfitTab();
+    assert(po.includes('P Nine PRA over 20.5') && po.includes('Floor parlay') && po.includes('not priced') && po.includes('class="pg-res open"') && po.includes('pending'),
+      'open night: bets marked open, floor parlay unpriced, night pending');
+    c.SEASON_PITCH_LEDGER = keep;
+  }
   // A backfilled night: a +120 ticket won (+$30) and its −110 leg won (+$22.73) → +$52.73 apart; combined with the recorded +$16.67 + leg.
   c.SEASON_BACKFILL = { nights: [{ date: '2026-11-21', pitch1: [], pitch3: { legs: [], pair: null },
     pitch2: { status: 'pitched', price: 120, legs: [{ type: 'ml', game: 'b1', side: 'home', team: 'B', odds: -110, pNoVig: 0.5, result: { outcome: 'hit' } }], result: { outcome: 'win' } } }] };

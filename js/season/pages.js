@@ -170,10 +170,46 @@ function renderProfitTab() {
       ${flat && flat.n ? ` Benchmark — $${S.stake} on every favourite (flat-1): ${flat.won}/${flat.n}, ${_pgMoney(flat.profit)} on $${flat.staked}.` : ''}
       ${B.nights ? ' The backfilled nights have their own section below.' : ''}
       A leg on two tickets counts once. Spec ${S.version}; never a stake size.</p>
-    <details class="pg-details"><summary>Night by night</summary>
+    ${_pgBetsByDay(sum, rows)}
+    <details class="pg-details"><summary>Night by night (counts only)</summary>
       <div style="overflow-x:auto"><table class="parlay-legs"><tr><th>Night</th><th class="num">Parlays won</th><th class="num">Legs won</th><th class="num">Night</th><th class="num">Running</th></tr>${nights}</table></div></details>
     ${B.nights ? _pgBackfillSection(sum, row, by) : ''}
   </div>`;
+}
+
+// Every bet, day by day, newest first: what the $25 went on, at what price, and what came back.
+// The same bets and dollars as the totals above (all25-1); pitch-4's upset calls are listed under
+// their day with their own record, since the tile above counts them apart. Display only.
+const _PG_TICKET = { floor: 'Floor parlay', edge: 'Edge parlay', favourites: 'Favourites parlay', 'pitch-3 pair': 'pitch-3 pair', 'pitch-3': 'Single pick' };
+function _pgBetRow(b, ticket) {
+  const S = SEASON_ALL25_SPEC, priced = b.odds != null && _flatMl(b.odds);
+  const what = b.kind === 'parlay' ? b.label : b.odds != null ? `${b.label.split(' ')[0]} to win` : b.label;
+  const res = b.void ? '<span class="pg-res">Void</span>' : b.hit == null ? '<span class="pg-res open">Open</span>' : b.hit ? '<span class="pg-res won">Won</span>' : '<span class="pg-res lost">Lost</span>';
+  const profit = !priced ? '<span class="muted">not priced</span>' : b.void ? _pgMoney(0) : b.hit == null ? '—' : _pgMoney(+flatProfit(b.odds, b.hit, S.stake).toFixed(2));
+  return `<tr><td>${what}</td><td class="muted">${ticket}</td><td class="num">${priced ? _pgOdds(b.odds) : '—'}</td><td class="num">${priced ? '$' + S.stake : '—'}</td><td>${res}</td><td class="num">${profit}</td></tr>`;
+}
+function _pgBetsByDay(sum, rows) {
+  const S = SEASON_ALL25_SPEC, per = new Map(sum.perNight.map(n => [n.date + '|' + n.source, n]));
+  const p4 = typeof pitch4Tonight === 'function' && typeof SEASON_PITCH4_SPEC !== 'undefined' ? SEASON_PITCH4_SPEC : null;
+  const days = sum.nights.slice().sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  if (!days.length) return '';
+  const html = days.map((n, i) => {
+    const t = per.get(n.date + '|' + n.source), bets = n.parlays.concat(n.legs), priced = bets.filter(b => b.odds != null && _flatMl(b.odds) && !b.void);
+    const open = bets.filter(b => b.hit == null && !b.void).length, staked = priced.length * S.stake;
+    const calls = p4 && n.source === 'live' && n.date >= p4.firstNight ? pitch4Tonight(rows, n.date).calls : [];
+    const head = `<span class="pg-day-d">${_pgDay(n.date)}</span>${n.source === 'backfill' ? '<span class="res-tag replay">backfilled</span>' : ''}
+      <span class="pg-day-s">${bets.length ? `${bets.length} bet${bets.length === 1 ? '' : 's'} · $${staked} staked${open ? ` · ${open} open` : ''}` : 'no tickets'}</span>
+      <span class="pg-day-p">${t && (t.parlays.n || t.legs.n) ? _pgMoney(t.profit) : open ? '<span class="muted">pending</span>' : '—'}</span>`;
+    const p4Rows = calls.map(c => _pgBetRow({ kind: 'leg', label: c.team, odds: c.odds, hit: c.hit, void: false }, `Model upset${c.avoid ? ' · AVOID' : ''}`)).join('');
+    return `<details class="pg-day"${i === 0 ? ' open' : ''}><summary>${head}</summary>
+      <div style="overflow-x:auto"><table class="parlay-legs pg-bets"><tr><th>Bet</th><th>Ticket</th><th class="num">Odds</th><th class="num">Stake</th><th>Result</th><th class="num">Profit</th></tr>
+      ${bets.map(b => _pgBetRow(b, _PG_TICKET[b.recipe] ? (b.kind === 'leg' && b.recipe !== 'pitch-3' ? `Leg · ${_PG_TICKET[b.recipe].replace(' parlay', '')}` : _PG_TICKET[b.recipe]) : b.recipe)).join('') || '<tr><td colspan="6" class="muted">No tickets this night.</td></tr>'}
+      ${p4Rows ? `<tr><td colspan="6" class="pg-bets-sub">Model upsets (pitch-4) — counted in their own tile above, not in this night's total</td></tr>${p4Rows}` : ''}
+      </table></div></details>`;
+  }).join('');
+  return `<h3>Every bet, day by day</h3>
+    <p class="muted pg-small">$${S.stake} on each priced bet at the price recorded before tip. The night's figure is the profit on that night's settled bets; floor parlays and prop legs had no price, so they show won or lost but no dollars. A leg on two tickets is listed once.</p>
+    ${html}`;
 }
 
 // The nights the daily run missed, rebuilt afterwards by the same frozen rules (season-backfill.js):
