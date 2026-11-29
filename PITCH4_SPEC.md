@@ -63,3 +63,17 @@ no rows), so it isn't part of this spec.
 - **In between:** keep logging to 200.
 
 **Nothing is recommended before the read.**
+
+---
+
+## Erratum (2026-11-29, appended after the freeze; the rule is unchanged)
+
+The first table's live row was incomplete.
+- **Since Nov 18, the recorded nights are 3 of 3:** Philadelphia (Nov 18), Memphis and New Orleans (Nov 27). Chicago (Nov 28) came from the rebuilt night, which was never recorded.
+- **The rule applied to every recorded night this season:** 6 of 11, against 4.7 expected; +$46.10 at the recorded prices (+16.8%).
+  - Nov 4–7: 1 of 6 (Washington, Cleveland twice, Memphis and Portland lost; Brooklyn won).
+  - Since: 5 of 5.
+  - AVOID-flagged calls: 2 of 3.
+  - The 2025-26-ratings shadow: 2 of 3.
+
+These are seen data, like the rest of the table. The judged record starts on 2026-11-29.
