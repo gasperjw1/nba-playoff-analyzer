@@ -785,5 +785,57 @@ const SEASON_USER_BETS = [
    "legsHit": 3,
    "settledAt": "2026-11-13T17:42:45.657Z"
   }
+ },
+ {
+  "id": "season-2026-11-29-001",
+  "date": "2026-11-29",
+  "loggedAt": "2026-11-29T20:55:32.000Z",
+  "type": "parlay",
+  "stake": null,
+  "americanOdds": 311,
+  "oddsSource": "DraftKings prices at our 1:35 PM ET record (FanDuel prices the user took not yet given; FanDuel had MEM +164 at 3:38 PM ET); dkClose filled at settle",
+  "note": "MEM was also bet straight",
+  "legs": [
+   {
+    "gameId": "401910051",
+    "team": "MEM",
+    "opponent": "LAL",
+    "side": "home",
+    "market": "moneyline",
+    "odds": 160,
+    "dkClose": null,
+    "pOurs": 0.5383,
+    "pMarket": 0.3695,
+    "hit": null,
+    "final": null
+   },
+   {
+    "gameId": "401910058",
+    "team": "POR",
+    "opponent": "NO",
+    "side": "home",
+    "market": "moneyline",
+    "odds": -423,
+    "dkClose": null,
+    "pOurs": 0.8226,
+    "pMarket": 0.7869,
+    "hit": null,
+    "final": null
+   },
+   {
+    "gameId": "401910060",
+    "team": "MIN",
+    "opponent": "SAC",
+    "side": "away",
+    "market": "moneyline",
+    "odds": -359,
+    "dkClose": null,
+    "pOurs": 0.7998,
+    "pMarket": 0.7512,
+    "hit": null,
+    "final": null
+   }
+  ],
+  "result": null
  }
 ];
