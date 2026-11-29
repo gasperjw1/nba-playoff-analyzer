@@ -50,6 +50,7 @@ function renderSeasonApp() {
   switch (seasonState.tab) {
     case 'profit': main.innerHTML = renderProfitTab(); break;
     case 'models': main.innerHTML = renderModelsTab(); break;
+    case 'ball': main.innerHTML = renderBallTab(); break;
     case 'tonight': main.innerHTML = sub + renderTonight(); break;
     case 'results': main.innerHTML = sub + renderResultsTab(); break;
     case 'lab': main.innerHTML = sub + renderLab(); break;
@@ -106,8 +107,8 @@ function renderSeasonStatus() {
     <span>League avg ORtg <b>${s.league.ortg.toFixed(1)}</b> pace <b>${s.league.pace.toFixed(1)}</b>${s.league.derived ? '' : ' <span class="muted">(fallback)</span>'}</span>`;
 }
 
-// The three main views plus Research, which holds every older tab (SEASON_TABS) as a sub-tab.
-const SEASON_MAIN_TABS = [['today', 'Today'], ['profit', 'Profit'], ['models', 'Models vs market'], ['research', 'Research']];
+// The main views plus Research, which holds every older tab (SEASON_TABS) as a sub-tab.
+const SEASON_MAIN_TABS = [['today', 'Today'], ['profit', 'Profit'], ['models', 'Models vs market'], ['ball', 'Ball knower'], ['research', 'Research']];
 const SEASON_TABS = [['tonight', 'Game cards'], ['results', 'Results by Day'], ['lab', 'Matchup Lab'], ['parlay', 'Parlay'], ['pitch', 'Pitch'], ['ledger', 'Ledger & Scoring'], ['data', 'Data']];
 
 function renderSeasonTabs() {

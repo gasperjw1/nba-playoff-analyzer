@@ -43,6 +43,8 @@ function loadCtx(withSnapshot, withUi) {
   load('js/season/pitch4.js');
   load('js/season/all25.js');
   load('js/season/scoreboard.js');
+  load('js/season/data/ball-knower.js');
+  load('js/season/ball.js');
   if (withUi) {
     const el = () => ({ style: {}, innerHTML: '', value: '', textContent: '', className: '', appendChild: () => {}, querySelector: () => null, querySelectorAll: () => [], classList: { add() {}, remove() {} } });
     ctx.document = { getElementById: el, createElement: el, querySelector: () => null, querySelectorAll: () => [] };
@@ -1968,8 +1970,28 @@ console.log('TEST 40: $25 on every parlay and leg (all25.js, spec all25-1)');
 console.log('TEST 41: main pages and the models-vs-market scoreboard (pages.js, scoreboard.js)');
 {
   const c = loadCtx(true, true);
-  // Navigation: four main tabs; every older tab lives under Research and old links still open it.
-  assert(c.SEASON_MAIN_TABS.map(t => t[0]).join() === 'today,profit,models,research' && c.seasonState.tab === 'today', 'four main tabs; Today is the landing page');
+  // Navigation: five main tabs; every older tab lives under Research and old links still open it.
+  assert(c.SEASON_MAIN_TABS.map(t => t[0]).join() === 'today,profit,models,ball,research' && c.seasonState.tab === 'today', 'five main tabs; Today is the landing page');
+  // Ball knower: the live record counts only live nights' graded calls; retro nights and voids never count; the tab renders every night.
+  {
+    const cols = [
+      { date: '2026-01-02', kind: 'live', title: 'A', written: '', pricesAt: '', read: [], notes: [], review: [], userBets: [],
+        parlay: { named: true, legs: ['x', 'y'], why: 'w', outcome: 'miss', result: '' },
+        games: [{ matchup: 'A at B', line: 'B -3', calls: [
+          { id: '1', type: 'game', call: 'A +3', conf: 'lean', why: '', result: '', outcome: 'hit' },
+          { id: '2', type: 'player', call: 'P 20+', conf: 'like', why: '', result: '', outcome: 'miss' },
+          { id: '3', type: 'player', call: 'Q 10+', conf: 'like', why: '', result: '', outcome: 'void' },
+          { id: '4', type: 'player', call: 'R 5+', conf: 'lean', why: '', result: '', outcome: 'pending' }], passes: [{ call: 'S', why: '', result: '' }] }] },
+      { date: '2026-01-01', kind: 'retro', title: 'R', written: '', pricesAt: '', read: [], notes: [], review: [], userBets: [], parlay: { named: false, legs: [], why: '' },
+        games: [{ matchup: 'C at D', line: '', calls: [{ id: '5', type: 'game', call: 'C', conf: 'lean', why: '', result: '', outcome: 'hit' }], passes: [] }] },
+    ];
+    const s = c.seasonBallSummary(cols);
+    assert(s.all.hit === 1 && s.all.miss === 1 && s.all.voids === 1 && s.all.pending === 1 && s.game.hit === 1 && s.player.miss === 1 && s.parlay.lost === 1 && s.retro.all.hit === 1 && s.nights === 1, 'ball knower record: live graded calls only, void and pending apart, retro kept separate');
+    const real = c.seasonBallSummary();
+    assert(real.all.hit + real.all.miss > 0 && real.retro.all.n > 0, 'ball knower data file has graded live and retro nights');
+    const html = c.renderBallTab();
+    assert(html.includes('Ball knower') && html.includes('Prop parlay') && html.includes('HIT') && html.includes('retro') && !html.includes('undefined'), 'Ball knower tab renders the record, the parlay and every night');
+  }
   c.seasonSetTab('research');
   assert(c.seasonState.tab === 'results', 'Research opens Results by Day first');
   c.seasonSetTab('pitch'); c.seasonSetTab('today'); c.seasonSetTab('research');
