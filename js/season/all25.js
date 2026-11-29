@@ -66,13 +66,18 @@ function all25Night(date, source, pitch1Tickets, pitch2Ticket, p3) {
 function all25Nights(rows, pitchRows, pitch2Rows, backfill) {
   const S = SEASON_ALL25_SPEC, out = [];
   const dates = [...new Set([...(pitchRows || []), ...(pitch2Rows || [])].map(p => p.date))].filter(d => d >= S.firstNight).sort();
+  // A recorded night with no bets at all (the record ran after tip, e.g. Nov 28) gives way to its
+  // backfilled night when there is one; it adds $0 either way, so the recorded total is unchanged.
+  const bfDates = new Set(((backfill && backfill.nights) || []).map(n => n.date)), kept = new Set();
   for (const d of dates) {
     const p1 = (pitchRows || []).find(p => p.date === d), p2 = (pitch2Rows || []).find(p => p.date === d);
     const p3 = d >= SEASON_PITCH3_SPEC.firstNight ? pitch3Tonight((rows || []).filter(r => r.date === d), d) : null;
-    out.push(all25Night(d, 'live', p1 ? p1.tickets : [], p2 ? p2.ticket : null, p3));
+    const night = all25Night(d, 'live', p1 ? p1.tickets : [], p2 ? p2.ticket : null, p3);
+    if (!night.parlays.length && !night.legs.length && bfDates.has(d)) continue;
+    kept.add(d); out.push(night);
   }
   for (const n of (backfill && backfill.nights) || []) {
-    if (n.date < S.firstNight || dates.includes(n.date)) continue;
+    if (n.date < S.firstNight || kept.has(n.date)) continue;
     out.push(all25Night(n.date, 'backfill', n.pitch1, n.pitch2, n.pitch3));
   }
   return out.sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));

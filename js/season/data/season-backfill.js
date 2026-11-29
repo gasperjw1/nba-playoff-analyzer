@@ -1,7 +1,7 @@
 // ============================================================
-// SEASON BACKFILL — the days the daily record did not run (Nov 19–25)
+// SEASON BACKFILL — the days the daily record did not run before tip (Nov 19–25, Nov 28)
 // ============================================================
-// Written by a one-off script on 2026-11-26. Reconstructed AFTER the games,
+// Written by a one-off script on 2026-11-26 (Nov 28 added 2026-11-29). Reconstructed AFTER the games,
 // from the leak-free replay (replay-9) and DraftKings' close, with each
 // night's tickets rebuilt by the frozen ticket code and graded. Shown on the
 // results page tagged "Backfilled"; never counted in any live score, ticket
@@ -9,11 +9,11 @@
 // Do not hand-edit.
 // ============================================================
 const SEASON_BACKFILL = {
- "note": "Reconstructed after the fact on 2026-11-26 for the days the daily record did not run. Display only: no live score, ticket record or tracker counts these rows.",
+ "note": "Reconstructed after the fact (2026-11-26 for Nov 19–25; Nov 28 added 2026-11-29, when the daily record ran only after tip) for the days the daily record did not run before tip. Display only: no live score, ticket record or tracker counts these rows.",
  "method": "Model: replay-9 (engine 2026-11-07.rotcap), box scores before the day and the official injury report 60+ minutes before tip. Price: DraftKings close, standing in for the record-time price. Tickets: the frozen pitch-1/pitch-2/pitch-3/flat-1 code on that slate, \"recorded\" one hour before the first tip. pWalk: Claude's day-by-day pick, written before each day's results were fetched (WALK_2026-11-19_25.md).",
- "generatedAt": "2026-11-26T22:01:00.241Z",
+ "generatedAt": "2026-11-29T21:22:04.261Z",
  "from": "2026-11-19",
- "to": "2026-11-25",
+ "to": "2026-11-28",
  "rows": [
   {
    "id": "401910019",
@@ -2460,6 +2460,261 @@ const SEASON_BACKFILL = {
      "mlAway": -170,
      "spreadHome": 4.5,
      "total": 237.5
+    }
+   }
+  },
+  {
+   "id": "401910046",
+   "date": "2026-11-28",
+   "tip": "2026-11-28T22:00Z",
+   "home": "WSH",
+   "away": "ORL",
+   "pOurs": null,
+   "marginOurs": null,
+   "pOursClean": 0.371,
+   "marginOursClean": -4.12,
+   "totalOurs": 223.7,
+   "pOursReport": 0.371,
+   "pOursMorning": 0.4632,
+   "pOursEve": 0.4632,
+   "pMarket": 0.3381,
+   "mlHome": 184,
+   "mlAway": -222,
+   "spreadHome": 6.5,
+   "totalMarket": 219.5,
+   "book": "DraftKings",
+   "trust": {
+    "side": "home",
+    "edge": 0.0189,
+    "driver": "aging",
+    "rule": null
+   },
+   "pWalk": null,
+   "walkNote": null,
+   "source": "backfill",
+   "engine": "2026-11-07.rotcap",
+   "replaySpec": "replay-9",
+   "recordedAt": "2026-11-28T21:00:00.000Z",
+   "report": "Injury-Report_2026-11-28_04_00PM.pdf",
+   "result": {
+    "homeScore": 91,
+    "awayScore": 116
+   },
+   "close": {
+    "mlHome": 184,
+    "mlAway": -222,
+    "spreadHome": 6.5,
+    "total": 219.5,
+    "book": "DraftKings",
+    "open": {
+     "mlHome": 137,
+     "mlAway": -163,
+     "spreadHome": 3.5,
+     "total": 218.5
+    }
+   }
+  },
+  {
+   "id": "401910047",
+   "date": "2026-11-28",
+   "tip": "2026-11-28T23:00Z",
+   "home": "CHA",
+   "away": "BKN",
+   "pOurs": null,
+   "marginOurs": null,
+   "pOursClean": 0.7258,
+   "marginOursClean": 7.5,
+   "totalOurs": 219.8,
+   "pOursReport": 0.7258,
+   "pOursMorning": 0.7041,
+   "pOursEve": 0.6888,
+   "pMarket": 0.6912,
+   "mlHome": -257,
+   "mlAway": 211,
+   "spreadHome": -6.5,
+   "totalMarket": 212.5,
+   "book": "DraftKings",
+   "trust": {
+    "side": "home",
+    "edge": 0.0059,
+    "driver": "aging",
+    "rule": null
+   },
+   "pWalk": null,
+   "walkNote": null,
+   "source": "backfill",
+   "engine": "2026-11-07.rotcap",
+   "replaySpec": "replay-9",
+   "recordedAt": "2026-11-28T21:00:00.000Z",
+   "report": "Injury-Report_2026-11-28_05_00PM.pdf",
+   "result": {
+    "homeScore": 116,
+    "awayScore": 118
+   },
+   "close": {
+    "mlHome": -257,
+    "mlAway": 211,
+    "spreadHome": -6.5,
+    "total": 212.5,
+    "book": "DraftKings",
+    "open": {
+     "mlHome": -224,
+     "mlAway": 186,
+     "spreadHome": -5.5,
+     "total": 213.5
+    }
+   }
+  },
+  {
+   "id": "401910048",
+   "date": "2026-11-28",
+   "tip": "2026-11-29T01:00Z",
+   "home": "CHI",
+   "away": "IND",
+   "pOurs": null,
+   "marginOurs": null,
+   "pOursClean": 0.564,
+   "marginOursClean": 2.02,
+   "totalOurs": 231.5,
+   "pOursReport": 0.564,
+   "pOursMorning": 0.632,
+   "pOursEve": 0.6083,
+   "pMarket": 0.4383,
+   "mlHome": 119,
+   "mlAway": -141,
+   "spreadHome": 1.5,
+   "totalMarket": 230.5,
+   "book": "DraftKings",
+   "trust": {
+    "side": "home",
+    "edge": 0.1074,
+    "driver": "rest",
+    "rule": "R3"
+   },
+   "pWalk": null,
+   "walkNote": null,
+   "source": "backfill",
+   "engine": "2026-11-07.rotcap",
+   "replaySpec": "replay-9",
+   "recordedAt": "2026-11-28T21:00:00.000Z",
+   "report": "Injury-Report_2026-11-28_07_00PM.pdf",
+   "result": {
+    "homeScore": 108,
+    "awayScore": 107
+   },
+   "close": {
+    "mlHome": 119,
+    "mlAway": -141,
+    "spreadHome": 1.5,
+    "total": 230.5,
+    "book": "DraftKings",
+    "open": {
+     "mlHome": -141,
+     "mlAway": 119,
+     "spreadHome": -2.5,
+     "total": 236.5
+    }
+   }
+  },
+  {
+   "id": "401910049",
+   "date": "2026-11-28",
+   "tip": "2026-11-29T01:00Z",
+   "home": "MIL",
+   "away": "OKC",
+   "pOurs": null,
+   "marginOurs": null,
+   "pOursClean": 0.1357,
+   "marginOursClean": -13.75,
+   "totalOurs": 222.6,
+   "pOursReport": 0.1357,
+   "pOursMorning": 0.1758,
+   "pOursEve": 0.1854,
+   "pMarket": 0.1647,
+   "mlHome": 483,
+   "mlAway": -670,
+   "spreadHome": 13.5,
+   "totalMarket": 222.5,
+   "book": "DraftKings",
+   "trust": {
+    "side": "away",
+    "edge": -0.0058,
+    "driver": "fit",
+    "rule": null
+   },
+   "pWalk": null,
+   "walkNote": null,
+   "source": "backfill",
+   "engine": "2026-11-07.rotcap",
+   "replaySpec": "replay-9",
+   "recordedAt": "2026-11-28T21:00:00.000Z",
+   "report": "Injury-Report_2026-11-28_07_00PM.pdf",
+   "result": {
+    "homeScore": 119,
+    "awayScore": 111
+   },
+   "close": {
+    "mlHome": 483,
+    "mlAway": -670,
+    "spreadHome": 13.5,
+    "total": 222.5,
+    "book": "DraftKings",
+    "open": {
+     "mlHome": 395,
+     "mlAway": -521,
+     "spreadHome": 11.5,
+     "total": 228.5
+    }
+   }
+  },
+  {
+   "id": "401910050",
+   "date": "2026-11-28",
+   "tip": "2026-11-29T01:30Z",
+   "home": "HOU",
+   "away": "PHI",
+   "pOurs": null,
+   "marginOurs": null,
+   "pOursClean": 0.8491,
+   "marginOursClean": 12.91,
+   "totalOurs": 226.2,
+   "pOursReport": 0.8491,
+   "pOursMorning": 0.7432,
+   "pOursEve": 0.7285,
+   "pMarket": 0.8264,
+   "mlHome": -620,
+   "mlAway": 453,
+   "spreadHome": -13.5,
+   "totalMarket": 222.5,
+   "book": "DraftKings",
+   "trust": {
+    "side": "home",
+    "edge": -0.012,
+    "driver": "fit",
+    "rule": null
+   },
+   "pWalk": null,
+   "walkNote": null,
+   "source": "backfill",
+   "engine": "2026-11-07.rotcap",
+   "replaySpec": "replay-9",
+   "recordedAt": "2026-11-28T21:00:00.000Z",
+   "report": "Injury-Report_2026-11-28_07_30PM.pdf",
+   "result": {
+    "homeScore": 131,
+    "awayScore": 93
+   },
+   "close": {
+    "mlHome": -620,
+    "mlAway": 453,
+    "spreadHome": -13.5,
+    "total": 222.5,
+    "book": "DraftKings",
+    "open": {
+     "mlHome": -486,
+     "mlAway": 373,
+     "spreadHome": -11.5,
+     "total": 220.5
     }
    }
   }
@@ -5005,12 +5260,338 @@ const SEASON_BACKFILL = {
      "hit": false
     }
    ]
+  },
+  {
+   "date": "2026-11-28",
+   "recordedAt": "2026-11-28T21:00:00.000Z",
+   "pitch1": [
+    {
+     "recipe": "floor",
+     "status": "pitched",
+     "legs": [
+      {
+       "type": "prop",
+       "game": "401910046",
+       "matchup": "ORL @ WSH",
+       "tip": "2026-11-28T22:00Z",
+       "team": "ORL",
+       "opp": "WSH",
+       "player": "4566434",
+       "name": "Franz Wagner",
+       "stat": "pra",
+       "dir": "over",
+       "line": 22.5,
+       "mean": 38.4,
+       "sd": 12.36,
+       "min": 36.5,
+       "rank": 1,
+       "p": 0.9008,
+       "result": {
+        "outcome": "hit",
+        "actual": 33
+       }
+      },
+      {
+       "type": "prop",
+       "game": "401910050",
+       "matchup": "PHI @ HOU",
+       "tip": "2026-11-29T01:30Z",
+       "team": "PHI",
+       "opp": "HOU",
+       "player": "4431678",
+       "name": "Tyrese Maxey",
+       "stat": "pra",
+       "dir": "over",
+       "line": 19.5,
+       "mean": 34.3,
+       "sd": 11.24,
+       "min": 35.7,
+       "rank": 1,
+       "p": 0.906,
+       "result": {
+        "outcome": "hit",
+        "actual": 26
+       }
+      },
+      {
+       "type": "prop",
+       "game": "401910049",
+       "matchup": "OKC @ MIL",
+       "tip": "2026-11-29T01:00Z",
+       "team": "OKC",
+       "opp": "MIL",
+       "player": "4278073",
+       "name": "Shai Gilgeous-Alexander",
+       "stat": "pra",
+       "dir": "over",
+       "line": 25.5,
+       "mean": 42.3,
+       "sd": 12.84,
+       "min": 33.9,
+       "rank": 1,
+       "p": 0.9046,
+       "result": {
+        "outcome": "hit",
+        "actual": 40
+       }
+      }
+     ],
+     "p": 0.7383,
+     "fairAmerican": -282,
+     "price": null,
+     "quote": null,
+     "result": {
+      "outcome": "win",
+      "legsHit": 3,
+      "legsVoid": 0,
+      "units": null,
+      "settledAt": "backfill"
+     }
+    },
+    {
+     "recipe": "edge",
+     "status": "no ticket",
+     "reason": "1 game with an 8+ pp edge (needs 2)",
+     "legs": []
+    }
+   ],
+   "pitch2": {
+    "recipe": "favourites",
+    "gamesTipped": 0,
+    "gamesPriced": 5,
+    "status": "pitched",
+    "label": "lean",
+    "legs": [
+     {
+      "type": "ml",
+      "game": "401910049",
+      "matchup": "OKC @ MIL",
+      "tip": "2026-11-29T01:00Z",
+      "side": "away",
+      "team": "OKC",
+      "opp": "MIL",
+      "odds": -670,
+      "oddsOther": 483,
+      "book": "DraftKings",
+      "flagBook": false,
+      "priceSource": "slate",
+      "pNoVig": 0.8353,
+      "p": 0.8575,
+      "pEngine": 0.8643,
+      "trustRule": null,
+      "top": [
+       {
+        "id": "4278073",
+        "name": "Shai Gilgeous-Alexander",
+        "min": 33.9
+       },
+       {
+        "id": "4900671",
+        "name": "Ajay Mitchell",
+        "min": 28.2
+       },
+       {
+        "id": "4683778",
+        "name": "Jared McCain",
+        "min": 27.9
+       },
+       {
+        "id": "4222252",
+        "name": "Isaiah Hartenstein",
+        "min": 25.6
+       },
+       {
+        "id": "3133626",
+        "name": "Kenrich Williams",
+        "min": 21.6
+       }
+      ],
+      "open": {
+       "mlHome": 395,
+       "mlAway": -521
+      },
+      "minToTip": 240,
+      "result": {
+       "outcome": "miss"
+      }
+     },
+     {
+      "type": "ml",
+      "game": "401910050",
+      "matchup": "PHI @ HOU",
+      "tip": "2026-11-29T01:30Z",
+      "side": "home",
+      "team": "HOU",
+      "opp": "PHI",
+      "odds": -620,
+      "oddsOther": 453,
+      "book": "DraftKings",
+      "flagBook": false,
+      "priceSource": "slate",
+      "pNoVig": 0.8264,
+      "p": 0.8481,
+      "pEngine": 0.8491,
+      "trustRule": null,
+      "top": [
+       {
+        "id": "3202",
+        "name": "Kevin Durant",
+        "min": 33.5
+       },
+       {
+        "id": "4432639",
+        "name": "Jabari Smith Jr.",
+        "min": 32.9
+       },
+       {
+        "id": "4871144",
+        "name": "Alperen Sengun",
+        "min": 32.8
+       },
+       {
+        "id": "4684740",
+        "name": "Amen Thompson",
+        "min": 32.6
+       },
+       {
+        "id": "2991230",
+        "name": "Fred VanVleet",
+        "min": 30.4
+       }
+      ],
+      "open": {
+       "mlHome": -486,
+       "mlAway": 373
+      },
+      "minToTip": 270,
+      "result": {
+       "outcome": "hit"
+      }
+     },
+     {
+      "type": "ml",
+      "game": "401910047",
+      "matchup": "BKN @ CHA",
+      "tip": "2026-11-28T23:00Z",
+      "side": "home",
+      "team": "CHA",
+      "opp": "BKN",
+      "odds": -257,
+      "oddsOther": 211,
+      "book": "DraftKings",
+      "flagBook": false,
+      "priceSource": "slate",
+      "pNoVig": 0.6912,
+      "p": 0.7033,
+      "pEngine": 0.7258,
+      "trustRule": null,
+      "top": [
+       {
+        "id": "4396971",
+        "name": "Naz Reid",
+        "min": 31.8
+       },
+       {
+        "id": "4433287",
+        "name": "Brandon Miller",
+        "min": 31.2
+       },
+       {
+        "id": "4433249",
+        "name": "Moussa Diabate",
+        "min": 30.5
+       },
+       {
+        "id": "4602025",
+        "name": "Sion James",
+        "min": 27.4
+       },
+       {
+        "id": "3135045",
+        "name": "Grayson Allen",
+        "min": 27.2
+       }
+      ],
+      "open": {
+       "mlHome": -224,
+       "mlAway": 186
+      },
+      "minToTip": 120,
+      "result": {
+       "outcome": "miss"
+      }
+     }
+    ],
+    "p": 0.5115,
+    "fairAmerican": -105,
+    "price": -117,
+    "quote": null,
+    "result": {
+     "outcome": "loss",
+     "legsHit": 1,
+     "units": -1
+    }
+   },
+   "pitch3": {
+    "legs": [
+     {
+      "date": "2026-11-28",
+      "gameId": "401910048",
+      "matchup": "IND @ CHI",
+      "tip": "2026-11-29T01:00Z",
+      "team": "CHI",
+      "opp": "IND",
+      "side": "home",
+      "tier": "8+",
+      "pModel": 0.564,
+      "pFeed": null,
+      "pMarket": 0.4383,
+      "edge": 0.1257,
+      "odds": 119,
+      "close": 119,
+      "pClose": 0.4383,
+      "hours": 4,
+      "source": "backfill",
+      "hit": true
+     }
+    ],
+    "pair": null
+   },
+   "flat": [
+    {
+     "date": "2026-11-28",
+     "gameId": "401910046",
+     "team": "ORL",
+     "side": "away",
+     "odds": -222,
+     "close": -222,
+     "hit": true
+    },
+    {
+     "date": "2026-11-28",
+     "gameId": "401910047",
+     "team": "CHA",
+     "side": "home",
+     "odds": -257,
+     "close": -257,
+     "hit": false
+    },
+    {
+     "date": "2026-11-28",
+     "gameId": "401910048",
+     "team": "IND",
+     "side": "away",
+     "odds": -141,
+     "close": -141,
+     "hit": false
+    }
+   ]
   }
  ],
  "summary": {
   "floor": {
-   "n": 7,
-   "won": 6
+   "n": 8,
+   "won": 7
   },
   "edge": {
    "n": 2,
@@ -5018,19 +5599,19 @@ const SEASON_BACKFILL = {
    "units": 2.58
   },
   "favourites": {
-   "n": 7,
+   "n": 8,
    "won": 3,
-   "units": -1.13
+   "units": -2.13
   },
   "pitch3Straights": {
-   "n": 7,
-   "won": 7,
+   "n": 8,
+   "won": 8,
    "open": 0,
-   "beWins": 4.38,
-   "z": 2.1,
-   "staked": 175,
-   "profit": 113.64,
-   "margin": 0.6494
+   "beWins": 4.84,
+   "z": 2.35,
+   "staked": 200,
+   "profit": 143.39,
+   "margin": 0.7169
   },
   "pitch3Pairs": {
    "n": 2,
@@ -5043,14 +5624,14 @@ const SEASON_BACKFILL = {
    "margin": 1.2917
   },
   "flat": {
-   "n": 30,
-   "won": 16,
+   "n": 33,
+   "won": 17,
    "open": 0,
-   "beWins": 18.9,
-   "z": -1.11,
-   "staked": 750,
-   "profit": -126.76,
-   "margin": -0.169
+   "beWins": 20.9,
+   "z": -1.42,
+   "staked": 825,
+   "profit": -165.5,
+   "margin": -0.2006
   }
  }
 };

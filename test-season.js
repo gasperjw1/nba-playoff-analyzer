@@ -1937,6 +1937,15 @@ console.log('TEST 40: $25 on every parlay and leg (all25.js, spec all25-1)');
   const s = c.seasonAll25Summary(rows, pitch, pitch2, backfill), L = s.live;
   const near = (a, b) => Math.abs(a - b) < 0.01;
   assert(L.nights === 3 && s.backfill.nights === 1, 'three recorded nights from Nov 8 (Nov 7 left out), one backfilled night apart');
+  // A recorded night with no bets (recorded after tip) gives way to its backfilled night; one with bets never does.
+  {
+    const empty = pitch2.concat([{ date: '2026-11-20', ticket: { status: 'no ticket', legs: [] } }]);
+    const se = c.seasonAll25Summary(rows, pitch, empty, backfill);
+    assert(se.live.nights === 3 && se.backfill.nights === 1 && near(se.live.all.profit, L.all.profit) && se.nights.filter(n => n.date === '2026-11-20').map(n => n.source).join() === 'backfill',
+      'an empty recorded night yields to its backfilled night; the recorded total is unchanged');
+    const both = c.seasonAll25Summary(rows, pitch, pitch2, { nights: [{ ...backfill.nights[0], date: '2026-11-09' }] });
+    assert(both.backfill.nights === 0 && both.nights.filter(n => n.date === '2026-11-09').map(n => n.source).join() === 'live', 'a recorded night with bets keeps its record over a backfilled one');
+  }
   // Parlays: Nov 8 −150 win +16.67; Nov 9 +120 loss; Nov 16 +200 loss; pair (−160 × +120 = +258) loss.
   assert(L.parlays.n === 4 && L.parlays.won === 1 && near(L.parlays.profit, 25 / 1.5 - 75), 'priced parlays: 1/4, +$16.67 − $75');
   // Legs: −300 ✓ +8.33, −200 ✓ +12.50, −250 ✓ +10, −180 ✗, −160 ✓ +15.63, −400 ✓ +6.25, −130 ✗, R2 +120 ✗.

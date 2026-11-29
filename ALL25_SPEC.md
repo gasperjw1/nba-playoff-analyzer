@@ -56,3 +56,10 @@ our floor lines: 4 of 48 legs had an exact line, and no ticket had all three.
   - the unpriced floor line;
   - each night with the running profit.
 - The tracker never gives a stake size and isn't a recommendation.
+
+---
+
+**Addendum (2026-11-29, display only):** Nov 28's daily record ran after tip, so its recorded night
+has no bets. It was rebuilt by the same frozen rules as Nov 19–25 and added to `season-backfill.js`.
+A recorded night with no bets now gives way to its backfilled night; it added $0, so the recorded
+total is unchanged, and backfilled nights still stay out of it.
