@@ -1998,8 +1998,15 @@ console.log('TEST 41: main pages and the models-vs-market scoreboard (pages.js, 
     assert(s.all.hit === 1 && s.all.miss === 1 && s.all.voids === 1 && s.all.pending === 1 && s.game.hit === 1 && s.player.miss === 1 && s.parlay.lost === 1 && s.retro.all.hit === 1 && s.nights === 1, 'ball knower record: live graded calls only, void and pending apart, retro kept separate');
     const real = c.seasonBallSummary();
     assert(real.all.hit + real.all.miss > 0 && real.retro.all.n > 0, 'ball knower data file has graded live and retro nights');
-    const html = c.renderBallTab();
-    assert(html.includes('Ball knower') && html.includes('Prop parlay') && html.includes('HIT') && html.includes('retro') && !html.includes('undefined'), 'Ball knower tab renders the record, the parlay and every night');
+    const latest = c.BALL_KNOWER_COLUMNS.map(x => x.date).sort().pop();
+    let html = c.renderBallTab();
+    assert(html.includes('Ball knower') && html.includes('Prop parlay') && html.includes(`night ${c.BALL_KNOWER_COLUMNS.length} of ${c.BALL_KNOWER_COLUMNS.length}`) && !html.includes('undefined'), 'Ball knower tab opens on the latest night with its parlay and game cards');
+    assert(c.seasonBallSelected().date === latest && !html.includes('bk-card-open'), 'latest night selected; game cards start collapsed');
+    c.seasonBallStep(-1); html = c.renderBallTab();
+    assert(c.seasonBallSelected().date < latest && html.includes('retro'), 'the left arrow steps to the previous night and shows its tag');
+    c.seasonBallToggle(`${c.seasonBallSelected().date}:0`); html = c.renderBallTab();
+    assert(html.includes('bk-card-open') && html.includes('Call and why'), 'clicking a game card opens its calls with reasons and results');
+    c.seasonState.tab = 'ball'; c.seasonWriteHash(); c.seasonState.tab = 'today';
   }
   c.seasonSetTab('research');
   assert(c.seasonState.tab === 'results', 'Research opens Results by Day first');

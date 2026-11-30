@@ -220,35 +220,42 @@ button.res-cal-day:hover { border-color:var(--accent); }
 .pg-res.won { color:var(--green); }
 .pg-res.lost { color:var(--red); }
 .pg-res.open { color:var(--yellow); }
-/* Ball knower tab (ball.js): the intuition track's record */
+/* Ball knower tab (ball.js): the intuition track's record, one night at a time */
 .bk-intro { font-size:13px; line-height:1.5; max-width:820px; margin:0; }
 .bk-tiles { display:grid; grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:12px; margin:14px 0 6px; }
 .bk-tile { margin-bottom:0; }
-.bk-conf-line { margin:0 0 16px; }
-.bk-night { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:10px 16px; margin-bottom:12px; }
-.bk-night > summary { cursor:pointer; font-size:14px; list-style:none; display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
-.bk-night > summary::-webkit-details-marker { display:none; }
-.bk-date { color:var(--text-dim); font-size:12px; min-width:110px; }
-.bk-rec { margin-left:auto; font-weight:700; font-size:13px; }
-.bk-body { margin-top:10px; display:flex; flex-direction:column; gap:12px; }
-.bk-body .pg-details { margin-top:0; }
+.bk-conf-line { margin:0 0 18px; }
+.bk-written { margin:-8px 0 12px; }
+.bk-parlay { margin-bottom:12px; }
+.bk-parlay .pg-details { margin-top:6px; }
+.bk-parlay .pg-details summary { margin-bottom:4px; }
+.bk-cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:12px; margin-bottom:14px; }
+.bk-card-open { grid-column:1 / -1; }
+.bk-card-h { cursor:pointer; }
+.bk-card-h > div:first-child { font-size:14px; display:flex; flex-wrap:wrap; gap:4px 6px; align-items:baseline; }
+.bk-card-rec { margin-left:auto; font-weight:700; font-size:12px; }
+.bk-chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+.bk-chip { display:inline-flex; align-items:center; gap:5px; font-size:12px; background:rgba(255,255,255,0.04); border:1px solid var(--border); border-radius:8px; padding:4px 8px; }
+.bk-chip-pass { color:var(--text-dim); border-style:dashed; }
+.bk-card-more { font-size:11px; margin-top:8px; }
 .bk-list { margin:6px 0 0; padding-left:18px; font-size:12px; line-height:1.5; }
 .bk-list li { margin:4px 0; }
-.bk-game-h { font-size:13px; margin-bottom:6px; }
-.ledger table.bk-calls { min-width:0; }
+.bk-folds { display:flex; flex-direction:column; gap:6px; }
+.bk-fold { margin-top:0; }
+.ledger table.bk-calls { min-width:0; margin-top:10px; border-top:1px solid var(--border); }
 .bk-calls th, .bk-calls td { vertical-align:top; padding:7px 8px; }
 .bk-calls td:first-child { white-space:nowrap; }
-.bk-why { font-size:11px; color:var(--text-dim); margin-top:3px; line-height:1.45; max-width:520px; }
+.bk-why { font-size:11px; color:var(--text-dim); margin-top:3px; line-height:1.45; max-width:560px; }
 .bk-res { font-size:12px; min-width:160px; }
 .bk-out { white-space:nowrap; font-size:12px; }
 .bk-pass td { opacity:0.8; }
 .bk-conf { display:inline-block; font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; padding:2px 7px; border-radius:9px; border:1px solid var(--border); color:var(--text-dim); }
-.bk-conf.bk-like { color:var(--accent); border-color:var(--accent); }
 .bk-conf.bk-lean, .bk-conf.bk-pass-tag { color:var(--text-dim); }
+.bk-conf.bk-like { color:var(--accent); border-color:var(--accent); }
 .bk-conf.bk-love { color:var(--bg); background:var(--accent); border-color:var(--accent); }
-.bk-sec { font-size:12px; }
 @media (max-width:640px) {
   .bk-res { min-width:120px; }
+  .bk-cards { grid-template-columns:1fr; }
   .season-tab { padding:12px 10px; letter-spacing:0.2px; }
   .pg-tickets { grid-template-columns:1fr; }
   .pg-hero-v { font-size:28px; }

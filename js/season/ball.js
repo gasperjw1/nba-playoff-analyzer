@@ -2,14 +2,24 @@
 // BALL KNOWER TAB — the intuition track's record, written for a reader, not a model
 // ============================================================
 // Reads BALL_KNOWER_COLUMNS (js/season/data/ball-knower.js), which mirrors BALL_JOURNAL.md.
-// Live nights count; retro (blind backfill) nights are shown but kept out of every record.
-// No stake sizes, no probabilities: confidence words and hit/miss, as the journal does it.
+// One night at a time, stepped with the same arrows as Results by Day (#ball/YYYY-MM-DD):
+// the night's prop parlay, then one card per game showing its calls as chips; a card opens on
+// click to show each call's reason, what happened, and the passes. Reading, notes and the
+// post-mortem sit behind closed folds. Live nights count; retro nights are shown but kept out
+// of every record. No stake sizes, no probabilities: confidence words and hit/miss.
 //
-// Uses (globals): seasonFmtDay (ui.js) when present.
+// Uses (globals): seasonState, seasonFmtDay, seasonWriteHash, renderSeasonApp (ui.js) when present.
 // ============================================================
 
-const _bkDay = (d) => (typeof seasonFmtDay === 'function' ? seasonFmtDay(d) : d);
+const _bkDay = (d, long) => (typeof seasonFmtDay === 'function' ? seasonFmtDay(d, long) : d);
 const _bkEsc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const _bkCols = () => (typeof BALL_KNOWER_COLUMNS !== 'undefined' ? BALL_KNOWER_COLUMNS : []).slice().sort((a, b) => a.date.localeCompare(b.date));
+// The tab's own state (selected night, which cards are open); a plain object when ui.js is absent.
+function _bkState() {
+  if (typeof seasonState === 'undefined') return { date: null, open: {} };
+  if (!seasonState.ball) seasonState.ball = { date: null, open: {} };
+  return seasonState.ball;
+}
 
 // Every graded call on a list of nights, flattened with its night attached.
 function _bkCalls(nights) {
@@ -30,7 +40,7 @@ const _bkConfStr = (list) => list.map(x => `${x.conf} ${_bkRecStr(x)}${x.pending
 
 // The record the hero tiles show: live only, split by call type, confidence and parlay.
 function seasonBallSummary(columns) {
-  const cols = columns || (typeof BALL_KNOWER_COLUMNS !== 'undefined' ? BALL_KNOWER_COLUMNS : []);
+  const cols = columns || _bkCols();
   const live = cols.filter(c => c.kind === 'live'), retro = cols.filter(c => c.kind === 'retro');
   const lc = _bkCalls(live), rc = _bkCalls(retro);
   const parlays = live.filter(c => c.parlay && c.parlay.named);
@@ -43,12 +53,47 @@ function seasonBallSummary(columns) {
   };
 }
 
+// ---------- navigation ----------
+
+// The night to show: the one in state or the hash, else the latest.
+function seasonBallSelected(cols) {
+  const st = _bkState(), list = cols || _bkCols();
+  return list.find(n => n.date === st.date) || list[list.length - 1] || null;
+}
+function seasonBallGo(date) {
+  _bkState().date = date;
+  if (typeof seasonWriteHash === 'function') seasonWriteHash();
+  if (typeof renderSeasonApp === 'function') renderSeasonApp();
+}
+function seasonBallStep(dir) {
+  const cols = _bkCols(), cur = seasonBallSelected(cols);
+  if (!cur) return;
+  const j = cols.findIndex(n => n.date === cur.date) + dir;
+  if (j >= 0 && j < cols.length) seasonBallGo(cols[j].date);
+}
+function seasonBallToggle(key) {
+  const st = _bkState();
+  st.open[key] = !st.open[key];
+  if (typeof renderSeasonApp === 'function') renderSeasonApp();
+}
+
+// ---------- pieces ----------
+
 const _bkMark = (o) => o === 'hit' ? '<b class="pos">HIT</b>' : o === 'miss' ? '<b class="neg">MISS</b>' : o === 'void' ? '<span class="muted">VOID</span>' : '<span class="muted">pending</span>';
+const _bkTick = (o) => o === 'hit' ? '<span class="pos">✓</span>' : o === 'miss' ? '<span class="neg">✗</span>' : o === 'void' ? '<span class="muted">void</span>' : '<span class="muted">·</span>';
 const _bkConf = (c) => `<span class="bk-conf bk-${c}">${c}</span>`;
 
-function _bkGame(g) {
-  const head = `<div class="bk-game-h"><b>${_bkEsc(g.matchup)}</b>${g.tip ? ` <span class="muted">${_bkEsc(g.tip)}</span>` : ''}
-    <span class="muted"> · ${_bkEsc(g.line)}${g.close ? ` → closed ${_bkEsc(g.close)}` : ''}${g.score ? ` · <b>${_bkEsc(g.score)}</b>` : ''}</span></div>`;
+// A game card: collapsed, the matchup line and one chip per call; open, every call with its reason and the passes.
+function _bkGameCard(n, g, i) {
+  const key = `${n.date}:${i}`, open = !!_bkState().open[key], rec = _bkRec(g.calls);
+  const recStr = rec.n ? `${_bkRecStr(rec)}${rec.voids ? `, ${rec.voids} void` : ''}` : rec.pending ? `${rec.pending} pending` : '';
+  const chips = g.calls.map(c => `<span class="bk-chip">${_bkConf(c.conf)} ${_bkEsc(c.call)} ${_bkTick(c.outcome)}</span>`).join('');
+  const head = `<div class="bk-card-h" onclick="seasonBallToggle('${key}')" role="button" aria-expanded="${open}">
+      <div><b>${_bkEsc(g.matchup)}</b>${g.tip ? ` <span class="muted">${_bkEsc(g.tip)}</span>` : ''}${g.score ? ` · <b>${_bkEsc(g.score)}</b>` : ''}<span class="bk-card-rec">${recStr}</span></div>
+      <div class="muted pg-small">${_bkEsc(g.line)}${g.close ? ` → closed ${_bkEsc(g.close)}` : ''}</div>
+      <div class="bk-chips">${chips}${(g.passes || []).map(p => `<span class="bk-chip bk-chip-pass">pass: ${_bkEsc(p.call)}</span>`).join('')}</div>
+      <div class="bk-card-more muted">${open ? 'hide reasons ▴' : 'reasons and results ▾'}</div></div>`;
+  if (!open) return `<div class="pg-ticket bk-card">${head}</div>`;
   const rows = g.calls.map(c => `<tr>
       <td>${_bkConf(c.conf)}</td>
       <td><b>${_bkEsc(c.call)}</b> <span class="muted">${c.type}</span><div class="bk-why">${_bkEsc(c.why)}</div></td>
@@ -59,51 +104,53 @@ function _bkGame(g) {
       <td><b>${_bkEsc(p.call)}</b><div class="bk-why">${_bkEsc(p.why)}</div></td>
       <td class="bk-res">${p.result ? _bkEsc(p.result) : '<span class="muted">—</span>'}</td>
       <td class="bk-out"><span class="muted">not graded</span></td></tr>`).join('');
-  return `<div class="bk-game">${head}<table class="bk-calls"><thead><tr><th>Conf.</th><th>Call and why</th><th>What happened</th><th></th></tr></thead><tbody>${rows}${passes}</tbody></table></div>`;
+  return `<div class="pg-ticket bk-card bk-card-open">${head}
+    <table class="bk-calls"><thead><tr><th>Conf.</th><th>Call and why</th><th>What happened</th><th></th></tr></thead><tbody>${rows}${passes}</tbody></table></div>`;
 }
 
 function _bkParlay(p) {
-  if (!p || !p.named) return `<div class="pg-ticket muted"><div class="pg-ticket-h"><b>Prop parlay</b></div><div>${_bkEsc(p && p.why || 'No props were ranked this night.')}</div></div>`;
+  if (!p || !p.named) return `<div class="pg-ticket muted bk-parlay"><div class="pg-ticket-h"><b>Prop parlay</b></div><div>${_bkEsc(p && p.why || 'No props were ranked this night.')}</div></div>`;
   const res = p.outcome === 'hit' ? ' · <b class="pos">WON</b>' : p.outcome === 'miss' ? ' · <b class="neg">LOST</b>' : p.outcome === 'pending' ? ' · <span class="muted">pending</span>' : '';
-  return `<div class="pg-ticket pg-main"><div class="pg-ticket-h"><b>Prop parlay</b> <span class="muted">the legs I said I would actually put money on, in order</span>${res}</div>
+  return `<div class="pg-ticket pg-main bk-parlay"><div class="pg-ticket-h"><b>Prop parlay</b> <span class="muted">the legs I said I would actually put money on, in order</span>${res}</div>
     <ol class="pg-legs">${p.legs.map(l => `<li><b>${_bkEsc(l)}</b></li>`).join('')}</ol>
-    <div class="bk-why" style="margin-top:8px"><b>Why these:</b> ${_bkEsc(p.why)}</div>
+    <details class="pg-details"><summary>Why these</summary><div class="bk-why">${_bkEsc(p.why)}</div></details>
     ${p.result ? `<div class="pg-ticket-f">${_bkEsc(p.result)}</div>` : ''}</div>`;
 }
 
-function _bkNight(n, open) {
-  const calls = _bkCalls([n]), rec = _bkRec(calls);
-  const tag = n.kind === 'retro' ? '<span class="res-tag replay">retro · blind backfill · not counted</span>' : '<span class="res-tag">live</span>';
-  const recStr = rec.n ? `${_bkRecStr(rec)}${rec.voids ? `, ${rec.voids} void` : ''}` : rec.pending ? `${rec.pending} calls pending` : '—';
-  const notes = (n.notes || []).length ? `<div class="bk-sec"><b>Day-of notes</b> <span class="muted">(calls never change; these are what I learned before tip)</span>
-      <ul class="bk-list">${n.notes.map(x => `<li><b>${_bkEsc(x.at)}</b> ${_bkEsc(x.text)}</li>`).join('')}</ul></div>` : '';
-  const user = (n.userBets || []).length ? `<div class="bk-sec"><b>Your bets off the column</b><ul class="bk-list">${n.userBets.map(b => `<li><b>${_bkEsc(b.bet)}</b>, ${_bkEsc(b.taken)}. ${_bkEsc(b.result)}</li>`).join('')}</ul></div>` : '';
-  const review = (n.review || []).length ? `<div class="bk-sec"><b>Post-mortem</b><ul class="bk-list">${n.review.map(x => `<li>${_bkEsc(x)}</li>`).join('')}</ul></div>` : '';
-  return `<details class="bk-night"${open ? ' open' : ''}><summary><span class="bk-date">${_bkDay(n.date)}</span> <b>${_bkEsc(n.title)}</b> ${tag} <span class="bk-rec">${recStr}</span></summary>
-    <div class="bk-body">
-      <div class="muted pg-small">Written ${_bkEsc(n.written)}. Prices: ${_bkEsc(n.pricesAt)}.</div>
-      <details class="pg-details"><summary>What I read before writing</summary><ul class="bk-list">${n.read.map(x => `<li>${_bkEsc(x)}</li>`).join('')}</ul></details>
-      ${_bkParlay(n.parlay)}
-      ${n.games.map(_bkGame).join('')}
-      ${notes}${user}${review}
-    </div></details>`;
-}
+const _bkFold = (title, items, fmt) => (items && items.length ? `<details class="pg-details bk-fold"><summary>${title}</summary><ul class="bk-list">${items.map(fmt).join('')}</ul></details>` : '');
+
+// ---------- the tab ----------
 
 function renderBallTab() {
-  const cols = (typeof BALL_KNOWER_COLUMNS !== 'undefined' ? BALL_KNOWER_COLUMNS : []).slice().sort((a, b) => b.date.localeCompare(a.date));
-  const s = seasonBallSummary(cols);
+  const cols = _bkCols(), s = seasonBallSummary(cols), n = seasonBallSelected(cols);
   const tile = (t, v, sub) => `<div class="pg-hero bk-tile"><div class="pg-hero-t">${t}</div><div class="pg-hero-v">${v}</div><div class="pg-hero-s">${sub}</div></div>`;
-  const confLine = _bkConfStr(s.byConf);
-  return `<div class="ledger pg bk">
-    <div class="pg-head"><h2>Ball knower</h2>
-      <p class="bk-intro">The intuition track. No model numbers: I read the last few games for each team (box scores, late play-by-play, recaps, the injury report), write what I see, and make calls before tip with one of three words: <b>lean</b>, <b>like</b>, <b>love</b>. Every player call carries a number. Calls are never edited; a change of mind is a dated note. Graded hit or miss against the box score, void if the player sat. Blind backfill nights are training and never count. The journal itself is <code>BALL_JOURNAL.md</code>.</p></div>
+  const intro = `<div class="pg-head"><h2>Ball knower</h2>
+      <p class="bk-intro">The intuition track. No model numbers: I read the last few games for each team, write what I see, and make calls before tip with one of three words: <b>lean</b>, <b>like</b>, <b>love</b>. Every player call carries a number. Calls are never edited; a change of mind is a dated note. Graded hit or miss against the box score, void if the player sat. Blind backfill nights are training and never count. The journal itself is <code>BALL_JOURNAL.md</code>.</p></div>
     <div class="bk-tiles">
       ${tile('Live record', _bkRecStr(s.all), `${s.all.n} graded calls over ${s.nights} night${s.nights === 1 ? '' : 's'}${s.all.pending ? ` · ${s.all.pending} pending` : ''}${s.all.voids ? ` · ${s.all.voids} void` : ''}`)}
       ${tile('Player calls', _bkRecStr(s.player), _bkConfStr(s.playerByConf))}
       ${tile('Game calls', _bkRecStr(s.game), _bkConfStr(s.gameByConf))}
       ${tile('Prop parlays', `${s.parlay.won}-${s.parlay.lost}`, `${s.parlay.pending ? `${s.parlay.pending} pending · ` : ''}the 2-3 legs I said I would bet`)}
     </div>
-    <div class="muted pg-small bk-conf-line">By confidence word (live): ${confLine}. Retro nights, for training only: ${_bkRecStr(s.retro.all)} (game ${_bkRecStr(s.retro.game)}, player ${_bkRecStr(s.retro.player)}).</div>
-    ${cols.map((n, i) => _bkNight(n, i === 0)).join('')}
+    <div class="muted pg-small bk-conf-line">By confidence word (live): ${_bkConfStr(s.byConf)}. Retro nights, for training only: ${_bkRecStr(s.retro.all)} (game ${_bkRecStr(s.retro.game)}, player ${_bkRecStr(s.retro.player)}).</div>`;
+  if (!n) return `<div class="ledger pg bk">${intro}<div class="home-empty">No column nights yet.</div></div>`;
+  const i = cols.findIndex(x => x.date === n.date), calls = _bkCalls([n]), rec = _bkRec(calls);
+  const nightRec = rec.n ? `${_bkRecStr(rec)}${rec.voids ? `, ${rec.voids} void` : ''}` : rec.pending ? `${rec.pending} calls pending` : '—';
+  const tag = n.kind === 'retro' ? '<span class="res-tag replay">retro · blind backfill · not counted</span>' : '<span class="res-tag">live</span>';
+  const nav = `<div class="res-nav">
+      <button class="res-arrow" onclick="seasonBallStep(-1)"${i > 0 ? '' : ' disabled'} aria-label="Previous night" title="Previous night (←)">‹</button>
+      <span class="res-date">${_bkDay(n.date, true)}</span>
+      <button class="res-arrow" onclick="seasonBallStep(1)"${i < cols.length - 1 ? '' : ' disabled'} aria-label="Next night" title="Next night (→)">›</button>
+      <span class="res-meta"><b>${_bkEsc(n.title)}</b> ${tag} <span class="muted">${n.games.length} game${n.games.length === 1 ? '' : 's'} · ${calls.length} calls · <b>${nightRec}</b> · night ${i + 1} of ${cols.length}</span></span>
+    </div>
+    <div class="muted pg-small bk-written">Written ${_bkEsc(n.written)}. Prices: ${_bkEsc(n.pricesAt)}.</div>`;
+  const folds = _bkFold('What I read before writing', n.read, x => `<li>${_bkEsc(x)}</li>`)
+    + _bkFold('Day-of notes (calls never change; these are what I learned before tip)', n.notes, x => `<li><b>${_bkEsc(x.at)}</b> ${_bkEsc(x.text)}</li>`)
+    + _bkFold('Your bets off the column', n.userBets, b => `<li><b>${_bkEsc(b.bet)}</b>, ${_bkEsc(b.taken)}. ${_bkEsc(b.result)}</li>`)
+    + _bkFold('Post-mortem', n.review, x => `<li>${_bkEsc(x)}</li>`);
+  return `<div class="ledger pg bk">${intro}${nav}
+    ${_bkParlay(n.parlay)}
+    <div class="bk-cards">${n.games.map((g, k) => _bkGameCard(n, g, k)).join('')}</div>
+    <div class="bk-folds">${folds}</div>
   </div>`;
 }

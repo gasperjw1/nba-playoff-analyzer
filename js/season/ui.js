@@ -29,6 +29,7 @@ function seasonBoot() {
   const parts = (typeof location !== 'undefined' ? location.hash.slice(1) : '').split('/');
   if (SEASON_TABS.some(([id]) => id === parts[0]) || SEASON_MAIN_TABS.some(([id]) => id === parts[0] && id !== 'research')) seasonState.tab = parts[0];
   else if (parts[0] === 'research') seasonState.tab = 'results';
+  if (parts[0] === 'ball' && /^\d{4}-\d{2}-\d{2}$/.test(parts[1] || '')) seasonState.ball = { date: parts[1], open: {} };
   if (parts[0] === 'results') {
     if (parts[1] === 'replay') { seasonState.results.mode = 'replay'; parts.splice(1, 1); }
     if (/^\d{4}-\d{2}-\d{2}$/.test(parts[1] || '')) seasonState.results.date = parts[1];
@@ -71,20 +72,22 @@ function seasonSetTab(tab) {
   renderSeasonApp();
 }
 
-// #tab, or #results[/replay][/YYYY-MM-DD] on the results tab — linkable and bookmarkable.
+// #tab, #results[/replay][/YYYY-MM-DD] on the results tab, #ball/YYYY-MM-DD on the ball knower tab — linkable and bookmarkable.
 function seasonWriteHash() {
   if (typeof history === 'undefined' || !history.replaceState) return;
   const r = seasonState.results, res = seasonState.tab === 'results';
-  history.replaceState(null, '', '#' + seasonState.tab + (res && r.mode === 'replay' ? '/replay' : '') + (res && r.date ? '/' + r.date : ''));
+  const ball = seasonState.tab === 'ball' && seasonState.ball && seasonState.ball.date ? '/' + seasonState.ball.date : '';
+  history.replaceState(null, '', '#' + seasonState.tab + (res && r.mode === 'replay' ? '/replay' : '') + (res && r.date ? '/' + r.date : '') + ball);
 }
 
-// ← / → step through results days; Esc closes the calendar. Bound once.
+// ← / → step through results days (or ball knower nights); Esc closes the calendar. Bound once.
 function seasonBindKeys() {
   if (seasonState.keysBound || typeof document === 'undefined' || !document.addEventListener) return;
   seasonState.keysBound = true;
   document.addEventListener('keydown', e => {
-    if (seasonState.tab !== 'results' || e.altKey || e.ctrlKey || e.metaKey) return;
+    if ((seasonState.tab !== 'results' && seasonState.tab !== 'ball') || e.altKey || e.ctrlKey || e.metaKey) return;
     if (e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+    if (seasonState.tab === 'ball') { if (e.key === 'ArrowLeft') { seasonBallStep(-1); e.preventDefault(); } else if (e.key === 'ArrowRight') { seasonBallStep(1); e.preventDefault(); } return; }
     if (e.key === 'ArrowLeft') { seasonResultsStep(-1); e.preventDefault(); }
     else if (e.key === 'ArrowRight') { seasonResultsStep(1); e.preventDefault(); }
     else if (e.key === 'Escape' && seasonState.results.calOpen) seasonResultsToggleCal(false);
