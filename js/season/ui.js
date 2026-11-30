@@ -57,6 +57,7 @@ function renderSeasonApp() {
     case 'ledger': main.innerHTML = sub + renderLedgerTab(); break;
     case 'parlay': main.innerHTML = sub + renderParlayTab(); break;
     case 'pitch': main.innerHTML = sub + renderPitchTab(); break;
+    case 'tickets': main.innerHTML = sub + renderOlderTicketsTab(); break;
     case 'data': main.innerHTML = sub + renderImportPanel(false); break;
     default: main.innerHTML = renderTodayTab();
   }
@@ -109,7 +110,7 @@ function renderSeasonStatus() {
 
 // The main views plus Research, which holds every older tab (SEASON_TABS) as a sub-tab.
 const SEASON_MAIN_TABS = [['today', 'Today'], ['profit', 'Profit'], ['models', 'Models vs market'], ['ball', 'Ball knower'], ['research', 'Research']];
-const SEASON_TABS = [['tonight', 'Game cards'], ['results', 'Results by Day'], ['lab', 'Matchup Lab'], ['parlay', 'Parlay'], ['pitch', 'Pitch'], ['ledger', 'Ledger & Scoring'], ['data', 'Data']];
+const SEASON_TABS = [['tickets', 'Older tickets'], ['tonight', 'Game cards'], ['results', 'Results by Day'], ['lab', 'Matchup Lab'], ['parlay', 'Parlay'], ['pitch', 'Pitch'], ['ledger', 'Ledger & Scoring'], ['data', 'Data']];
 
 function renderSeasonTabs() {
   const inResearch = SEASON_TABS.some(([id]) => id === seasonState.tab);

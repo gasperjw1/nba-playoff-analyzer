@@ -1,16 +1,18 @@
 // ============================================================
 // SEASON PAGES — the three main views: Today, Profit, Models vs market
 // ============================================================
-// Today: the night's tickets from the frozen pitch rules (recorded when the daily run has
-// recorded them, otherwise a labelled preview) and every game in one table.
-// Profit: all25-1, $25 on every parlay and leg since the first pitched night.
+// Today: the night's model upset calls (pitch-4, the one recommended record) and every game in one
+// table; the older tickets are recorded but shown under Research → Older tickets.
+// Profit: pitch-4's record from Nov 29, call by call, and the user's own bets on their own track.
+// Older tickets (Research): all25-1, $25 on every parlay and leg of pitch-1/2/3 since Nov 8.
 // Models vs market: every model against DraftKings' close on settled games.
 // Everything else lives under Research (ui.js). Never a stake size.
 //
 // Uses (globals): seasonState, loadSeasonLedger, buildPitches, buildFavouritesTicket, pitch3Tonight,
 // projectSeasonGame, seasonCleanSlate, seasonTrustCheck, seasonTrustRecord, SEASON_TRUST, _noVigHome,
 // seasonAll25Summary, SEASON_ALL25_SPEC, seasonFlatSummary, seasonScoreboard, seasonCalibration,
-// seasonWeekly, seasonCloseHome, parlayFmtOdds, seasonFmtDay, seasonFmtTime, seasonTodayIso.
+// seasonWeekly, seasonCloseHome, parlayFmtOdds, seasonFmtDay, seasonFmtTime, seasonTodayIso, pitch4Tonight,
+// pitch4Call, seasonPitch4Summary, _p4Record, SEASON_PITCH4_SPEC, SEASON_USER_BETS, SEASON_USER_LEGS.
 // ============================================================
 
 const _pgPct = (p) => (p == null ? '—' : `${(p * 100).toFixed(1)}%`);
@@ -63,7 +65,6 @@ function renderTodayTab() {
   if (!s || !s.games.length) return `<div class="home-empty">No games on this slate.</div>`;
   const now = Date.now(), stale = typeof seasonTodayIso === 'function' && s.date !== seasonTodayIso();
   const p1 = (typeof SEASON_PITCH_LEDGER !== 'undefined' ? SEASON_PITCH_LEDGER : []).find(r => r.date === s.date);
-  const p2 = (typeof SEASON_PITCH2_LEDGER !== 'undefined' ? SEASON_PITCH2_LEDGER : []).find(r => r.date === s.date);
   // A slate from an earlier day that the daily run never recorded has nothing left to bet: say so plainly
   // instead of mixing tipped games into a preview.
   if (stale && s.date < seasonTodayIso() && !p1) {
@@ -71,9 +72,7 @@ function renderTodayTab() {
       <div class="pg-note"><b>Today's slate isn't loaded yet.</b> The site still holds ${_pgDay(s.date)}'s slate, which was never recorded. Run <code>./season-daily.sh</code> to fetch and record today — if NB.AI hasn't refreshed, it switches to the ESPN slate automatically from 5 PM ET. Then commit the data files and this page shows tonight's tickets.</div>
       <p class="muted">Meanwhile: <a href="#profit" onclick="seasonSetTab('profit');return false;">Profit</a> has the running total, <a href="#models" onclick="seasonSetTab('models');return false;">Models vs market</a> the scoreboard.</p></div>`;
   }
-  const pitch = p1 || buildPitches(s, { now }), fav = p2 ? p2.ticket : buildFavouritesTicket(s, now);
   const { rows, recorded } = seasonTodayRows(s);
-  const p3 = pitch3Tonight(rows, s.date);
   const trustRec = typeof seasonTrustRecord === 'function' ? seasonTrustRecord(loadSeasonLedger()) : {};
   const p4 = typeof pitch4Tonight === 'function' ? pitch4Tonight(rows, s.date) : { calls: [], shadow: [] };
   const upsets = `<div class="pg-ticket pg-main"><div class="pg-ticket-h"><b>Model upsets</b> <span class="res-tag replay">pitch-4</span> <span class="muted">our model makes the underdog the favourite by 8+ points</span></div>
@@ -81,11 +80,6 @@ function renderTodayTab() {
       <span class="muted">${c.matchup} · ours ${_pgPct(c.pModel)} · market ${_pgPct(c.pMarket)} · gap ${(c.gap * 100).toFixed(0)} pts</span></li>`).join('')}</ul>`
       : '<div class="muted">No upset call tonight — most nights have none.</div>'}
     <div class="muted pg-small">$25 straight on each, at the recorded price. Tracked from Nov 29 and read at 100 calls; 11 past seasons of the engine's ratings alone showed no edge, so this tests the injury-aware live model. ${p4.shadow.length ? `2025-26-ratings shadow: ${p4.shadow.map(c => c.team).join(', ')}.` : ''}</div></div>`;
-  const floor = pitch.tickets.find(t => t.recipe === 'floor'), edge = pitch.tickets.find(t => t.recipe === 'edge');
-  const straights = p3.legs.length ? `<div class="pg-ticket"><div class="pg-ticket-h"><b>Single picks</b> <span class="muted">model 5+ points off the market (pitch-3)</span></div><ul class="pg-legs">${p3.legs.map(l => {
-    const r = rows.find(x => String(x.id) === String(l.gameId));
-    return `<li><b>${l.team} to win ${_pgOdds(l.odds)}</b> <span class="muted">${l.matchup} · ours ${_pgPct(l.pModel)} · market ${_pgPct(l.pMarket)}</span> ${r && r.trust ? seasonRuleNote(r.trust.rule, trustRec) : ''}</li>`; }).join('')}</ul>
-    ${p3.pair ? `<div class="pg-ticket-f">Pair: ${p3.pair.legs.map(l => l.team).join(' + ')} ${_pgOdds(p3.pair.odds)}</div>` : ''}</div>` : '';
   const games = rows.slice().sort((a, b) => String(a.tip).localeCompare(String(b.tip))).map(r => {
     const pm = r.pMarket, po = r.pOursReport != null ? r.pOursReport : r.pOurs, homeFav = pm != null ? pm >= 0.5 : po >= 0.5;
     const fav = homeFav ? r.home : r.away, favP = (p) => (p == null ? null : homeFav ? p : 1 - p), odds = homeFav ? r.mlHome : r.mlAway;
@@ -101,18 +95,37 @@ function renderTodayTab() {
       <p class="muted">${p1 ? `Recorded ${p1.recordedAt ? seasonFmtTime(p1.recordedAt) : ''} by the daily run.` : '<span class="warn">Preview from the current slate — the daily run hasn\'t recorded tonight yet.</span>'}${stale ? ` <span class="warn">This slate is ${_pgDay(s.date)}, not today — run your daily routine.</span>` : ''}
       From the frozen rules; no proven edge, never a stake size. Before placing anything, run the hour-before odds pull: it checks prices against Pinnacle's fair line and names the better of FanDuel and DraftKings.</p></div>
     <div class="pg-tickets">${upsets}</div>
-    <details class="pg-details"><summary>Older tickets, still recorded for their own records (pitch-1, pitch-2, pitch-3)</summary>
-      <p class="muted pg-small">Kept running so their records stay complete; no longer the main bets. Player props are left to the ball-knower work.</p>
-      <div class="pg-tickets">
-      ${_pgTicket('Floor ticket', floor, 'Three props at the model\'s 90% line. Calibrated so far; FanDuel rarely offers these exact lines.')}
-      ${_pgTicket('Favourites ticket', fav, fav && fav.label === 'safe' ? 'All three legs 75%+ by the market. It still pays the book\'s margin on every leg.' : 'Not all three legs reach 75% by the market.')}
-      ${edge && edge.status === 'pitched' ? _pgTicket('Edge ticket', edge, 'Moneylines 8+ points off the market — an experiment; no edge against the closing line so far.') : ''}
-      ${straights}
-      </div></details>
+    <p class="muted pg-small">The older tickets (floor, favourites, edge and pitch-3 picks) still record every night for their own records: <a href="#tickets" onclick="seasonSetTab('tickets');return false;">Research → Older tickets</a>.</p>
     <h3>Every game</h3>
     <div style="overflow-x:auto"><table class="parlay-legs"><tr><th>Game</th><th>Market favourite</th><th class="num">Market</th><th class="num">Our model${recorded ? '' : ' <span class="muted">(preview)</span>'}</th><th>Notes</th></tr>${games}</table></div>
     <p class="muted pg-small">Market = DraftKings' no-vig chance. Our model uses the official injury report when the daily run recorded it (the feed-only number shows beside it when they differ). Season so far, our model is level with the closing line, not ahead of it — see Models vs market.</p>
   </div>`;
+}
+
+// Tonight's older tickets (pitch-1 floor and edge, pitch-2 favourites, pitch-3 picks): recorded when the
+// daily run has recorded them, else a preview. Shown on Research → Older tickets.
+function _pgOlderTonight(s) {
+  if (!s || !s.games.length) return '';
+  const now = Date.now();
+  const p1 = (typeof SEASON_PITCH_LEDGER !== 'undefined' ? SEASON_PITCH_LEDGER : []).find(r => r.date === s.date);
+  const p2 = (typeof SEASON_PITCH2_LEDGER !== 'undefined' ? SEASON_PITCH2_LEDGER : []).find(r => r.date === s.date);
+  if (!p1 && typeof seasonTodayIso === 'function' && s.date < seasonTodayIso()) return '';
+  const pitch = p1 || buildPitches(s, { now }), fav = p2 ? p2.ticket : buildFavouritesTicket(s, now);
+  const { rows } = seasonTodayRows(s), p3 = pitch3Tonight(rows, s.date);
+  const trustRec = typeof seasonTrustRecord === 'function' ? seasonTrustRecord(loadSeasonLedger()) : {};
+  const floor = pitch.tickets.find(t => t.recipe === 'floor'), edge = pitch.tickets.find(t => t.recipe === 'edge');
+  const straights = p3.legs.length ? `<div class="pg-ticket"><div class="pg-ticket-h"><b>Single picks</b> <span class="muted">model 5+ points off the market (pitch-3)</span></div><ul class="pg-legs">${p3.legs.map(l => {
+    const r = rows.find(x => String(x.id) === String(l.gameId));
+    return `<li><b>${l.team} to win ${_pgOdds(l.odds)}</b> <span class="muted">${l.matchup} · ours ${_pgPct(l.pModel)} · market ${_pgPct(l.pMarket)}</span> ${r && r.trust ? seasonRuleNote(r.trust.rule, trustRec) : ''}</li>`; }).join('')}</ul>
+    ${p3.pair ? `<div class="pg-ticket-f">Pair: ${p3.pair.legs.map(l => l.team).join(' + ')} ${_pgOdds(p3.pair.odds)}</div>` : ''}</div>` : '';
+  return `<h3>Tonight's older tickets — ${_pgDay(s.date)}</h3>
+    <p class="muted pg-small">${p1 ? 'Recorded by the daily run.' : 'Preview from the current slate.'} Kept running so their records stay complete; not the main bets. Player props are left to the ball-knower work.</p>
+    <div class="pg-tickets">
+      ${_pgTicket('Floor ticket', floor, 'Three props at the model\'s 90% line. Calibrated so far; FanDuel rarely offers these exact lines.')}
+      ${_pgTicket('Favourites ticket', fav, fav && fav.label === 'safe' ? 'All three legs 75%+ by the market. It still pays the book\'s margin on every leg.' : 'Not all three legs reach 75% by the market.')}
+      ${edge && edge.status === 'pitched' ? _pgTicket('Edge ticket', edge, 'Moneylines 8+ points off the market — an experiment; no edge against the closing line so far.') : ''}
+      ${straights}
+    </div>`;
 }
 
 // ---------- Profit ----------
@@ -136,12 +149,98 @@ function _pgRunningChart(perNight) {
   </svg>`;
 }
 
+// The main record: pitch-4's model upset calls from Nov 29 (recorded before tip, $25 straight at the
+// recorded price), call by call, then the user's own bets on their own track. Display only.
 function renderProfitTab() {
+  const rows = loadSeasonLedger(), P4 = SEASON_PITCH4_SPEC, sum = seasonPitch4Summary(rows), A = sum.all;
+  const pre = _p4Record(rows.filter(r => r.date < P4.firstNight && r.source !== 'backfill').map(r => pitch4Call(r)).filter(Boolean));
+  const calls = sum.calls.slice().sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
+  let run = 0;
+  const perNight = [...new Set(calls.map(c => c.date))].map(d => {
+    const g = calls.filter(c => c.date === d && c.hit != null);
+    if (!g.length) return null;
+    const profit = +g.reduce((s, c) => s + flatProfit(c.odds, c.hit, P4.stake), 0).toFixed(2);
+    run += profit;
+    return { date: d, profit, running: +run.toFixed(2) };
+  }).filter(Boolean);
+  const res = (h) => (h == null ? '<span class="pg-res open">Open</span>' : h ? '<span class="pg-res won">Won</span>' : '<span class="pg-res lost">Lost</span>');
+  const move = (c) => (c.pClose == null ? '—' : `${c.pClose >= c.pMarket ? '+' : '−'}${Math.abs((c.pClose - c.pMarket) * 100).toFixed(1)} pts`);
+  const callRows = calls.slice().reverse().map(c => `<tr><td>${_pgDayLink(c.date)}</td><td><b>${c.team} to win</b>${c.avoid ? ' <span class="pg-warn">AVOID</span>' : ''}<div class="muted pg-small">${c.matchup} · ours ${_pgPct(c.pModel)} · market ${_pgPct(c.pMarket)}</div></td>
+    <td class="num">${_pgOdds(c.odds)}</td><td class="num">${move(c)}</td><td>${res(c.hit)}</td><td class="num">${c.hit == null ? '—' : _pgMoney(+flatProfit(c.odds, c.hit, P4.stake).toFixed(2))}</td></tr>`).join('');
+  const split = (t) => (t.n ? `${t.won} of ${t.n} won` : 'none yet');
+  const older = typeof seasonAll25Summary === 'function' ? seasonAll25Summary(rows, typeof SEASON_PITCH_LEDGER !== 'undefined' ? SEASON_PITCH_LEDGER : [],
+    typeof SEASON_PITCH2_LEDGER !== 'undefined' ? SEASON_PITCH2_LEDGER : [], null).live.all : null;
+  return `<div class="ledger pg">
+    <div class="pg-hero"><div class="pg-hero-t">Model upsets — $${P4.stake} on each call since ${_pgDay(P4.firstNight)}</div>
+      <div class="pg-hero-v">${A.n ? _pgMoney(A.profit) : '—'}</div>
+      <div class="pg-hero-s">${A.n ? `${A.won} of ${A.n} won · the market expected ${A.expected} · $${A.staked} staked` : 'no graded calls yet'}${A.open ? ` · ${A.open} open` : ''} · ${sum.read}</div></div>
+    ${_pgRunningChart(perNight)}
+    <div class="pg-note"><b>Read this before the number.</b> A call is a game where our model, with the official injury report, makes the market's underdog the favourite by 8+ points; $${P4.stake} goes on that team at the price recorded before tip. The rule was set after a hot run, so those earlier calls don't count: on the recorded nights before ${_pgDay(P4.firstNight)} it went ${pre.won} of ${pre.n} (the market expected ${pre.expected}), ${_pgMoney(pre.profit)}. Eleven past seasons of the engine's ratings alone found nothing in these calls, so this tests the injury-aware live model. It is read at ${P4.readAt} calls: keep at z ≥ 2 with a profit, retire at z ≤ 0. Until then the number is mostly luck, and nothing here is a recommendation.</div>
+    <h3>Every call</h3>
+    ${calls.length ? `<div style="overflow-x:auto"><table class="parlay-legs pg-bets"><tr><th>Night</th><th>Bet</th><th class="num">Odds</th><th class="num">Line moved</th><th>Result</th><th class="num">Profit</th></tr>${callRows}</table></div>` : '<p class="muted">No calls yet — most nights have none.</p>'}
+    <p class="muted pg-small">Line moved = DraftKings' closing chance for the team minus the recorded one (a positive number means the market moved toward our call). AVOID-flagged calls are bet and tracked anyway: ${split(sum.avoid)}. The same rule on 2025-26 ratings (shadow, never bet): ${split(sum.shadow)}. Spec ${P4.version}; never a stake size.</p>
+    ${_pgUserBets(rows)}
+    <p class="muted pg-small">The older tickets (floor, favourites, edge, pitch-3) still record nightly${older && older.n ? `: $25 on every parlay and leg since Nov 8 is ${_pgMoney(older.profit)} on $${older.staked}` : ''}. Their full record and day-by-day list: <a href="#tickets" onclick="seasonSetTab('tickets');return false;">Research → Older tickets</a>.</p>
+  </div>`;
+}
+
+// The user's own bets, kept apart from the model's record: tickets from user-bets.js and straights from
+// user-legs.js, each shown at $25 (stakes weren't logged) at the price recorded for it. Open legs are graded
+// from the ledger's finals. Their legs are compared with the market's and our model's chances.
+function seasonUserBetsSummary(rows, bets, legsIn) {
+  const byId = new Map((rows || []).map(r => [String(r.id), r]));
+  const legHit = (l) => {
+    if (l.hit === true || l.hit === false) return l.hit;
+    const r = byId.get(String(l.gameId));
+    if (!r || !r.result || r.result.homeScore == null) return null;
+    return l.side === 'home' ? r.result.homeScore > r.result.awayScore : r.result.awayScore > r.result.homeScore;
+  };
+  const book = (b) => (/^FanDuel/i.test(b.oddsSource || '') ? 'FanDuel' : 'DraftKings');
+  const tickets = (bets || []).map(b => {
+    const hits = b.legs.map(legHit), out = b.result && b.result.outcome ? b.result.outcome : hits.some(h => h === false) ? 'loss' : hits.every(h => h === true) ? 'win' : null;
+    return { kind: 'parlay', date: b.date, legs: b.legs.map((l, i) => ({ team: l.team, hit: hits[i] })), odds: b.americanOdds, book: book(b), hit: out === 'win' ? true : out === 'loss' ? false : null, void: out === 'void' };
+  });
+  const straights = (legsIn || []).filter(l => l.straight).map(l => ({ kind: 'straight', date: l.date, legs: [{ team: l.team, hit: legHit(l) }], odds: l.odds, book: l.book || 'FanDuel', hit: legHit(l), void: false }));
+  const tally = (list) => { const g = list.filter(b => b.hit != null && !b.void && _flatMl(b.odds));
+    return { n: g.length, won: g.filter(b => b.hit).length, open: list.filter(b => b.hit == null && !b.void).length, staked: g.length * 25, profit: +g.reduce((s, b) => s + flatProfit(b.odds, b.hit, 25), 0).toFixed(2) }; };
+  const seen = new Set(), legs = { n: 0, won: 0, market: 0, ours: 0 };
+  for (const b of bets || []) for (const l of b.legs) {
+    const k = `${b.date}|${l.gameId}|${l.side}`, h = legHit(l);
+    if (seen.has(k) || h == null || l.pMarket == null || l.pOurs == null) continue;
+    seen.add(k); legs.n++; legs.won += h ? 1 : 0; legs.market += l.pMarket; legs.ours += l.pOurs;
+  }
+  legs.market = +legs.market.toFixed(1); legs.ours = +legs.ours.toFixed(1);
+  const all = tickets.concat(straights).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.kind === b.kind ? 0 : a.kind === 'parlay' ? -1 : 1));
+  return { tickets: tally(tickets), straights: tally(straights), legs, all };
+}
+
+function _pgUserBets(rows) {
+  const bets = typeof SEASON_USER_BETS !== 'undefined' ? SEASON_USER_BETS : [], ul = typeof SEASON_USER_LEGS !== 'undefined' ? SEASON_USER_LEGS : [];
+  if (!bets.length && !ul.some(l => l.straight)) return '';
+  const u = seasonUserBetsSummary(rows, bets, ul), T = u.tickets, St = u.straights, L = u.legs;
+  const mark = (h) => (h == null ? '' : h ? ' <span class="pos">✓</span>' : ' <span class="neg">✗</span>');
+  const res = (b) => (b.void ? '<span class="pg-res">Void</span>' : b.hit == null ? '<span class="pg-res open">Open</span>' : b.hit ? '<span class="pg-res won">Won</span>' : '<span class="pg-res lost">Lost</span>');
+  const list = u.all.map(b => `<tr><td>${_pgDay(b.date)}</td><td>${b.kind === 'parlay' ? b.legs.map(l => `${l.team}${mark(l.hit)}`).join(' + ') : `${b.legs[0].team} to win`}</td>
+    <td class="muted">${b.kind === 'parlay' ? `Parlay · ${b.legs.length} legs` : 'Straight'}</td><td class="num">${_pgOdds(b.odds)}</td><td class="muted">${b.book}</td><td>${res(b)}</td>
+    <td class="num">${b.hit == null || b.void ? '—' : _pgMoney(+flatProfit(b.odds, b.hit, 25).toFixed(2))}</td></tr>`).join('');
+  const tile = (t, label, n) => `<div class="score-tile"><div class="t">${label}</div><div class="v">${t.n ? _pgMoney(t.profit) : '—'}</div><div class="s">${t.n ? `${t.won} of ${t.n} won · $${t.staked} at $25 each` : 'none graded'}${t.open ? ` · ${t.open} open` : ''}</div></div>`;
+  return `<h3>Your bets <span class="res-tag">your own track</span></h3>
+    <p class="muted">The bets you placed, kept out of the model's record: they mix your judgement with the site's picks, so they answer a different question — whether your picks beat the price. You didn't log stakes, so each is shown at $25 like the model's calls.</p>
+    <div class="scorecard">${tile(T, 'Your parlays')}${tile(St, 'Your straight bets')}
+      <div class="score-tile"><div class="t">Your legs against the price</div><div class="v">${L.n ? `${L.won} of ${L.n}` : '—'}</div><div class="s">${L.n ? `the market expected ${L.market}, our model ${L.ours}` : 'no graded legs yet'} · each leg once a night</div></div></div>
+    <details class="pg-details"><summary>Every bet you logged (${u.all.length})</summary>
+      <div style="overflow-x:auto"><table class="parlay-legs pg-bets"><tr><th>Night</th><th>Bet</th><th>Kind</th><th class="num">Odds</th><th>Price from</th><th>Result</th><th class="num">At $25</th></tr>${list}</table></div>
+      <p class="muted pg-small">Prices: FanDuel where you gave the price you took; DraftKings (the close, or our record that day) where you didn't. Straight bets come from the legs you said you also bet on their own.</p></details>`;
+}
+
+// Research → Older tickets: tonight's older tickets, then all25-1's record ($25 on every parlay and leg).
+function renderOlderTicketsTab() {
   const S = SEASON_ALL25_SPEC, rows = loadSeasonLedger();
   const sum = seasonAll25Summary(rows, typeof SEASON_PITCH_LEDGER !== 'undefined' ? SEASON_PITCH_LEDGER : [], typeof SEASON_PITCH2_LEDGER !== 'undefined' ? SEASON_PITCH2_LEDGER : [],
     typeof SEASON_BACKFILL !== 'undefined' ? SEASON_BACKFILL : null);
   const L = sum.live, B = sum.backfill, A = L.all;
-  if (!L.nights) return '<div class="home-empty">No pitched nights yet.</div>';
+  const tonight = typeof seasonState !== 'undefined' && seasonState.slate ? _pgOlderTonight(seasonState.slate) : '';
+  if (!L.nights) return `<div class="ledger pg">${tonight}<div class="home-empty">No pitched nights yet.</div></div>`;
   const NAME = { floor: 'Floor', edge: 'Edge', favourites: 'Favourites', 'pitch-3 pair': 'pitch-3 pairs', 'pitch-3': 'pitch-3 single picks' };
   const row = (label, t, bold) => `<tr><td>${bold ? `<b>${label}</b>` : label}</td><td class="num">${t.n ? `${t.won}/${t.n}` : '—'}</td><td class="num">${t.staked ? '$' + t.staked : '—'}</td><td class="num">${t.n ? _pgMoney(t.profit) : '—'}</td><td class="num">${_pgRoi(t.roi)}</td></tr>`;
   const by = (o) => Object.entries(o).filter(([, t]) => t.n).map(([k, t]) => row(`&nbsp;&nbsp;${NAME[k] || k}`, t)).join('');
@@ -156,12 +255,12 @@ function renderProfitTab() {
       : ` Simulating every game at those same chances, the result is ${luck.z >= 0 ? luck.z.toFixed(1) + ' standard errors above' : Math.abs(luck.z).toFixed(1) + ' standard errors below'} expectation — inside ordinary luck.`)
     : '';
   return `<div class="ledger pg">
+    <div class="pg-head"><h2>Older tickets</h2><p class="muted">The floor, favourites and edge parlays and the pitch-3 picks, pitched from Nov 8 and still recorded every night so their records stay complete. Since Nov 29 the main bet is the model's upset calls (Profit); these are kept here, not recommended.</p></div>
+    ${tonight}
+    <h3>Their record</h3>
     <div class="pg-hero"><div class="pg-hero-t">$${S.stake} on every parlay and leg since ${_pgDay(S.firstNight)}</div>
       <div class="pg-hero-v">${_pgMoney(A.profit)}</div>
       <div class="pg-hero-s">${A.won} of ${A.n} bets won · $${A.staked} staked · ROI ${_pgRoi(A.roi)} · ${L.nights} recorded nights</div></div>
-    ${typeof seasonPitch4Summary === 'function' ? (() => { const p4 = seasonPitch4Summary(rows), P = p4.all, P4 = SEASON_PITCH4_SPEC;
-      return `<div class="scorecard"><div class="score-tile"><div class="t">Model upsets — pitch-4, from ${_pgDay(P4.firstNight)}</div><div class="v">${P.n ? _pgMoney(P.profit) : '—'}</div>
-        <div class="s">${P.n ? `${P.won} of ${P.n} won vs ${P.expected} expected (z ${P.z}) · $${P.staked} staked` : 'no graded calls yet'}${P.open ? ` · ${P.open} open` : ''} · ${p4.read}. The main bet from Nov 29; the older tickets below keep their own record.</div></div></div>`; })() : ''}
     ${_pgRunningChart(sum.perNight)}
     <div class="pg-note"><b>Read this before the number.</b> At the prices we took, the market's own chances expected ${_pgMoney(A.expected)}${expPct != null ? ` (${_pgRoi(expPct)})` : ''} on these bets, and the price check against Pinnacle's sharper line (shop-2, Nov 8–18) put the same bets about 4% below fair.${luckLine}</div>
     <div style="overflow-x:auto"><table class="parlay-legs"><tr><th>Recorded nights</th><th class="num">Won</th><th class="num">Staked</th><th class="num">Profit</th><th class="num">ROI</th></tr>
@@ -178,8 +277,7 @@ function renderProfitTab() {
 }
 
 // Every bet, day by day, newest first: what the $25 went on, at what price, and what came back.
-// The same bets and dollars as the totals above (all25-1); pitch-4's upset calls are listed under
-// their day with their own record, since the tile above counts them apart. Display only.
+// The same bets and dollars as the totals above (all25-1). Display only.
 const _PG_TICKET = { floor: 'Floor parlay', edge: 'Edge parlay', favourites: 'Favourites parlay', 'pitch-3 pair': 'pitch-3 pair', 'pitch-3': 'Single pick' };
 function _pgBetRow(b, ticket) {
   const S = SEASON_ALL25_SPEC, priced = b.odds != null && _flatMl(b.odds);
@@ -190,21 +288,17 @@ function _pgBetRow(b, ticket) {
 }
 function _pgBetsByDay(sum, rows) {
   const S = SEASON_ALL25_SPEC, per = new Map(sum.perNight.map(n => [n.date + '|' + n.source, n]));
-  const p4 = typeof pitch4Tonight === 'function' && typeof SEASON_PITCH4_SPEC !== 'undefined' ? SEASON_PITCH4_SPEC : null;
   const days = sum.nights.slice().sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
   if (!days.length) return '';
   const html = days.map((n, i) => {
     const t = per.get(n.date + '|' + n.source), bets = n.parlays.concat(n.legs), priced = bets.filter(b => b.odds != null && _flatMl(b.odds) && !b.void);
     const open = bets.filter(b => b.hit == null && !b.void).length, staked = priced.length * S.stake;
-    const calls = p4 && n.source === 'live' && n.date >= p4.firstNight ? pitch4Tonight(rows, n.date).calls : [];
     const head = `<span class="pg-day-d">${_pgDay(n.date)}</span>${n.source === 'backfill' ? '<span class="res-tag replay">backfilled</span>' : ''}
       <span class="pg-day-s">${bets.length ? `${bets.length} bet${bets.length === 1 ? '' : 's'} · $${staked} staked${open ? ` · ${open} open` : ''}` : 'no tickets'}</span>
       <span class="pg-day-p">${t && (t.parlays.n || t.legs.n) ? _pgMoney(t.profit) : open ? '<span class="muted">pending</span>' : '—'}</span>`;
-    const p4Rows = calls.map(c => _pgBetRow({ kind: 'leg', label: c.team, odds: c.odds, hit: c.hit, void: false }, `Model upset${c.avoid ? ' · AVOID' : ''}`)).join('');
     return `<details class="pg-day"${i === 0 ? ' open' : ''}><summary>${head}</summary>
       <div style="overflow-x:auto"><table class="parlay-legs pg-bets"><tr><th>Bet</th><th>Ticket</th><th class="num">Odds</th><th class="num">Stake</th><th>Result</th><th class="num">Profit</th></tr>
       ${bets.map(b => _pgBetRow(b, _PG_TICKET[b.recipe] ? (b.kind === 'leg' && b.recipe !== 'pitch-3' ? `Leg · ${_PG_TICKET[b.recipe].replace(' parlay', '')}` : _PG_TICKET[b.recipe]) : b.recipe)).join('') || '<tr><td colspan="6" class="muted">No tickets this night.</td></tr>'}
-      ${p4Rows ? `<tr><td colspan="6" class="pg-bets-sub">Model upsets (pitch-4) — counted in their own tile above, not in this night's total</td></tr>${p4Rows}` : ''}
       </table></div></details>`;
   }).join('');
   return `<h3>Every bet, day by day</h3>

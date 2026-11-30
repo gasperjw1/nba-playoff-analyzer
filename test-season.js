@@ -2006,6 +2006,7 @@ console.log('TEST 41: main pages and the models-vs-market scoreboard (pages.js, 
   c.seasonSetTab('pitch'); c.seasonSetTab('today'); c.seasonSetTab('research');
   assert(c.seasonState.tab === 'pitch', 'Research returns to the sub-tab last opened');
   assert(c.renderResearchNav().includes('Ledger &amp; Scoring') || c.renderResearchNav().includes('Ledger & Scoring'), 'the Research sub-nav lists the older tabs');
+  assert(c.renderResearchNav().includes('Older tickets'), 'Research has the Older tickets sub-tab');
   // Scoreboard by hand: three settled games, close no-vig from DraftKings' close.
   const imp = (a) => (a < 0 ? -a / (-a + 100) : 100 / (a + 100)), nv = (h, a) => imp(h) / (imp(h) + imp(a));
   const g = (id, pOurs, close, home, away) => ({ id, date: '2026-11-10', home: 'H', away: 'A', pOurs, pMarket: 0.5, close: { mlHome: close[0], mlAway: close[1] }, result: { homeScore: home, awayScore: away } });
@@ -2024,8 +2025,8 @@ console.log('TEST 41: main pages and the models-vs-market scoreboard (pages.js, 
   c.SEASON_PITCH_LEDGER = []; c.SEASON_BACKFILL = null;
   c.SEASON_PITCH2_LEDGER = [{ date: '2026-11-10', ticket: { status: 'pitched', price: -150, legs: [{ type: 'ml', game: '1', side: 'home', team: 'H', odds: -300, pNoVig: 0.73, result: { outcome: 'hit' } }], result: { outcome: 'win' } } }];
   c.loadSeasonLedger = () => rows;
-  const profit = c.renderProfitTab();
-  assert(profit.includes('on every parlay and leg since') && profit.includes('Read this before the number') && profit.includes('+$16.67'), 'Profit page renders the total (−150 win = +$16.67) with the expectation note');
+  const profit = c.renderOlderTicketsTab();
+  assert(profit.includes('Older tickets') && profit.includes('on every parlay and leg since') && profit.includes('Read this before the number') && profit.includes('+$16.67'), 'Older tickets renders the all25 total (−150 win = +$16.67) with the expectation note');
   assert(!profit.includes('Backfilled nights —'), 'no backfill section without backfilled nights');
   // Every bet, day by day: the parlay (−150, won +$16.67) and its −300 leg (won +$8.33) listed under their night.
   assert(profit.includes('Every bet, day by day') && profit.includes('Favourites parlay') && profit.includes('H to win') && profit.includes('Leg · Favourites')
@@ -2035,7 +2036,7 @@ console.log('TEST 41: main pages and the models-vs-market scoreboard (pages.js, 
   {
     const keep = c.SEASON_PITCH_LEDGER;
     c.SEASON_PITCH_LEDGER = [{ date: '2026-11-12', tickets: [{ recipe: 'floor', status: 'pitched', result: null, legs: [{ type: 'prop', player: '9', name: 'P Nine', stat: 'pra', line: 20.5, p: 0.9 }] }] }];
-    const po = c.renderProfitTab();
+    const po = c.renderOlderTicketsTab();
     assert(po.includes('P Nine PRA over 20.5') && po.includes('Floor parlay') && po.includes('not priced') && po.includes('class="pg-res open"') && po.includes('pending'),
       'open night: bets marked open, floor parlay unpriced, night pending');
     c.SEASON_PITCH_LEDGER = keep;
@@ -2043,10 +2044,16 @@ console.log('TEST 41: main pages and the models-vs-market scoreboard (pages.js, 
   // A backfilled night: a +120 ticket won (+$30) and its −110 leg won (+$22.73) → +$52.73 apart; combined with the recorded +$16.67 + leg.
   c.SEASON_BACKFILL = { nights: [{ date: '2026-11-21', pitch1: [], pitch3: { legs: [], pair: null },
     pitch2: { status: 'pitched', price: 120, legs: [{ type: 'ml', game: 'b1', side: 'home', team: 'B', odds: -110, pNoVig: 0.5, result: { outcome: 'hit' } }], result: { outcome: 'win' } } }] };
-  const pb = c.renderProfitTab(), recTotal = c.seasonAll25Summary(rows, [], c.SEASON_PITCH2_LEDGER, null).live.all.profit;
+  const pb = c.renderOlderTicketsTab(), recTotal = c.seasonAll25Summary(rows, [], c.SEASON_PITCH2_LEDGER, null).live.all.profit;
   const combined = (recTotal + 30 + 250 / 11).toFixed(2);
   assert(pb.includes('Backfilled nights — ') && pb.includes('not in the total above') && pb.includes('+$52.73') && pb.includes(`+$${combined}`), `backfill section: its own total (+$52.73) and the combined total (+$${combined})`);
   c.SEASON_BACKFILL = null;
+  // Profit is pitch-4's record now: no calls in these rows, so no graded calls, and the older total is a pointer.
+  {
+    const pp = c.renderProfitTab();
+    assert(pp.includes('Model upsets — $25 on each call since') && pp.includes('no graded calls yet') && pp.includes('Research → Older tickets') && !pp.includes('Every bet, day by day') && !pp.includes('undefined'),
+      'Profit shows the upset-call record and points to the older tickets');
+  }
   assert(c.renderModelsTab().includes('Models vs market') && c.renderModelsTab().includes('Our model'), 'Models page renders the scoreboard');
   c.seasonState.slate = c.SEASON_SLATE_SNAPSHOT;
   const today = c.renderTodayTab();
@@ -2090,6 +2097,25 @@ console.log('TEST 42: model upset calls (pitch4.js, spec pitch-4)');
   slate.games = [{ id: 'a' }];   // non-empty so the page renders; rows come from the ledger
   const html = c.renderTodayTab();
   assert(html.includes('Model upsets') && html.includes('Ha to win +130') && html.includes('AVOID-flagged: bet and tracked anyway') && html.includes('Roster changes rule'), 'Today shows the night\'s upset calls with their AVOID and rule tags');
+  assert(!html.includes('Floor ticket') && html.includes('Research → Older tickets'), 'Today leaves the older tickets to Research → Older tickets');
+  // Profit: one won call (+130, +$32.50) and one lost AVOID call (−$25) graded, one open; the Nov 28 call is before the freeze.
+  c.SEASON_USER_BETS = []; c.SEASON_USER_LEGS = [];
+  const pp = c.renderProfitTab();
+  assert(pp.includes('+$7.50') && pp.includes('1 of 2 won') && pp.includes('1 open') && pp.includes('Ha to win') && pp.includes('Every call') && pp.includes('2 of 100 graded calls'),
+    'Profit: the record from Nov 29 with every call, +$32.50 − $25 = +$7.50');
+  assert(pp.includes('it went 1 of 1') && !pp.includes('Your bets'), 'the pre-freeze call is shown as seen data; no user bets, no section');
+  // Your bets: a two-leg ticket graded from the ledger (one leg final, one open → open), a lost ticket, and a straight.
+  c.SEASON_USER_BETS = [
+    { date: '2026-11-29', americanOdds: 250, oddsSource: 'FanDuel prices the user took', result: null, legs: [{ gameId: 'a', team: 'Ha', side: 'home', hit: null, pOurs: 0.55, pMarket: 0.42 }, { gameId: 'f', team: 'Hf', side: 'home', hit: null, pOurs: 0.6, pMarket: 0.4 }] },
+    { date: '2026-11-29', americanOdds: 300, oddsSource: 'DraftKings closing moneylines', result: null, legs: [{ gameId: 'a', team: 'Ha', side: 'home', hit: null, pOurs: 0.55, pMarket: 0.42 }, { gameId: 'c', team: 'Ac', side: 'away', hit: null, pOurs: 0.65, pMarket: 0.3 }] },
+  ];
+  c.SEASON_USER_LEGS = [{ date: '2026-11-29', gameId: 'a', team: 'Ha', side: 'home', odds: 140, book: 'FanDuel', straight: true }, { date: '2026-11-29', gameId: 'c', team: 'Hc', side: 'home', odds: -280, book: 'FanDuel' }];
+  const u = c.seasonUserBetsSummary(c.loadSeasonLedger(), c.SEASON_USER_BETS, c.SEASON_USER_LEGS);
+  assert(u.tickets.n === 1 && u.tickets.won === 0 && u.tickets.open === 1 && u.tickets.profit === -25, 'tickets: the one with a lost leg is lost, the one with an open leg stays open');
+  assert(u.straights.n === 1 && u.straights.won === 1 && u.straights.profit === 35, 'straights: only legs marked straight, +140 won = +$35');
+  assert(u.legs.n === 2 && u.legs.won === 1 && Math.abs(u.legs.market - 0.7) < 1e-9 && Math.abs(u.legs.ours - 1.2) < 1e-9, 'legs: each graded leg once a night (Ha won once, Ac lost), against the market and our model');
+  const pu = c.renderProfitTab();
+  assert(pu.includes('Your bets') && pu.includes('your own track') && pu.includes('Ha <span class="pos">✓</span> + Hf') && pu.includes('DraftKings') && pu.includes('+$35.00') && !pu.includes('undefined'), 'Profit lists your bets on their own track');
 }
 
 console.log(`\n${passed} passed, ${failed} failed`);
