@@ -6,7 +6,7 @@ after the game, nothing fancier. Calls are never edited after they are written; 
 mind before tip I add a line saying so. This file is separate from the math model and from the
 pre-registered studies in BASKETBALL_PLAN.md.
 
-Record: live 3-2 (game 1-1, player 2-1) through 11-27. Retro (blind backfill, training only) 5-6 with 1 void (game 2-2, player 3-4) for 11-28.
+Record: live 9-6 (game 3-2, player 6-4) through 11-29; prop parlays 0-2. Retro (blind backfill, training only) 5-6 with 1 void (game 2-2, player 3-4) for 11-28.
 
 ---
 
@@ -371,3 +371,176 @@ Live record going in: 3-2. Grade after the games; the final injury report decide
 plays, the Hawks +5.5 lean gets weaker (he is the natural Jalen Johnson defender) and the Johnson
 20/10 call gets harder. Denver's report is clean. Lines: NY -5.5 / 218.5, DET -4.5 / 206.5,
 DEN -2.5 / 223.5, CLE -1.5 / 241.5. No call changes; voids decided at tip.
+
+### Grading (Mon 11-30, from the ESPN box scores and the DraftKings close)
+
+Pre-tip facts that decided the conditionals: Hart inactive (so the Hawks call is graded as a
+like), Anunoby played 32 minutes, Cade out, Banchero out, Black active, Quickley played 33
+minutes. Giannis was pulled from the starting lineup minutes before tip with Achilles soreness
+and came off the bench for the first time in 11 years.
+
+| # | Call | Result | Hit? |
+|---|------|--------|------|
+| 1 | Heat -1.5 (closed CLE -1.5) | MIA 124-119 | HIT |
+| 2 | Giannis 28+ pts | 36 on 13-23, 10-11 FT, 32 min off the bench, fouled out | HIT |
+| 3 | Giannis 12+ reb | 9 | MISS |
+| 4 | Hawks +5.5, like (Hart out; closed NY -5.5) | ATL 132-108, never trailed | HIT |
+| 5 | Jalen Johnson 20+ and 10+ | 26 and 12 in 29 min | HIT |
+| 6 | Brunson 22+ | 20 on 8-17 in 31 min, down 24 | MISS |
+| 7 | Pistons -4.5 (closed -3.5) | ORL 108-101; ORL 51-31 on the glass, 20 offensive boards | MISS |
+| 8 | Joe 3+ threes | 4-7, 23 pts | HIT |
+| 9 | Barnes 25+ | 41 (career-high tie), 10 reb, 16-29 | HIT |
+| 10 | Jokic 10+ ast | 4 (24 pts, 8 reb) | MISS |
+| – | DEN@TOR side (passed) | TOR 118-105; Quickley played, 14 ast | – |
+| – | Murray (passed) | 18 on 7-19, 0-5 from three | right to pass |
+
+Night 6-4 (game 2-1, player 4-3). Prop parlay (Giannis 12+ reb, Joe 3+ threes, Barnes 25+):
+LOST on the first leg again; the other two cashed. Live record now 9-6 (game 3-2, player 6-4),
+parlays 0-2.
+
+### Review, written 11-30
+
+**Giannis, twice over.** I moved from points to rebounds because of Friday's foul trouble, and
+the night did the exact opposite: 36 points on 11 free throws against Allen, and 9 rebounds in
+32 bench minutes with six fouls. Two nights, two Giannis calls, both times the right read on the
+matchup (no second rim body) and the wrong stat. The lesson is not "pick the other one"; it is
+that his points and rebounds trade off with how the game uses him, and a parlay leg on a single
+Giannis stat is a coin flip even when the matchup read is right. Both parlays died on him. Next
+time the leg is a combined number (points plus rebounds) or he is not in the parlay.
+
+**The Hawks and Johnson.** Right for the reason given: five Knicks rotation players out, Atlanta's
+defense, Johnson with no Anunoby-sized body on him for long stretches. Anunoby did play and it did
+not matter; the Hawks never trailed and had eight scorers. First dog like of the track, and it won
+by 24.
+
+**Brunson.** Missed by two, and the miss is the script: down 24, he sat the fourth after 31
+minutes. The spread was 5.5, under my ten-point rule, so the rule did not fire. The floor call is
+still a floor call in a competitive game; it has no protection against a blowout either way. I will
+keep writing it but not in a parlay.
+
+**Pistons.** This is the one that hurts, because the reasoning was "stop fading what I like" and
+the read on Detroit without Cade was fine. What I missed was specific and findable: Orlando had 20
+offensive rebounds against a Detroit frontcourt of Reed and Collins without Duren, and Franz got
+to the line 14 times. The same Orlando team lost by 18 here Tuesday, and I took that as the
+matchup when it was one game. The rest edge and the back-to-back were real and worth about nothing
+against a 51-31 rebounding margin. Note for the file: Detroit without Duren cannot rebound, and
+Orlando is big; that was in my own Nov 17 scouting entry on Orlando ("their size punishes
+small-centre teams").
+
+**Joe and Barnes.** Role-and-volume calls are now 4-for-4 live (Joe twice, Hield retro, and
+Barnes as the star-volume version). Barnes went for 41 with Barrett out and Quickley back, which
+is the "usage goes up, not down" line coming true. These are the calls the parlay should be
+built from, and they have been; the problem has been the third leg.
+
+**Jokic.** Four assists is a read I had wrong: Toronto's rotation was not "in flux", Quickley
+played and ran the game, and Denver's shooters went 0-5 (Murray) from three. An assist call
+depends on teammates making shots, which makes it an efficiency call in disguise. Same family as
+Miller and Siakam: 0-for-3 now.
+
+**What I take into Monday.** The parlay has to be three volume legs, and Giannis is not a volume
+leg. Check the rebounding matchup before any side involving Detroit without Duren. Dog likes
+built on a depleted opponent are 1-0; dog leans are still a coin flip. The floor call survives but
+stays out of tickets.
+
+---
+
+## 2026-11-30 (Mon) — live column, written Mon 11:10 ET
+
+Seven games; I am writing five and passing the two I cannot read (Spurs -13.5 at Milwaukee is
+over the ten-point rule, Pelicans-Kings is two teams I have not watched). Prices are DraftKings
+at 10:54 ET from the ESPN odds feed. Injury list is ESPN's running list; the final report at
+5:30 decides the conditionals. Rules in force: no player calls at a spread of 10 or more; parlay
+legs are volume calls only; Giannis is not on this slate so that one is moot.
+
+### What I read since Sunday
+
+**Nuggets** are on the second night after losing in Toronto, their fourth city in six days
+(Dallas at home, Utah, Toronto, Detroit). The pattern in the three games: they get beaten in
+the paint (68-38 against Dallas) and from three (7-of-30 in Toronto), and the bench is DeRozan,
+Strawther, Jones and whoever. Jokic 24-8-4, 17-9-15, 18-11-5; Murray 18 on 0-for-5 from three
+after 36. Tyus Jones is the only tag. **Pistons** are also on the second night. Without Cade,
+Duren and Robinson they are 5-1, and the one loss was Sunday to Orlando's 20 offensive rebounds
+against Reed and Collins. Joe has 21, 22, 23 with 5, 5, 4 threes; the bench outscored the starters
+two games running (60 and 55). Detroit scores on the break (19, 24, 22 fast-break points).
+
+**Lakers** are 16-4, 12 of 14, and on the second night after winning in Memphis; third road game
+in four nights. Doncic 28, 31, 38 on 24, 31, 27 shots; Reaves back and scoring (21, 27); Kessler
+12, 13, 16 rebounds in his last three. They lost at San Antonio by three on a 1-for-13 Doncic night
+from deep. **Rockets** are 15-5, three straight home wins by 12, 12 and 38, starters rested after
+sitting most of the fourth Sunday. Durant 32, 20, 16; Sengun 20, 23, 21; Amen Thompson 20, 18, 20.
+Adams is out, which leaves Sengun as the only big with size against Kessler. Houston wins the
+paint at home (54, 52, 66).
+
+**Celtics** have lost two straight, 86 points with 26 turnovers against Atlanta and by 21 in San
+Antonio, and are on the second night. Tatum 41, 20, 23; Queta is still the only centre and had 22
+rebounds Friday. My rule from week one stands: never Boston as a favourite. **Mavericks** have won
+three straight (Utah, Denver by 19, Phoenix) and are rested since Saturday. Flagg 28, 24-and-12,
+34 on 17, 17, 27 shots, 42 minutes Saturday. Gafford and Martin are day-to-day; if Gafford sits the
+rim is Morez Johnson, and the "Boston cannot handle size" read gets thinner.
+
+**Thunder** have lost four straight, the last at Milwaukee as a 13.5-point favourite, with Jalen
+Williams, Topic, Sorber and Mara out. SGA 38, 32, 31 on 30, 26, 27 shots; Ajay Mitchell 12, 25,
+24; Hartenstein 2 points and 1-of-7 Saturday. The depth that made them champions is not there and
+a 10-10 team is not 8.5 better than anyone, which is the read that won the Bucks lean Saturday.
+**Nets** beat Charlotte by two after leading by 27, lost by 24 in Toronto, beat Milwaukee. Randle
+28, 21, 28 on 16-18 shots every night; Porter 23, 17, 12; Sharpe 19 and 12. They play hard at
+home and get blown out on the road, which is what my Nov 17 entry said.
+
+**Wizards** lost by 25 at home to Orlando without Davis (illness) and scored 91; with him they
+scored 116 against Boston (Davis 33 and 13). He is not on today's list, which I read as back.
+**Hornets** have lost seven straight; Coby White 37 and Naz Reid 27 Saturday, Miller 1-of-14.
+Knueppel and Schroder out. The line moved from CHA -2.5 to -3.5, which is a Davis question I
+cannot answer until 5:30.
+
+### The column
+
+**Nuggets at Pistons (7:00). DET -1.5, total 218.5, DEN +105.**
+1. Pistons -1.5, lean. Denver's fourth city in six days against a team that runs (22 fast-break
+   points a night) and whose bench has outscored its starters twice. The counter is Jokic against
+   Reed and Collins with no Duren, which is why it is a lean and not a like.
+2. Jokic 10+ rebounds, like. 8, 9, 11 his last three against real centres; Detroit just gave up
+   20 offensive rebounds to Carter and Bitadze. Void if he sits the back-to-back.
+3. Isaiah Joe 3+ threes, like. 4, 5, 5 made, 7-12 attempts, 27-33 minutes with Cade out. Void if
+   Cade is a surprise active.
+
+**Lakers at Rockets (7:30). HOU -7.5, total 221.5, LAL +201.**
+4. Side: pass. Lakers on the second night, third road game in four, against rested Houston size at
+   home is a Houston read, but 7.5 against a 16-4 team is the price of that read and I have no edge
+   on it.
+5. Doncic 30+ points, like. 28, 31, 38 on 24-31 shots; he takes the shots whatever the matchup, and
+   Amen Thompson on him lowers the percentage, not the attempts. Void if he sits the back-to-back.
+6. Kessler 12+ rebounds, like. 12, 13, 16 his last three, and Adams is out, so Houston's second
+   big is Jabari Smith. A volume-rebounding call against a team that lives in the paint.
+
+**Celtics at Mavericks (8:00). BOS -2.5 (opened -4.5), total 217.5, DAL +120.**
+7. Mavericks +2.5, like. Boston as a favourite on the second night after 86 and 105 points, against
+   a rested team that has won three straight and whose best player is going for 28-34. Downgrade to
+   lean if Gafford is out.
+8. Flagg 25+ points, like. 28, 24, 34 on 17-27 shots, 42 minutes Saturday, and Boston has no wing
+   defender to put on him with Hauser and Gonzalez starting. Volume call.
+9. Tatum: pass. 41 then 20 then 23 on the second night; chasing either way.
+
+**Thunder at Nets (7:30). OKC -8.5, total 225.5, BKN +270.**
+10. Nets +8.5, lean. A 10-10 Thunder team on a four-game skid is not 8.5 better than a Nets team
+    at home, where they compete. Lean because Brooklyn also blows 27-point leads.
+11. SGA 30+ points, like. 38, 32, 31 on 26-30 shots, and Brooklyn's defence gave Toronto 124 and
+    Charlotte 116. The blowout caveat applies, but Oklahoma City has not blown anyone out in a week.
+12. Randle 22+ points, lean. 28, 21, 28 on 16-18 shots; Oklahoma City's wings without Williams are
+    Peavy and Kenrich Williams.
+
+**Wizards at Hornets (7:00). CHA -3.5, total 213.5, WSH +131.**
+13. Side: pass. It is a Davis question and the line already moved on it.
+14. Davis 25+ points, like, void if he is out. 33 and 13 against Boston, 36-22-33 before that, and
+    Charlotte's centres are Kalkbrenner and Diabate.
+
+**Passed games.** Spurs -13.5 at Milwaukee: over the ten-point rule, no calls. Pelicans at Kings:
+two teams I have not read; no calls.
+
+**Prop parlay, in order.** Isaiah Joe 3+ threes; Flagg 25+ points; SGA 30+ points. All three are
+volume legs: Joe needs attempts (4-for-4 live for this family), Flagg takes 17-27 shots in a game
+priced as a coin flip, SGA takes 26-30 shots and his team has not been far enough ahead to sit him.
+Doncic 30+ is the fourth leg if you want one, but the back-to-back and Thompson make it the one I
+trust least of the four. No Giannis on this slate, so the lesson from the last two nights is not
+tested tonight.
+
+Live record going in: 9-6, parlays 0-2. Grade after the games; the 5:30 report decides the voids.

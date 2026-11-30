@@ -2003,7 +2003,7 @@ console.log('TEST 41: main pages and the models-vs-market scoreboard (pages.js, 
     assert(html.includes('Ball knower') && html.includes('Prop parlay') && html.includes(`night ${c.BALL_KNOWER_COLUMNS.length} of ${c.BALL_KNOWER_COLUMNS.length}`) && !html.includes('undefined'), 'Ball knower tab opens on the latest night with its parlay and game cards');
     assert(c.seasonBallSelected().date === latest && !html.includes('bk-card-open'), 'latest night selected; game cards start collapsed');
     c.seasonBallStep(-1); html = c.renderBallTab();
-    assert(c.seasonBallSelected().date < latest && html.includes('retro'), 'the left arrow steps to the previous night and shows its tag');
+    assert(c.seasonBallSelected().date < latest && /class="res-tag[^"]*">(live|retro)/.test(html), 'the left arrow steps to the previous night and shows its live or retro tag');
     c.seasonBallToggle(`${c.seasonBallSelected().date}:0`); html = c.renderBallTab();
     assert(html.includes('bk-card-open') && html.includes('Call and why'), 'clicking a game card opens its calls with reasons and results');
     c.seasonState.tab = 'ball'; c.seasonWriteHash(); c.seasonState.tab = 'today';
