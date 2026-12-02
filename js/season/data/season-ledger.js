@@ -13382,6 +13382,23 @@ const SEASON_LEDGER = [
   "source": "nb.ai",
   "engine": "2026-11-07.rotcap",
   "recordedAt": "2026-12-02T02:51:07.957Z",
-  "result": null
+  "result": {
+   "homeScore": 104,
+   "awayScore": 113,
+   "settledAt": "2026-12-02T06:42:57.014Z"
+  },
+  "close": {
+   "mlHome": -179,
+   "mlAway": 150,
+   "spreadHome": -4.5,
+   "total": 220.5,
+   "book": "DraftKings",
+   "open": {
+    "mlHome": -141,
+    "mlAway": 119,
+    "spreadHome": -3.5,
+    "total": 221.5
+   }
+  }
  }
 ];
