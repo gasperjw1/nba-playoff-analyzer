@@ -10,8 +10,8 @@
 // ============================================================
 const SEASON_BACKFILL = {
  "note": "Reconstructed after the fact (2026-11-26 for Nov 19–25; Nov 28 added 2026-11-29 and Dec 1 added 2026-12-02, when the daily record ran only after tip) for the days the daily record did not run before tip. Display only: no live score, ticket record or tracker counts these rows.",
- "method": "Model: replay-9 (engine 2026-11-07.rotcap), box scores before the day and the official injury report 60+ minutes before tip. Price: DraftKings close, standing in for the record-time price. Tickets: the frozen pitch-1/pitch-2/pitch-3/flat-1 code on that slate, \"recorded\" one hour before the first tip. pWalk: Claude's day-by-day pick, written before each day's results were fetched (WALK_2026-11-19_25.md). Dec 1 (night.method \"snapshot\"): not the replay — the 6:04 PM NB.AI snapshot run through the --record code path as of 6:05 PM ET, with the official injury report out by then, priced at the snapshot's DraftKings line.",
- "generatedAt": "2026-12-02T05:05:37.980Z",
+ "method": "Model: replay-9 (engine 2026-11-07.rotcap), box scores before the day and the official injury report 60+ minutes before tip. Price: DraftKings close, standing in for the record-time price. Tickets: the frozen pitch-1/pitch-2/pitch-3/flat-1 code on that slate, \"recorded\" one hour before the first tip. pWalk: Claude's day-by-day pick, written before each day's results were fetched (WALK_2026-11-19_25.md). Dec 1 (night.method \"snapshot\"): not the replay — the 6:04 PM NB.AI snapshot run through the --record code path as of 6:05 PM ET, with the official injury report out by then, priced at the snapshot's DraftKings line. Dec 1 (night.method \"snapshot\"): not the replay — the 6:04 PM NB.AI snapshot run through the --record code path as of 6:05 PM ET, with the official injury report out by then, priced at the snapshot's DraftKings line.",
+ "generatedAt": "2026-12-02T05:48:56.655Z",
  "from": "2026-11-19",
  "to": "2026-12-01",
  "rows": [
@@ -6309,7 +6309,11 @@ const SEASON_BACKFILL = {
        "sd": 11.49,
        "min": 37.4,
        "rank": 1,
-       "p": 0.9056
+       "p": 0.9056,
+       "result": {
+        "outcome": "hit",
+        "actual": 27
+       }
       },
       {
        "type": "prop",
@@ -6327,7 +6331,11 @@ const SEASON_BACKFILL = {
        "sd": 11.95,
        "min": 36.8,
        "rank": 1,
-       "p": 0.9055
+       "p": 0.9055,
+       "result": {
+        "outcome": "hit",
+        "actual": 52
+       }
       },
       {
        "type": "prop",
@@ -6345,14 +6353,24 @@ const SEASON_BACKFILL = {
        "sd": 11.55,
        "min": 36.6,
        "rank": 1,
-       "p": 0.903
+       "p": 0.903,
+       "result": {
+        "outcome": "hit",
+        "actual": 23
+       }
       }
      ],
      "p": 0.7405,
      "fairAmerican": -285,
      "price": null,
      "quote": null,
-     "result": null
+     "result": {
+      "outcome": "win",
+      "legsHit": 3,
+      "legsVoid": 0,
+      "units": null,
+      "settledAt": "backfill"
+     }
     },
     {
      "recipe": "edge",
@@ -6736,7 +6754,7 @@ const SEASON_BACKFILL = {
      "side": "home",
      "odds": -185,
      "close": null,
-     "hit": null
+     "hit": false
     },
     {
      "date": "2026-12-01",
@@ -6752,8 +6770,8 @@ const SEASON_BACKFILL = {
  ],
  "summary": {
   "floor": {
-   "n": 8,
-   "won": 7
+   "n": 9,
+   "won": 8
   },
   "edge": {
    "n": 2,
@@ -6786,14 +6804,14 @@ const SEASON_BACKFILL = {
    "margin": 0.5278
   },
   "flat": {
-   "n": 38,
+   "n": 39,
    "won": 20,
-   "open": 2,
-   "beWins": 24.15,
-   "z": -1.41,
-   "staked": 950,
-   "profit": -174.82,
-   "margin": -0.184
+   "open": 1,
+   "beWins": 24.79,
+   "z": -1.61,
+   "staked": 975,
+   "profit": -199.82,
+   "margin": -0.2049
   }
  }
 };
