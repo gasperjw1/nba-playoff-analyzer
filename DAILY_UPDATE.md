@@ -2,10 +2,17 @@
 
 ## 📌 2026-27 Regular Season — run these yourself
 
+**Mornings first (from 2026-12-03).** On the same 134 live games, the market improved about four times
+more from the open to the close than our model did from the 9 AM report to tip. In the morning the model
+is level with the line and often points where it will move; by tip-off that's gone. So the record that
+matters is the one between **11:00 AM and 1:00 PM ET**. morning-1 had 0 rows before this because NB.AI
+is usually stale then, and the ESPN fallback waited until 5 PM. In the window, the script now records
+from ESPN at once.
+
 ```bash
-./season-daily.sh            # any time: settles yesterday; from 11 AM ET also records tonight (once per day each)
-# morning-1 (MORNING_SPEC.md): the first record between 11:00 AM and 1:00 PM ET also writes the morning rows
-# (our number + DraftKings now, from ESPN, no credits). Record later and that day simply has none. Commit morning-ledger.js.
+./season-daily.sh            # run between 11:00 AM and 1:00 PM ET: settles yesterday, records tonight, writes the morning rows (ESPN fallback if NB.AI is stale)
+# Run it again after NB.AI refreshes (early afternoon) or after the ~5:30 PM injury report: the main ledger rows are replaced before tip,
+# the morning rows (morning-1, MORNING_SPEC.md: our number + DraftKings at that moment) never are. Commit morning-ledger.js with the rest.
 ```
 ```bash
 ./season-daily.sh --espn     # NB.AI stale or down? record from ESPN now (automatic from 5 PM ET); review its 'check:' lines; a later NB.AI run replaces these rows before tip-off

@@ -7,6 +7,11 @@
 #   from 11:00 ET   snapshot the NB.AI feed + record tonight's predictions
 #                   (the feed refreshes early afternoon; before that it is
 #                   usually yesterday's slate, which --record refuses)
+#   11:00–13:00 ET  the morning window (morning-1, MORNING_SPEC.md): if NB.AI
+#                   is still stale, record from the ESPN fallback right away,
+#                   so the morning rows (our number + DraftKings' price at that
+#                   moment) are written. They are never replaced; the main
+#                   ledger rows are, by a later NB.AI run before tip-off.
 #   from 17:00 ET   if NB.AI is still stale or unreachable, record from the ESPN fallback
 #                   slate instead (fetch-slate.js --espn). The day stays
 #                   open, so a later run records from NB.AI once it
@@ -19,7 +24,7 @@
 #   ./season-daily.sh            normal run
 #   ./season-daily.sh --force    ignore the once-per-day state
 #   ./season-daily.sh --hook     never exits non-zero (for any automation)
-#   ./season-daily.sh --status   show what has run today, do nothing
+#   ./season-daily.sh --status   show what has run today (and whether the morning rows were written), do nothing
 #   ./season-daily.sh --espn     use the ESPN fallback now (any hour) if NB.AI is stale or down
 # ============================================================
 set -u
@@ -28,6 +33,8 @@ cd "$(dirname "$0")" || exit 1
 STATE=.season-daily-state
 RECORD_FROM_HOUR=11
 FALLBACK_FROM_HOUR=17
+MORNING_FROM_HOUR=11   # morning-1's window, 11:00 to 13:00 ET (js/season/morning.js)
+MORNING_TO_HOUR=13
 FORCE=0; HOOK=0; STATUS=0; ESPN=0
 for a in "$@"; do
   case "$a" in
@@ -55,6 +62,10 @@ if [ "$STATUS" -eq 1 ]; then
   log "today (ET) $TODAY, hour $HOUR"
   done_today settle && log "settle: done today" || log "settle: not yet today"
   done_today record && log "record: done today" || log "record: not yet today"
+  MROWS=$(grep -c "\"date\":\"$TODAY\"" js/season/data/morning-ledger.js 2>/dev/null || true)
+  if [ "${MROWS:-0}" -gt 0 ]; then log "morning rows: ${MROWS} recorded today"
+  elif [ "$HOUR" -lt "$MORNING_TO_HOUR" ]; then log "morning rows: none yet — run between ${MORNING_FROM_HOUR}:00 and ${MORNING_TO_HOUR}:00 ET"
+  else log "morning rows: none today (the ${MORNING_FROM_HOUR}:00–${MORNING_TO_HOUR}:00 ET window has passed)"; fi
   exit 0
 fi
 
@@ -97,7 +108,7 @@ espn_fallback() {
 }
 
 if [ "$HOUR" -lt "$RECORD_FROM_HOUR" ] && [ "$FORCE" -eq 0 ] && [ "$ESPN" -eq 0 ]; then
-  log "record: before ${RECORD_FROM_HOUR}:00 ET (now ${HOUR}:xx) — NB.AI refreshes early afternoon; run again later"
+  log "record: before ${RECORD_FROM_HOUR}:00 ET (now ${HOUR}:xx) — run again between ${MORNING_FROM_HOUR}:00 and ${MORNING_TO_HOUR}:00 ET for the morning rows"
 elif [ "$FORCE" -eq 1 ] || ! done_today record; then
   NBAI_DOWN=0
   if out=$(node fetch-slate.js --record 2>&1); then
@@ -114,11 +125,14 @@ elif [ "$FORCE" -eq 1 ] || ! done_today record; then
     log "record FAILED (NB.AI): $(printf '%s\n' "$out" | tail -2 | tr '\n' ' ')"
     NBAI_DOWN=1
   fi
-  # NB.AI stale or unreachable: from FALLBACK_FROM_HOUR (or with --espn)
-  # record from ESPN instead. The phase stays open so NB.AI can still
-  # replace these rows before tip-off.
+  # NB.AI stale or unreachable: in the morning window, from FALLBACK_FROM_HOUR,
+  # or with --espn, record from ESPN instead. The phase stays open so NB.AI can
+  # still replace these rows before tip-off (the morning rows stay as written).
   if [ "$NBAI_DOWN" -eq 1 ]; then
-    if [ "$HOUR" -ge "$FALLBACK_FROM_HOUR" ] || [ "$ESPN" -eq 1 ]; then
+    if [ "$HOUR" -ge "$MORNING_FROM_HOUR" ] && [ "$HOUR" -lt "$MORNING_TO_HOUR" ]; then
+      log "morning window (${MORNING_FROM_HOUR}:00–${MORNING_TO_HOUR}:00 ET) and NB.AI not usable yet — recording from ESPN now so the morning rows are written"
+      espn_fallback
+    elif [ "$HOUR" -ge "$FALLBACK_FROM_HOUR" ] || [ "$ESPN" -eq 1 ]; then
       espn_fallback
     else
       log "NB.AI not usable yet — run again later; from ${FALLBACK_FROM_HOUR}:00 ET this records from ESPN instead (or now: ./season-daily.sh --espn)"
