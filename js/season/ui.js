@@ -676,7 +676,7 @@ function renderBackfillTickets(n) {
   const fl = n.flat || [];
   const flTotal = fl.reduce((s, b) => s + profit(b.odds, b.hit), 0);
   line.push(`<li><b>Flat $${stake} favourites (flat-1)</b>: ${fl.length ? fl.map(b => `${b.team} ${_bfMl(b.odds)} ${_bfOut(b.hit)}`).join(' · ') + ` <span class="muted">→ ${_bfMoney(flTotal)}</span>` : '<span class="muted">none in the rule</span>'}</li>`);
-  return `<section class="res-block"><h3 class="res-h">Tickets the daily run would have made <span class="muted">backfilled · not in any record</span></h3><ul class="res-legend">${line.join('')}</ul></section>`;
+  return `<section class="res-block"><h3 class="res-h">Tickets the daily run would have made <span class="muted">backfilled · not in any record</span></h3>${n.note ? `<p class="muted">${n.note}</p>` : ''}<ul class="res-legend">${line.join('')}</ul></section>`;
 }
 
 // The Pitch tab's view of the backfilled nights: one line a night, then the totals.
@@ -695,7 +695,7 @@ function renderBackfillSummary() {
   }).join('');
   const rec = (r) => r ? `${r.won}/${r.n} · ${_bfMoney(r.profit)} on $${r.staked}` : '—';
   return `<h3>Backfilled nights — ${seasonFmtDay(B.from)} to ${seasonFmtDay(B.to)} <span class="res-tag replay">not in any record</span></h3>
-    <p class="muted">The daily run didn't record these nights. Each night's tickets were rebuilt afterwards by the same frozen rules, on the leak-free replay's slate (box scores from before the day, the official injury report 60+ minutes before tip), "recorded" an hour before the first tip and priced at DraftKings' close, then graded from the finals. Hindsight-free inputs, but not recorded before tip, so they stay out of every record above and below. Click a date for that night on Results by day.</p>
+    <p class="muted">The daily run didn't record these nights. Each night's tickets were rebuilt afterwards by the same frozen rules, on the leak-free replay's slate (box scores from before the day, the official injury report 60+ minutes before tip), "recorded" an hour before the first tip and priced at DraftKings' close, then graded from the finals. Dec 1 is different: the record ran after 6 of 8 games tipped, so that night is the 6:04 PM feed snapshot run as a 6:05 PM record, with the injury report out by then and the snapshot's DraftKings prices. Hindsight-free inputs, but not recorded before tip, so they stay out of every record above and below. Click a date for that night on Results by day.</p>
     <div style="overflow-x:auto"><table class="parlay-legs"><tr><th>Night</th><th>Floor</th><th>Edge</th><th>Favourites</th><th class="num">Edge straights (pitch-3)</th><th class="num">Flat $${stake}</th></tr>${rows}</table></div>
     <p class="muted">Totals: floor ${S.floor ? `${S.floor.won}/${S.floor.n}` : '—'} · edge ${S.edge ? `${S.edge.won}/${S.edge.n} (${S.edge.units >= 0 ? '+' : ''}${S.edge.units}u)` : '—'} · favourites ${S.favourites ? `${S.favourites.won}/${S.favourites.n} (${S.favourites.units >= 0 ? '+' : ''}${S.favourites.units}u)` : '—'} · pitch-3 straights ${rec(S.pitch3Straights)} · pairs ${rec(S.pitch3Pairs)} · flat ${rec(S.flat)}.</p>`;
 }
@@ -798,8 +798,11 @@ function renderResultsTab() {
   const asc = days.map(x => x.date).sort(), i = asc.indexOf(d.date);
   const counted = days.filter(x => x.source !== 'backfill');
   const nGames = counted.reduce((n, x) => n + x.games.length, 0);
-  const tag = d.source === 'replay' ? '<span class="res-tag replay">Replay</span>' : d.source === 'backfill' ? '<span class="res-tag replay">Backfilled after the fact</span>' : d.source === 'espn' ? '<span class="res-tag">ESPN fallback · no NB.AI</span>' : d.source === 'mixed' ? '<span class="res-tag">partly ESPN fallback</span>' : '';
-  const backfillNote = d.source === 'backfill' ? `<p class="res-banner"><b>Backfilled</b> — the daily run didn't record this day, so it was rebuilt afterwards: <b>Ours · 2025-26</b> is the leak-free replay (only box scores from before the day and the official injury report 60+ minutes before tip), <b>Claude (walk)</b> is Claude's pick written day by day before that day's results were fetched, and <b>Market</b> is DraftKings' close. Shown for completeness; not counted in the season totals or any live record.</p>` : '';
+  // A day the record ran on only after some games tipped: its recorded rows plus backfilled ones (Dec 1).
+  const partBf = d.source === 'mixed' && d.sources && d.sources.has('backfill');
+  const tag = d.source === 'replay' ? '<span class="res-tag replay">Replay</span>' : d.source === 'backfill' ? '<span class="res-tag replay">Backfilled after the fact</span>' : d.source === 'espn' ? '<span class="res-tag">ESPN fallback · no NB.AI</span>' : partBf ? '<span class="res-tag replay">partly backfilled after the fact</span>' : d.source === 'mixed' ? '<span class="res-tag">partly ESPN fallback</span>' : '';
+  const backfillNote = d.source === 'backfill' ? `<p class="res-banner"><b>Backfilled</b> — the daily run didn't record this day, so it was rebuilt afterwards: <b>Ours · 2025-26</b> is the leak-free replay (only box scores from before the day and the official injury report 60+ minutes before tip), <b>Claude (walk)</b> is Claude's pick written day by day before that day's results were fetched, and <b>Market</b> is DraftKings' close. Shown for completeness; not counted in the season totals or any live record.</p>`
+    : partBf ? `<p class="res-banner"><b>Partly backfilled</b> — the daily run recorded this day only after some games had tipped. Those games were rebuilt afterwards from the snapshot taken before tip (see the note above the tickets below) and are shown for completeness; they aren't counted in the season totals or any live record. The games recorded before their tip appear once settled.</p>` : '';
   const r = seasonState.results;
   return `<div class="results">
     ${modeBar}
@@ -814,7 +817,7 @@ function renderResultsTab() {
     </div>
     ${backfillNote}
     ${seasonResultsDay(d)}
-    ${d.source === 'backfill' ? renderBackfillTickets(seasonBackfillNight(d.date)) : ''}
+    ${d.source === 'backfill' || partBf ? renderBackfillTickets(seasonBackfillNight(d.date)) : ''}
     <section class="res-block res-season">
       <h3 class="res-h">Season to date <span class="muted">${nGames} games · ${counted.length} day${counted.length === 1 ? '' : 's'}${counted.length < days.length ? ` · ${days.length - counted.length} backfilled day${days.length - counted.length === 1 ? '' : 's'} not counted` : ''}</span></h3>
       ${seasonResultsScoreboard(season)}

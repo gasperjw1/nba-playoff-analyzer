@@ -13110,5 +13110,261 @@ const SEASON_LEDGER = [
     "total": 220.5
    }
   }
+ },
+ {
+  "id": "401910075",
+  "date": "2026-12-01",
+  "tip": "2026-12-02T03:00Z",
+  "home": "GS",
+  "away": "UTAH",
+  "pOurs": 0.5394,
+  "marginOurs": 1.24,
+  "totalOurs": 215.7,
+  "pOursClean": 0.5677,
+  "marginOursClean": 2.13,
+  "totalOursClean": 221.7,
+  "pOursAdj": null,
+  "marginOursAdj": null,
+  "totalOursAdj": null,
+  "trust": {
+   "side": "away",
+   "p": 0.4323,
+   "ml": 155,
+   "implied": 0.3922,
+   "edge": 0.0401,
+   "gap": -2.37,
+   "driver": "absent",
+   "rule": "AVOID",
+   "minEdge": 0.03,
+   "book": "DraftKings",
+   "comps": {
+    "prior": 3.26,
+    "current": 1.4,
+    "absent": -4,
+    "change": -0.22,
+    "aging": -0.38,
+    "fit": 0.07,
+    "rest": 0,
+    "hca": 2
+   }
+  },
+  "late": {
+   "home": "GS",
+   "away": "UTAH",
+   "tip": "2026-12-02T03:00Z",
+   "pEve": 0.6243,
+   "pNow": 0.656,
+   "marginEve": 3.96,
+   "marginNow": 5.02,
+   "flip": false,
+   "side": "home",
+   "compsEve": {
+    "prior": 2.8,
+    "current": 3.19,
+    "absent": -3.41,
+    "change": -0.5,
+    "aging": -0.31,
+    "fit": 0.19,
+    "rest": 0,
+    "hca": 2
+   },
+   "compsNow": {
+    "prior": 2.8,
+    "current": 3.19,
+    "absent": -2.71,
+    "change": -0.3,
+    "aging": -0.22,
+    "fit": 0.26,
+    "rest": 0,
+    "hca": 2
+   },
+   "reportEve": "Injury-Report_2026-11-30_08_30PM.pdf",
+   "reportNow": "Injury-Report_2026-12-01_09_00PM.pdf",
+   "engine": "2026-11-07.rotcap",
+   "spec": "replay-9"
+  },
+  "pOursReport": 0.5694,
+  "report": {
+   "name": "Injury-Report_2026-12-01_09_30PM.pdf",
+   "margin": 2.19,
+   "changes": [
+    {
+     "team": "GS",
+     "name": "De'Anthony Melton",
+     "from": "Questionable",
+     "to": "Available"
+    },
+    {
+     "team": "GS",
+     "name": "Brandin Podziemski",
+     "from": "Questionable",
+     "to": "Available"
+    },
+    {
+     "team": "GS",
+     "name": "Gui Santos",
+     "from": "Questionable",
+     "to": "Available"
+    }
+   ]
+  },
+  "b2b": {
+   "spec": "b2b-1",
+   "home": {
+    "b2b": false,
+    "split": -5.419,
+    "nB2b": 3,
+    "nRest": 17,
+    "n": 20
+   },
+   "away": {
+    "b2b": false,
+    "split": 1.04,
+    "nB2b": 4,
+    "nRest": 17,
+    "n": 21
+   },
+   "feature": 0,
+   "shift": 0,
+   "pOurs": 0.5394
+  },
+  "pFriend": 0.5473,
+  "pMarket": 0.6234,
+  "pBlend": 0.5434,
+  "mlHome": -185,
+  "mlAway": 155,
+  "spreadHome": -4.5,
+  "totalMarket": 216.5,
+  "book": "DraftKings",
+  "feedVersion": "0.6",
+  "source": "nb.ai",
+  "engine": "2026-11-07.rotcap",
+  "recordedAt": "2026-12-02T02:51:07.956Z",
+  "result": null
+ },
+ {
+  "id": "401910074",
+  "date": "2026-12-01",
+  "tip": "2026-12-02T04:00Z",
+  "home": "POR",
+  "away": "MIN",
+  "pOurs": 0.5509,
+  "marginOurs": 1.6,
+  "totalOurs": 214,
+  "pOursClean": 0.5504,
+  "marginOursClean": 1.58,
+  "totalOursClean": 218.5,
+  "pOursAdj": null,
+  "marginOursAdj": null,
+  "totalOursAdj": null,
+  "trust": {
+   "side": "away",
+   "p": 0.4496,
+   "ml": 114,
+   "implied": 0.4673,
+   "edge": -0.0177,
+   "gap": -0.92,
+   "driver": "current",
+   "rule": null,
+   "minEdge": 0.03,
+   "book": "DraftKings",
+   "comps": {
+    "prior": -1.59,
+    "current": -1.52,
+    "absent": 0.24,
+    "change": 2.03,
+    "aging": 0.27,
+    "fit": 0.15,
+    "rest": 0,
+    "hca": 2
+   }
+  },
+  "late": {
+   "home": "POR",
+   "away": "MIN",
+   "tip": "2026-12-02T04:00Z",
+   "pEve": 0.5662,
+   "pNow": 0.5947,
+   "marginEve": 2.09,
+   "marginNow": 3,
+   "flip": false,
+   "side": "home",
+   "compsEve": {
+    "prior": -1.33,
+    "current": -1.64,
+    "absent": 0.89,
+    "change": 1.91,
+    "aging": 0.22,
+    "fit": 0.04,
+    "rest": 0,
+    "hca": 2
+   },
+   "compsNow": {
+    "prior": -1.33,
+    "current": -1.64,
+    "absent": 1.33,
+    "change": 2.3,
+    "aging": 0.24,
+    "fit": 0.1,
+    "rest": 0,
+    "hca": 2
+   },
+   "reportEve": "Injury-Report_2026-11-30_08_30PM.pdf",
+   "reportNow": "Injury-Report_2026-12-01_09_30PM.pdf",
+   "engine": "2026-11-07.rotcap",
+   "spec": "replay-9"
+  },
+  "pOursReport": 0.6022,
+  "report": {
+   "name": "Injury-Report_2026-12-01_09_30PM.pdf",
+   "margin": 3.24,
+   "changes": [
+    {
+     "team": "POR",
+     "name": "Deni Avdija",
+     "from": "Questionable",
+     "to": "Available"
+    },
+    {
+     "team": "POR",
+     "name": "Chris Youngblood",
+     "from": "Questionable",
+     "to": "Out"
+    }
+   ]
+  },
+  "b2b": {
+   "spec": "b2b-1",
+   "home": {
+    "b2b": false,
+    "split": -6.134,
+    "nB2b": 3,
+    "nRest": 17,
+    "n": 20
+   },
+   "away": {
+    "b2b": false,
+    "split": -7.481,
+    "nB2b": 3,
+    "nRest": 18,
+    "n": 21
+   },
+   "feature": 0,
+   "shift": 0,
+   "pOurs": 0.5509
+  },
+  "pFriend": 0.5202,
+  "pMarket": 0.5514,
+  "pBlend": 0.5356,
+  "mlHome": -135,
+  "mlAway": 114,
+  "spreadHome": -2.5,
+  "totalMarket": 216.5,
+  "book": "DraftKings",
+  "feedVersion": "0.6",
+  "source": "nb.ai",
+  "engine": "2026-11-07.rotcap",
+  "recordedAt": "2026-12-02T02:51:07.957Z",
+  "result": null
  }
 ];
