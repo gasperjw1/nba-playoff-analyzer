@@ -172,6 +172,7 @@ sd of resid by variance bucket (is it really wider?); (b) the dog's win rate aga
 moneyline's implied chance, by bucket, conditional on the spread. Pass: dogs in the top variance
 quintile win more than implied with z ≥ 2 and the pattern holds in each judged season. Mechanism:
 spread-to-moneyline conversion is a fixed table at most books. **Prior: medium. My best question.**
+**Scored 2026-12-02 as var-1: FAIL** (VARIANCE_RESEARCH.md) — dogs in high-three games win as priced.
 
 **B2. Depth is why the back-to-back split exists.** b2b-1 found teams differ in how they handle
 the second night. My read: it's the bench. A team whose minutes 6–10 are real players loses
@@ -179,6 +180,8 @@ little; a top-heavy or second-apron roster bleeds in the fourth quarter. Feature
 value of each team's bench (rotation spots 6–10, from the engine's player values) interacted with
 the back-to-back flag. Pass: the interaction's slope on resid, t ≥ 2. If it passes it replaces the
 team split with its cause, which transfers to new seasons and new rosters. **Prior: medium.**
+**Scored 2026-12-02 as depth-b2b-1: FAIL** (DEPTH_B2B_RESEARCH.md) — right sign in all three build
+seasons (+0.67 ± 0.47, t 1.41), bench not starters, but under the pre-registered bar.
 
 **B3. The return ramp.** A star back from a 5+ game absence is usually on a minutes limit and off
 rhythm for the first few games. The market puts most of his rating back on day one. Feature: a
@@ -189,6 +192,10 @@ his team, t ≥ 2. Also described: the ramp by game 1, 2, 3 and by absence lengt
 old ones carry nagging injuries and get managed. The market's ratings are a running average and
 lag both. Feature: minutes-weighted rotation age × days into the season. Pass: slope on resid
 with the predicted sign (young positive late, old negative late), t ≥ 2. **Prior: low-medium.**
+**Scored 2026-12-02 as age-season-1 + age-level-1: both FAIL** (AGE_SEASON_RESEARCH.md,
+AGE_LEVEL_RESEARCH.md) — the within-season drift is exactly zero; the age *level* leans young in
+2021-26 only (~0.22 pts/year, t −1.88 on fresh 2024-26) and is absent in 2015-21, and converts to
+nothing against the closing moneyline (z 0.73) even where the slope is real.
 
 **B5. Team-specific home court.** The engine and, I suspect, the market use one home number.
 Denver's altitude, Utah's, Golden State's and Sacramento's crowds, and a few dead buildings are

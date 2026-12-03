@@ -212,7 +212,7 @@ play-by-play stages 0–4). This list ranks them alongside the market-structure 
 | 3 | **move-1:** overreaction to big moves | Recreational money piles onto news | registered | **scored 11-29: FAIL** (k 1.21 both sets; the close under-moves if anything); closed |
 | 4 | **Questionable players: who actually plays** | The open has to price the uncertainty. Predicting the resolution (player history, reason, back-to-back, team habits) beats it only before the news is out. | 579 cached report snapshots | R3; needs timestamped prices (R1) |
 | 5 | **B3 return ramp,** star-specific, first 3 games back | Minutes limits | box scores | prior lowered: returns and arrivals were priced right at team level (0.99 ± 0.16, `INJURY_PIECE_RESEARCH.md`) |
-| 6 | **B2 bench depth** behind b2b-1 | Extends the only pass | box scores | queued |
+| 6 | **B2 bench depth** behind b2b-1 | Extends the only pass | box scores | **scored 12-02 as depth-b2b-1: FAIL** (DEPTH_B2B_RESEARCH.md): +0.67 ± 0.47 (t 1.41) on the build seasons — the right sign in all three, the bench not the starters, cross-section r 0.29 with the observed split, but under the pre-registered t ≥ 2 it fails; judge seasons left unscored |
 | 7 | **Lineups, closers, referees** (stages 0–2) | Books price teams and injuries, not who actually closes games or the whistle | needs the full play-by-play build (about 3 GB, free) | after B1–B5 |
 | — | **In-game prices** | Live markets are far less efficient | needs live data and fast action | not planned: a different product |
 
@@ -231,3 +231,39 @@ play-by-play stages 0–4). This list ranks them alongside the market-structure 
 - **Never backfill missed days into a ledger.** The backfill file is display only.
 
 None of this is betting advice, and no edge here is proven.
+
+---
+
+## 6. Update 2026-12-02 — B2 and B4 scored, and where that leaves the strategy
+
+Three pre-registered questions were scored today (specs committed before each number):
+
+- **depth-b2b-1 (B2), FAIL** — bench depth × back-to-back, build t 1.41 (needs 2). Right sign all
+  three seasons, mechanism checks lean right (bench not starters; cross-section r 0.29 with the
+  observed split), effect too small to clear the bar. Judge seasons and 2015-21 left unscored.
+- **age-season-1 (B4), FAIL** — age × season progress is exactly zero (t 0.06) with good power.
+  The market does not lag an age *drift* within the season.
+- **age-level-1 (from B4's descriptive, a counted look), FAIL** — the older rotation underperforms
+  the close by ~0.22 pts/year of age gap in 2021-26 (train t −2.70, fresh 2024-26 t −1.88) and by
+  nothing in 2015-21 (t −0.14). Either a post-2021 phenomenon with no unseen history left to
+  confirm it, or one of the flukes ~153 looks owe us. Even where real, it converts to z 0.73
+  against the closing moneyline — inside the vig.
+
+That is now ~153 questions, one pass (b2b-1, still on its live shadow). The count keeps saying the
+same thing: **everything slow is priced.** Ratings, schedule, rest, depth, age, variance shape,
+line moves, team-level absences — the close holds them all. What it leaves standing:
+
+1. **Timing** (be level with the close before the close exists): the morning window. morning-1 now
+   fills daily and is the real test of the open-anticipation lead; nothing new to build.
+2. **Price** (buy the same probability cheaper): the only *proven* lever — better-of-FD/DK was
+   worth ≈ 0.65 pts EV/bet on our own 108 bets (shop-2), roughly a third of the vig, with Pinnacle
+   as the fair reference. Blocked only by the hour-before `--odds` pulls being run rarely.
+3. **Unmodelled data** (Stage 0: lineups, closers, referees from full play-by-play): the one
+   untested family. ~3 GB of free fetches; priors low; after the above, not before.
+4. **The human read** (ball-knower live track, pitch-4 upset calls): graded, small-n, and the only
+   place deviation from the market is currently happening on purpose.
+
+Accuracy-vs-price, answered with today's numbers: a feature worth +0.5 pts of margin (the size of
+everything that keeps failing) moves a coin-flip win probability ~1.6% — less than half the vig.
+Price shopping moves every bet ~2% with certainty. Until a speed edge is proven by morning-1, the
+order is: **shop the price always; deviate from the market never on a slow feature; test speed.**
