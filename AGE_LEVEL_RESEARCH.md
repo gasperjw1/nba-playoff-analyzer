@@ -63,6 +63,35 @@ If the true slope is the training estimate (−0.23):
   closing moneyline's no-vig probability (win rate vs expected, z) — the number a bet would need.
 - Whether the effect concentrates in high-|dAge| games or is linear.
 
-## Results
+## Results (run 2026-12-02, after the pre-registration commit 10cdbbc)
 
-(To be filled after the pre-registration commit.)
+`node research-age-level.js` — both judges scored once. **FAIL.**
+
+| | n | slope (pts per year of age gap) | t |
+|---|---|---|---|
+| Judge 1 · 2024-26 | 2,188 | −0.223 ± 0.119 | **−1.88** (≤ −1.5 ✓) |
+| Judge 2 · 2015-21 | 5,808 | −0.010 ± 0.071 | **−0.14** (fails) |
+| train · 2021-24 (seen, judges nothing) | 3,308 | −0.225 ± 0.084 | −2.70 |
+
+**Verdict: FAIL** — judge 2 is flat, so the pass rule (both at t ≤ −1.5) fails.
+
+**What the split says:** the effect replicates almost exactly on 2024-26 (−0.223 vs the training
+−0.225) and does not exist at all in 2015-21 (six seasons, each |t| ≤ 1.44, mixed signs). Two
+readings, not distinguishable from here:
+1. A real post-2021 phenomenon (the league got younger and more development-driven; or the market's
+   age handling changed), in which case 2021-26 is one 5-season sample with no unseen history left
+   to confirm it — the same dead end as upset-1h's live-only remainder.
+2. The ~1-in-20 fluke that 153 looks are expected to produce a few of.
+
+**Even where the slope is real it is not money.** Picks translation (younger side when |dAge| ≥ 2,
+against the closing moneyline): 2024-26 z 0.73, 2015-21 z −0.66, train z 0.36. At −0.22 pts per
+year, a typical 2.5-year gap is ≈ 0.55 points ≈ 2% of win probability — inside the vig everywhere.
+
+**Robustness on the pooled judges:** top-8 age t −0.58, aging-curve t +0.92, with market-margin
+control t −1.29, drop-1%-outliers t −1.17 — everything shrinks toward 0 once 2015-21 is in the
+pool. Linearity: the younger-side residual rises 0.24 → 0.30 → 0.41 through |dAge| 2–3 then falls
+to 0.12 above 3 — not the monotone shape a clean mispricing would show.
+
+**Disposition:** B4 is closed in both forms (progressive and level). No shadow, no tracker. If a
+third form is ever worth a look it must name a mechanism that explains why 2021-26 differs from
+2015-21, before looking at anything.
