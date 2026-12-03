@@ -75,6 +75,33 @@ drift; power is good only if the market lags age badly. A FAIL is the expected r
 
 Roughly question 152 against the close; the base rate is one real pass in ~150.
 
-## Results
+## Results (run 2026-12-02, after the pre-registration commit a8dfaa3)
 
-(To be filled after the pre-registration commit.)
+`node research-age-season.js` — build era only. **FAIL.** The judge seasons and the 2015-21
+holdout were not scored for the interaction.
+
+**Coverage:** 3,308 rows (1,102 / 1,103 / 1,103), age matched for ~100% of minutes.
+sd(dAge) 2.75 years, sd(dAge·s*) 0.77 — power was better than the spec assumed (t ≤ −2 needed a
+slope of ≈ 0.56, well inside the plausible band).
+
+**Judged regression** (`resid ~ 1 + dAge + dAge·s*`, pooled 2021-24):
+
+| | n | dAge (main) | dAge·s* (judged) |
+|---|---|---|---|
+| pooled | 3,308 | −0.23 (t −2.68) | **+0.02 ± 0.30 (t 0.06)** |
+| 2021-22 | 1,102 | −0.38 (t −2.63) | −0.14 (t −0.27) |
+| 2022-23 | 1,103 | −0.12 (t −0.89) | +0.55 (t 1.10) |
+| 2023-24 | 1,103 | −0.16 (t −1.06) | −0.42 (t −0.77) |
+
+**Verdict: FAIL**, and decisively — with good power the interaction is zero in every variant
+(top-8 age t 0.12, aging-curve t −0.11 / −0.27, games-played progress t 0.06). Whatever the
+market misses about age, it does not miss it *more as the season progresses*. B4's mechanism as
+written (within-season drift) is wrong or fully priced.
+
+**Descriptive, not pre-registered, reported as a hypothesis only:** the **main effect** of the
+age gap is negative in all three build seasons, pooled −0.23 ± 0.09 points per year (t −2.68):
+the older rotation underperforms the closing line uniformly, not progressively. The engine's
+fitted aging curve agrees from the other side (+1.98, t +2.80: teams the curve expects to improve
+beat the close). This was one of several numbers looked at in this output, so it counts as a
+look, not a pass; it is pre-registered as its own question in `AGE_LEVEL_RESEARCH.md`
+(spec `age-level-1`), judged on seasons this feature has never been scored on (2024-26, 2015-21).
