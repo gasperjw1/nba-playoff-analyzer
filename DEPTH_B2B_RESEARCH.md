@@ -90,6 +90,44 @@ so now.
 This is roughly question 151 against the close. One real pass (b2b-1) in 150 looks is the base
 rate; a build pass here is a hypothesis until the judge seasons and the live shadow agree.
 
-## Results
+## Results (run 2026-12-02, after the pre-registration commit 6b2151c)
 
-(To be filled after the pre-registration commit.)
+`node research-depth-b2b.js` — build era only. **FAIL.** The judge seasons (2024-26) and the
+2015-21 holdout were **not scored**, per the rule above; they remain unused for this question.
+
+**Coverage:** 995 rows (346 / 314 / 335 by season), 100% of box minutes matched to B-Ref,
+no short benches. sd(F) = 0.87 BPM — lower than the 1.2 the power section assumed, so t ≥ 2
+needed a slope of ≈ 0.93, above the whole plausible band (0.5–0.9).
+
+**Judged regression** (`resid ~ 1 + M + F`, pooled 2021-24):
+
+| | n | M (uniform b2b) | F (bench × b2b) |
+|---|---|---|---|
+| pooled | 995 | −0.65 (t −1.44) | **+0.67 ± 0.47 (t 1.41)** |
+| 2021-22 | 346 | −1.20 (t −1.55) | +1.48 ± 0.83 (t 1.79) |
+| 2022-23 | 314 | +0.25 (t 0.32) | +0.19 ± 0.73 (t 0.26) |
+| 2023-24 | 335 | −0.73 (t −0.91) | +0.30 ± 0.90 (t 0.33) |
+
+**Verdict: FAIL** — t 1.41 < 2. The slope is positive (the predicted sign) in all three build
+seasons, and sits inside the 0.5–0.9 band the power section called 40–70% detectable, so this is
+the pre-named case "a FAIL expected even if the mechanism is real but small". The door closes for
+this feature as specified; the unscored judge and holdout seasons stay clean for a sharper
+`depth-b2b-2` if one is ever worth registering.
+
+**Descriptives:**
+- The uniform back-to-back term M is −0.65 (t −1.44): no evidence the market misprices the
+  *average* back-to-back, agreeing with fav-b2b-1.
+- Mechanism checks lean the right way: starters' value in place of the bench shows nothing
+  (t 0.18), and the full-season observed b2b margin split correlates with bench value
+  (r 0.29 over 90 team-seasons) but not with starter value (r −0.04). Whatever the b2b split
+  label measures, it looks more like the bench than the stars — just not strongly enough to
+  beat the close through this feature.
+- The walk-forward margin-based split itself adds nothing on these seasons (t 0.17 in the joint
+  model). b2b-1's pass came from *net-rating* splits on 2023-26; the margin version on 2021-24
+  carries little, which is consistent with b2b-1 being either rating-specific or lucky-era.
+- Robustness, direction only: spots 6–9 t 1.15, spots 6–11 t 1.57, minutes-weighted t 1.02,
+  ≥ 4 prior games t 1.16. All positive, none near 2.
+
+**What this means for b2b-1:** the live shadow stays as frozen (this study changes nothing).
+But the cross-section says its team label is partly bench depth, and the depth version still
+can't beat the close — a reason to hold b2b-1 to its full live judgment rather than extend it.
