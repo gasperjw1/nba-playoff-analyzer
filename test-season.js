@@ -1985,7 +1985,7 @@ console.log('TEST 41: main pages and the models-vs-market scoreboard (pages.js, 
   {
     const cols = [
       { date: '2026-01-02', kind: 'live', title: 'A', written: '', pricesAt: '', read: [], notes: [], review: [], userBets: [],
-        parlay: { named: true, legs: ['x', 'y'], why: 'w', outcome: 'miss', result: '' },
+        parlay: { named: true, legs: ['x', 'y'], why: 'w', outcome: 'miss', result: '' }, bets: ['1', '2', '4', 'nope'],
         games: [{ matchup: 'A at B', line: 'B -3', calls: [
           { id: '1', type: 'game', call: 'A +3', conf: 'lean', why: '', result: '', outcome: 'hit' },
           { id: '2', type: 'player', call: 'P 20+', conf: 'like', why: '', result: '', outcome: 'miss' },
@@ -1996,11 +1996,14 @@ console.log('TEST 41: main pages and the models-vs-market scoreboard (pages.js, 
     ];
     const s = c.seasonBallSummary(cols);
     assert(s.all.hit === 1 && s.all.miss === 1 && s.all.voids === 1 && s.all.pending === 1 && s.game.hit === 1 && s.player.miss === 1 && s.parlay.lost === 1 && s.retro.all.hit === 1 && s.nights === 1, 'ball knower record: live graded calls only, void and pending apart, retro kept separate');
+    assert(s.straights.won === 1 && s.straights.lost === 1 && s.straights.pending === 1 && s.straights.voids === 0, 'straight bets: named call ids counted by their outcome, unknown ids dropped');
+    const sl = (function () { const keep = c.BALL_KNOWER_COLUMNS; c.BALL_KNOWER_COLUMNS = [{ ...cols[0], parlay: { named: false, legs: [], why: '' } }]; const h = c.renderBallTab(); c.BALL_KNOWER_COLUMNS = keep; return h; })();
+    assert(sl.includes('Straight bets') && /A \+3<\/b>.*HIT/.test(sl) && !sl.includes('Prop parlay</b> <span'), 'a night with bets and no parlay shows a straight-bets ticket graded from its calls');
     const real = c.seasonBallSummary();
     assert(real.all.hit + real.all.miss > 0 && real.retro.all.n > 0, 'ball knower data file has graded live and retro nights');
     const latest = c.BALL_KNOWER_COLUMNS.map(x => x.date).sort().pop();
     let html = c.renderBallTab();
-    assert(html.includes('Ball knower') && html.includes('Prop parlay') && html.includes(`night ${c.BALL_KNOWER_COLUMNS.length} of ${c.BALL_KNOWER_COLUMNS.length}`) && !html.includes('undefined'), 'Ball knower tab opens on the latest night with its parlay and game cards');
+    assert(html.includes('Ball knower') && /Prop parlay|Straight bets/.test(html) && html.includes(`night ${c.BALL_KNOWER_COLUMNS.length} of ${c.BALL_KNOWER_COLUMNS.length}`) && !html.includes('undefined'), 'Ball knower tab opens on the latest night with its parlay and game cards');
     assert(c.seasonBallSelected().date === latest && !html.includes('bk-card-open'), 'latest night selected; game cards start collapsed');
     c.seasonBallStep(-1); html = c.renderBallTab();
     assert(c.seasonBallSelected().date < latest && /class="res-tag[^"]*">(live|retro)/.test(html), 'the left arrow steps to the previous night and shows its live or retro tag');

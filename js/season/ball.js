@@ -3,7 +3,8 @@
 // ============================================================
 // Reads BALL_KNOWER_COLUMNS (js/season/data/ball-knower.js), which mirrors BALL_JOURNAL.md.
 // One night at a time, stepped with the same arrows as Results by Day (#ball/YYYY-MM-DD):
-// the night's prop parlay, then one card per game showing its calls as chips; a card opens on
+// the night's bets (straights from 12-01; the 11-27..11-30 parlays before), then one card per game
+// showing its calls as chips; a card opens on
 // click to show each call's reason, what happened, and the passes. Reading, notes and the
 // post-mortem sit behind closed folds. Live nights count; retro nights are shown but kept out
 // of every record. No stake sizes, no probabilities: confidence words and hit/miss.
@@ -28,6 +29,13 @@ function _bkCalls(nights) {
   return out;
 }
 
+// The calls a night named as its straight bets, in the order named (ids not found are dropped).
+function _bkBets(nights) {
+  const out = [];
+  nights.forEach(n => (n.bets || []).forEach(id => { const c = _bkCalls([n]).find(x => x.id === id); if (c) out.push(c); }));
+  return out;
+}
+
 // hits-misses for a list of calls (void and pending are left out).
 function _bkRec(calls) {
   const hit = calls.filter(c => c.outcome === 'hit').length, miss = calls.filter(c => c.outcome === 'miss').length;
@@ -38,13 +46,15 @@ const _bkRecStr = (r) => `${r.hit}-${r.miss}`;
 const _bkByConf = (calls) => ['love', 'like', 'lean'].map(k => ({ conf: k, ..._bkRec(calls.filter(c => c.conf === k)) })).filter(x => x.n || x.pending);
 const _bkConfStr = (list) => list.map(x => `${x.conf} ${_bkRecStr(x)}${x.pending ? ` (${x.pending} open)` : ''}`).join(' · ') || '—';
 
-// The record the hero tiles show: live only, split by call type, confidence and parlay.
+// The record the hero tiles show: live only, split by call type, confidence, straight bets and parlay.
 function seasonBallSummary(columns) {
   const cols = columns || _bkCols();
   const live = cols.filter(c => c.kind === 'live'), retro = cols.filter(c => c.kind === 'retro');
   const lc = _bkCalls(live), rc = _bkCalls(retro);
   const parlays = live.filter(c => c.parlay && c.parlay.named);
+  const bets = _bkBets(live);
   return {
+    straights: { won: bets.filter(c => c.outcome === 'hit').length, lost: bets.filter(c => c.outcome === 'miss').length, voids: bets.filter(c => c.outcome === 'void').length, pending: bets.filter(c => c.outcome === 'pending').length },
     nights: live.length, retroNights: retro.length,
     all: _bkRec(lc), game: _bkRec(lc.filter(c => c.type === 'game')), player: _bkRec(lc.filter(c => c.type === 'player')),
     byConf: _bkByConf(lc), gameByConf: _bkByConf(lc.filter(c => c.type === 'game')), playerByConf: _bkByConf(lc.filter(c => c.type === 'player')),
@@ -108,6 +118,17 @@ function _bkGameCard(n, g, i) {
     <table class="bk-calls"><thead><tr><th>Conf.</th><th>Call and why</th><th>What happened</th><th></th></tr></thead><tbody>${rows}${passes}</tbody></table></div>`;
 }
 
+// The night's ticket: straight bets from 12-01, the parlay on the three nights that had one.
+function _bkTicket(n) {
+  if (n.parlay && n.parlay.named) return _bkParlay(n.parlay);
+  const bets = _bkBets([n]);
+  if (!bets.length) return `<div class="pg-ticket muted bk-bets"><div class="pg-ticket-h"><b>Straight bets</b></div><div>${_bkEsc(n.betsWhy || (n.parlay && n.parlay.why) || 'No bets were named this night.')}</div></div>`;
+  const r = _bkRec(bets), res = r.n ? ` · <b>${_bkRecStr(r)}</b>${r.voids ? ` <span class="muted">(${r.voids} void)</span>` : ''}` : ' · <span class="muted">pending</span>';
+  return `<div class="pg-ticket pg-main bk-bets"><div class="pg-ticket-h"><b>Straight bets</b> <span class="muted">the calls I would actually put money on, each on its own, in order</span>${res}</div>
+    <ol class="pg-legs">${bets.map(c => `<li>${_bkConf(c.conf)} <b>${_bkEsc(c.call)}</b> <span class="muted">${_bkEsc(c.matchup)}</span> ${_bkMark(c.outcome)}${c.result && c.outcome !== 'pending' ? `<div class="bk-why">${_bkEsc(c.result)}</div>` : ''}</li>`).join('')}</ol>
+    ${n.betsWhy ? `<details class="pg-details"><summary>Why these</summary><div class="bk-why">${_bkEsc(n.betsWhy)}</div></details>` : ''}</div>`;
+}
+
 function _bkParlay(p) {
   if (!p || !p.named) return `<div class="pg-ticket muted bk-parlay"><div class="pg-ticket-h"><b>Prop parlay</b></div><div>${_bkEsc(p && p.why || 'No props were ranked this night.')}</div></div>`;
   const res = p.outcome === 'hit' ? ' · <b class="pos">WON</b>' : p.outcome === 'miss' ? ' · <b class="neg">LOST</b>' : p.outcome === 'pending' ? ' · <span class="muted">pending</span>' : '';
@@ -130,7 +151,7 @@ function renderBallTab() {
       ${tile('Live record', _bkRecStr(s.all), `${s.all.n} graded calls over ${s.nights} night${s.nights === 1 ? '' : 's'}${s.all.pending ? ` · ${s.all.pending} pending` : ''}${s.all.voids ? ` · ${s.all.voids} void` : ''}`)}
       ${tile('Player calls', _bkRecStr(s.player), _bkConfStr(s.playerByConf))}
       ${tile('Game calls', _bkRecStr(s.game), _bkConfStr(s.gameByConf))}
-      ${tile('Prop parlays', `${s.parlay.won}-${s.parlay.lost}`, `${s.parlay.pending ? `${s.parlay.pending} pending · ` : ''}the 2-3 legs I said I would bet`)}
+      ${tile('Straight bets', `${s.straights.won}-${s.straights.lost}`, `${s.straights.pending ? `${s.straights.pending} open · ` : ''}the calls I would put money on, one at a time, from 12-01 · parlays ${s.parlay.won}-${s.parlay.lost}, retired`)}
     </div>
     <div class="muted pg-small bk-conf-line">By confidence word (live): ${_bkConfStr(s.byConf)}. Retro nights, for training only: ${_bkRecStr(s.retro.all)} (game ${_bkRecStr(s.retro.game)}, player ${_bkRecStr(s.retro.player)}).</div>`;
   if (!n) return `<div class="ledger pg bk">${intro}<div class="home-empty">No column nights yet.</div></div>`;
@@ -149,7 +170,7 @@ function renderBallTab() {
     + _bkFold('Your bets off the column', n.userBets, b => `<li><b>${_bkEsc(b.bet)}</b>, ${_bkEsc(b.taken)}. ${_bkEsc(b.result)}</li>`)
     + _bkFold('Post-mortem', n.review, x => `<li>${_bkEsc(x)}</li>`);
   return `<div class="ledger pg bk">${intro}${nav}
-    ${_bkParlay(n.parlay)}
+    ${_bkTicket(n)}
     <div class="bk-cards">${n.games.map((g, k) => _bkGameCard(n, g, k)).join('')}</div>
     <div class="bk-folds">${folds}</div>
   </div>`;

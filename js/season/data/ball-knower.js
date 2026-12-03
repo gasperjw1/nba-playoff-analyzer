@@ -8,8 +8,10 @@
 //   - `kind: 'live'` nights were written before the games. `kind: 'retro'` nights were written
 //     blind from pre-game data after the fact: training only, never counted in the live record.
 //   - a call that depended on a player who then sat is `void`, not a miss.
-//   - `parlay` is the two or three props I said I would actually put money on, in the order I
-//     ranked them, with the reason. A night with no ranked props says so.
+//   - `parlay` (11-27 to 11-30 only) was the two or three props I said I would put money on as one
+//     ticket. Retired 12-01 at 0-3: a three-leg ticket of likes is a 35-40% bet.
+//   - `bets` (from 12-01) is the list of call ids I would actually put money on, as straight bets,
+//     in order. Each is graded by its call's outcome; the tab counts them won-lost as straights.
 // Outcomes: 'hit' | 'miss' | 'void' | 'pending'. Passes are listed apart; they are not graded.
 // ============================================================
 const BALL_KNOWER_COLUMNS = [
@@ -175,43 +177,175 @@ const BALL_KNOWER_COLUMNS = [
       'Wizards scored 91 without Davis (illness) and 116 with him (33 and 13 vs Boston); he is not on today\'s list. Hornets have lost seven straight; White 37 and Reid 27 Saturday, Miller 1-of-14. Line moved from CHA -2.5 to -3.5.',
     ],
     games: [
-      { matchup: 'Nuggets at Pistons', tip: '7:00 ET', line: 'DET -1.5, total 218.5, DEN +105', close: '', score: '',
+      { matchup: 'Nuggets at Pistons', tip: '7:00 ET', line: 'DET -1.5, total 218.5, DEN +105', close: 'DET -4.5', score: 'DET 112-99',
         calls: [
-          { id: 'm1', type: 'game', call: 'Pistons -1.5', conf: 'lean', why: 'Denver\'s fourth city in six days against a team that runs (22 fast-break points a night) and whose bench has outscored its starters twice. The counter is Jokic against Reed and Collins with no Duren, so a lean, not a like.', result: '', outcome: 'pending' },
-          { id: 'm2', type: 'player', call: 'Jokic 10+ rebounds', conf: 'like', why: '8, 9, 11 his last three against real centres; Detroit just gave up 20 offensive rebounds to Carter and Bitadze. Void if he sits the back-to-back.', result: '', outcome: 'pending' },
-          { id: 'm3', type: 'player', call: 'Isaiah Joe 3+ made threes', conf: 'like', why: '4, 5, 5 made on 7-12 attempts in 27-33 minutes with Cade out. Void if Cade is a surprise active.', result: '', outcome: 'pending' },
+          { id: 'm1', type: 'game', call: 'Pistons -1.5', conf: 'lean', why: 'Denver\'s fourth city in six days against a team that runs (22 fast-break points a night) and whose bench has outscored its starters twice. The counter is Jokic against Reed and Collins with no Duren, so a lean, not a like.', result: 'DET by 13; Collins 33 against a tired frontcourt, Reed did not play', outcome: 'hit' },
+          { id: 'm2', type: 'player', call: 'Jokic 10+ rebounds', conf: 'like', why: '8, 9, 11 his last three against real centres; Detroit just gave up 20 offensive rebounds to Carter and Bitadze. Void if he sits the back-to-back.', result: '18 rebounds and 28 points with Murray resting', outcome: 'hit' },
+          { id: 'm3', type: 'player', call: 'Isaiah Joe 3+ made threes', conf: 'like', why: '4, 5, 5 made on 7-12 attempts in 27-33 minutes with Cade out. Void if Cade is a surprise active.', result: '4-10 from three, 18 pts and 10 ast; Cade out', outcome: 'hit' },
         ], passes: [] },
-      { matchup: 'Lakers at Rockets', tip: '7:30 ET', line: 'HOU -7.5, total 221.5, LAL +201', close: '', score: '',
+      { matchup: 'Lakers at Rockets', tip: '7:30 ET', line: 'HOU -7.5, total 221.5, LAL +201', close: 'HOU -5.5', score: 'HOU 110-105',
         calls: [
-          { id: 'm4', type: 'player', call: 'Doncic 30+ points', conf: 'like', why: '28, 31, 38 on 24-31 shots; he takes the shots whatever the matchup, and Amen Thompson on him lowers the percentage, not the attempts. Void if he sits the back-to-back.', result: '', outcome: 'pending' },
-          { id: 'm5', type: 'player', call: 'Kessler 12+ rebounds', conf: 'like', why: '12, 13, 16 his last three, and Adams is out, so Houston\'s second big is Jabari Smith. A volume-rebounding call against a team that lives in the paint.', result: '', outcome: 'pending' },
+          { id: 'm4', type: 'player', call: 'Doncic 30+ points', conf: 'like', why: '28, 31, 38 on 24-31 shots; he takes the shots whatever the matchup, and Amen Thompson on him lowers the percentage, not the attempts. Void if he sits the back-to-back.', result: '26 on 9-26, 2-11 from three, 37 min; the attempts were there, the makes were not', outcome: 'miss' },
+          { id: 'm5', type: 'player', call: 'Kessler 12+ rebounds', conf: 'like', why: '12, 13, 16 his last three, and Adams is out, so Houston\'s second big is Jabari Smith. A volume-rebounding call against a team that lives in the paint.', result: '12 exactly, in 32 minutes', outcome: 'hit' },
         ],
-        passes: [{ call: 'Side', why: 'Lakers on the second night, third road game in four, against rested Houston size at home is a Houston read, but 7.5 against a 16-4 team is the price of that read and I have no edge on it.', result: '' }] },
-      { matchup: 'Celtics at Mavericks', tip: '8:00 ET', line: 'BOS -2.5 (opened -4.5), total 217.5, DAL +120', close: '', score: '',
+        passes: [{ call: 'Side', why: 'Lakers on the second night, third road game in four, against rested Houston size at home is a Houston read, but 7.5 against a 16-4 team is the price of that read and I have no edge on it.', result: 'HOU by 5, closed -5.5, did not cover' }] },
+      { matchup: 'Celtics at Mavericks', tip: '8:00 ET', line: 'BOS -2.5 (opened -4.5), total 217.5, DAL +120', close: 'BOS -2.5', score: 'BOS 125-101',
         calls: [
-          { id: 'm6', type: 'game', call: 'Mavericks +2.5', conf: 'like', why: 'Boston as a favourite on the second night after 86 and 105 points, against a rested team that has won three straight and whose best player is going for 28-34. Downgrade to lean if Gafford is out.', result: '', outcome: 'pending' },
-          { id: 'm7', type: 'player', call: 'Flagg 25+ points', conf: 'like', why: '28, 24, 34 on 17-27 shots, 42 minutes Saturday, and Boston has no wing defender to put on him with Hauser and Gonzalez starting. Volume call.', result: '', outcome: 'pending' },
+          { id: 'm6', type: 'game', call: 'Mavericks +2.5', conf: 'like', why: 'Boston as a favourite on the second night after 86 and 105 points, against a rested team that has won three straight and whose best player is going for 28-34. Downgrade to lean if Gafford is out.', result: 'BOS by 24, led by 32; Scheierman 19 and Walsh 17 off the bench; Gafford played', outcome: 'miss' },
+          { id: 'm7', type: 'player', call: 'Flagg 25+ points', conf: 'like', why: '28, 24, 34 on 17-27 shots, 42 minutes Saturday, and Boston has no wing defender to put on him with Hauser and Gonzalez starting. Volume call.', result: '17 on 5-13 in 31 minutes, -31; the script ate it in a game priced at 2.5', outcome: 'miss' },
         ],
-        passes: [{ call: 'Tatum', why: '41 then 20 then 23 on the second night; chasing either way.', result: '' }] },
-      { matchup: 'Thunder at Nets', tip: '7:30 ET', line: 'OKC -8.5, total 225.5, BKN +270', close: '', score: '',
+        passes: [{ call: 'Tatum', why: '41 then 20 then 23 on the second night; chasing either way.', result: '22 and 10' }] },
+      { matchup: 'Thunder at Nets', tip: '7:30 ET', line: 'OKC -8.5, total 225.5, BKN +270', close: 'OKC -9.5', score: 'OKC 109-101',
         calls: [
-          { id: 'm8', type: 'game', call: 'Nets +8.5', conf: 'lean', why: 'A 10-10 Thunder team on a four-game skid is not 8.5 better than a Nets team at home, where they compete. Lean because Brooklyn also blows 27-point leads.', result: '', outcome: 'pending' },
-          { id: 'm9', type: 'player', call: 'SGA 30+ points', conf: 'like', why: '38, 32, 31 on 26-30 shots, and Brooklyn\'s defence gave Toronto 124 and Charlotte 116. Blowout caveat applies, but Oklahoma City has not blown anyone out in a week.', result: '', outcome: 'pending' },
-          { id: 'm10', type: 'player', call: 'Randle 22+ points', conf: 'lean', why: '28, 21, 28 on 16-18 shots; Oklahoma City\'s wings without Williams are Peavy and Kenrich Williams.', result: '', outcome: 'pending' },
+          { id: 'm8', type: 'game', call: 'Nets +8.5', conf: 'lean', why: 'A 10-10 Thunder team on a four-game skid is not 8.5 better than a Nets team at home, where they compete. Lean because Brooklyn also blows 27-point leads.', result: 'OKC by 8, half a point inside my number; closed -9.5', outcome: 'hit' },
+          { id: 'm9', type: 'player', call: 'SGA 30+ points', conf: 'like', why: '38, 32, 31 on 26-30 shots, and Brooklyn\'s defence gave Toronto 124 and Charlotte 116. Blowout caveat applies, but Oklahoma City has not blown anyone out in a week.', result: '31 on 13-27, 15 in the third', outcome: 'hit' },
+          { id: 'm10', type: 'player', call: 'Randle 22+ points', conf: 'lean', why: '28, 21, 28 on 16-18 shots; Oklahoma City\'s wings without Williams are Peavy and Kenrich Williams.', result: '20 on 6-15', outcome: 'miss' },
         ], passes: [] },
-      { matchup: 'Wizards at Hornets', tip: '7:00 ET', line: 'CHA -3.5, total 213.5, WSH +131', close: '', score: '',
+      { matchup: 'Wizards at Hornets', tip: '7:00 ET', line: 'CHA -3.5, total 213.5, WSH +131', close: 'CHA -3.5', score: 'CHA 115-103',
         calls: [
-          { id: 'm11', type: 'player', call: 'Davis 25+ points', conf: 'like', why: '33 and 13 against Boston, 36-22-33 before that, and Charlotte\'s centres are Kalkbrenner and Diabate. Void if he is out.', result: '', outcome: 'pending' },
+          { id: 'm11', type: 'player', call: 'Davis 25+ points', conf: 'like', why: '33 and 13 against Boston, 36-22-33 before that, and Charlotte\'s centres are Kalkbrenner and Diabate. Void if he is out.', result: '20 on 7-16, 10 reb; first game under an interim coach, which I had not seen', outcome: 'miss' },
         ],
-        passes: [{ call: 'Side', why: 'It is a Davis question and the line already moved on it.', result: '' }] },
+        passes: [{ call: 'Side', why: 'It is a Davis question and the line already moved on it.', result: 'CHA by 12; White 7 threes' }] },
     ],
     notes: [
       { at: 'Mon 11:10 ET', text: 'Passed games: Spurs -13.5 at Milwaukee is over the ten-point rule, no calls; Pelicans at Kings are two teams I have not read, no calls.' },
+      { at: 'Mon 18:55 ET', text: 'Davis, Gafford, Jokic and Doncic all off the list, so every conditional is live. Murray OUT (rest) for Denver, more offence on Jokic. DK: DET -4.5, OKC -9.5 (still under the ten-point rule), HOU -5.5, BOS -2.5. Martin out for Dallas, Gafford in. No calls change.' },
     ],
     parlay: {
       named: true, legs: ['Isaiah Joe 3+ made threes', 'Flagg 25+ points', 'SGA 30+ points'],
       why: 'All three are volume legs, which is the family that has held (4-for-4 live). Joe needs attempts and gets 7-12 with Cade out. Flagg takes 17-27 shots in a game priced as a coin flip, so no blowout risk. SGA takes 26-30 shots and his team has not been far enough ahead to sit him in a week. Doncic 30+ is the fourth leg if you want one; the back-to-back and Thompson make it the one I trust least. No Giannis on this slate.',
-      outcome: 'pending', result: '' },
+      outcome: 'miss', result: 'Lost on Flagg (17 in a 24-point blowout); Joe (4 threes) and SGA (31) cashed. Third parlay, third loss, each on exactly one leg.' },
+    userBets: [],
+    review: [
+      'Three parlays, three losses, each on exactly one leg (Giannis, Giannis, Flagg). Six of nine legs cashed, about what three 70% legs should do, and the ticket needs all three. A three-leg parlay of likes is a 35-40% proposition; I had been treating the legs as near-locks because the family record looked clean. The family record is fine; the ticket is the problem.',
+      'Rebounds are the purest volume stat: Jokic 18, Kessler 12, Johnson 12; the only miss is Giannis in a bench role with six fouls. Made threes for a starter who takes ten (Joe three times, Hield) are 4-for-4. Points calls are where the misses live: Doncic 9-26, Davis 7-16, Randle 6-15. Volume gets the attempts; a 30-point call still needs the average night. Next column the parlay is rebounds and threes only; points calls are singles.',
+      'Flagg is the script again, in a game priced at 2.5. Boston led by 32, Flagg played 31 minutes and took 13 shots. The ten-point rule cannot catch a coin-flip game that becomes a blowout, and I am not inventing a rule from one night.',
+      'Boston, whichever side I take, is 0-3. Twice as a favourite they lost; tonight I faded them and they won by 24 with Scheierman and Walsh scoring 36 off the bench. The "never Boston as a favourite" rule was built on two games and tonight says variance on both ends. No Boston side either way until I understand them.',
+      'The Detroit read was right for the right reason: fourth city in six days, Detroit runs, the bench scores, Collins 33 against a tired frontcourt. Jokic 18 and 28 with Murray out was the 6:55 note coming true. Nets +8.5 won by half a point and closed at 9.5: grade the read, do not pretend it was comfortable.',
+      'What I did not know: Washington fired its coach Saturday and Monday was the interim\'s first game. I read Davis off the injury list and never saw it. Add coaching changes to the pre-column checklist.',
+    ],
+  },
+  {
+    date: '2026-12-01', kind: 'retro', title: 'Tuesday backfill: eight games, written blind after the fact', written: 'Tue 12-01, 23:45 ET (after the games; retro, never counted)',
+    pricesAt: 'DraftKings opening line from the ESPN odds feed; the injury list is the final report, not the morning one',
+    read: [
+      'Disclosure: the scoreboard pull printed post-game records, and two gave a result away (Houston 17-5 means the Rockets won; New York 12-9 means the Knicks lost at Chicago). No scores or box scores were seen. Those two games get no calls; the other six are blind.',
+      'Cavaliers lost three straight; Harden OUT (illness), Mobley OUT. Mitchell 20, 28, 30, 27 on 17-24 shots. Pacers without Haliburton (rest); Zubac 14, 15, 16, 16 rebounds, 5-of-37 from three in the Philly blowout.',
+      '76ers: Brown out, LeBron and Embiid back after resting the 38-point loss in Houston. Grizzlies without Edey, Grant, Jackson, Pippen; Lovering starts at centre; 12-of-47 from three Sunday; Jerome 7, 1, 2, 1 made threes.',
+      'Heat healthy, Giannis off the bench (36 vs Cleveland), Bam 24-15-12. Hawks five straight incl. Boston and by 24 at New York, Johnson 26-12-7; McCollum out.',
+      'Knicks without Hart (calf), Clarkson, Drummond; lost to Miami and Atlanta at home; Towns 13, 10, 10, 11 rebounds. Bulls three straight at home, Hield 4-11, 3-6, 7-13, 5-11 from three.',
+      'Rockets: VanVleet OUT (rest), Adams out; Sengun 20, 23, 21. Raptors: Barnes day-to-day after 29, 31, 34, 41; Kawhi and Barrett out.',
+      'Suns lost three straight, Booker 25, 31, 23. Clippers lost four, the last two by 1 and 2; second night; Beal out.',
+      'Warriors without Curry, Butler, Porzingis, Moody; second night; Podziemski 5-10, 3-7, 3-6, 4-10 from three. Jazz without Markkanen, Green, Mykhailiuk; George 32 with 7-12 threes.',
+      'Blazers four straight, Morant back (24 and 10), Lillard OUT; Clingan 18, 8, 12, 13 rebounds. Wolves on the second night without Edwards (knee) and Ball (ankle); Gobert 5, 7, 6, 11 rebounds.',
+    ],
+    games: [
+      { matchup: 'Pacers at Cavaliers', tip: '7:00 ET', line: 'CLE -5.5 open, total 234.5', close: 'CLE -1.5', score: 'IND 124-107',
+        calls: [
+          { id: 't2', type: 'player', call: 'Zubac 12+ rebounds', conf: 'like', why: '14, 15, 16, 16 his last four and Mobley is out, so Cleveland\'s bigs are Allen and Bryant. Pure volume.', result: '11 rebounds in 30 minutes, 1-3 from the floor; Indiana won by 17 and he sat the last stretch', outcome: 'miss' },
+          { id: 't3', type: 'player', call: 'Mitchell 28+ points', conf: 'like', why: 'Harden out is the lone-engine read: 28, 30, 27 on 17-24 shots with Harden playing, and now the shots are his. Points call, so a call, not a bet.', result: '27 on 11-25, 1-6 from three; the shots came (25), the makes did not; -23 in a 17-point loss', outcome: 'miss' },
+        ],
+        passes: [{ call: 'Side', why: 'Harden out cuts both ways and Mitchell is a second creator, so no fade.', result: 'IND by 17; the line moved from CLE -5.5 to -1.5 before tip' }] },
+      { matchup: 'Grizzlies at 76ers', tip: '7:00 ET', line: 'PHI -5.5 open, total 225.5', close: 'PHI -3.5', score: 'PHI 103-97',
+        calls: [
+          { id: 't1', type: 'game', call: '76ers -5.5', conf: 'lean', why: 'LeBron and Embiid rested since Saturday against a Memphis team with no Edey, no Grant, and 47 three-point attempts that went 12-for. Lean because Philly has also been blown out this week.', result: 'PHI by 6, 12 fourth-quarter points for Memphis; Embiid 14 and 11; closed -3.5', outcome: 'hit' },
+        ],
+        passes: [{ call: 'Jerome 3+ threes', why: '7, 1, 2, 1 made: too wide.', result: '0-4' }] },
+      { matchup: 'Hawks at Heat', tip: '7:30 ET', line: 'MIA -3.5 open, total 235.5', close: 'MIA -3.5', score: 'MIA 105-100',
+        calls: [],
+        passes: [{ call: 'Side and props', why: 'Two good rested teams, no edge; Giannis\'s points and rebounds trade off.', result: 'MIA by 5; Johnson 29 and 9, Giannis 27 and 9' }] },
+      { matchup: 'Knicks at Bulls', tip: '8:00 ET', line: 'NY -9.5 open, total 220.5', close: 'NY -8.5', score: 'CHI 123-117',
+        calls: [],
+        passes: [{ call: 'Bulls +9.5, Hield 3+ threes', why: 'Result seen before writing (post-game record), so no calls. For the record these were the reads.', result: 'CHI won outright; Hield 2-3 in 17 minutes; Towns 23 and 13' }] },
+      { matchup: 'Raptors at Rockets', tip: '8:30 ET', line: 'HOU -7.5 open, total 214.5', close: 'HOU -5.5', score: 'HOU 119-114',
+        calls: [],
+        passes: [{ call: 'Sengun points with VanVleet out', why: 'Result seen before writing (post-game record), so no calls.', result: 'HOU by 5, did not cover; Sengun 19 and 10' }] },
+      { matchup: 'Clippers at Suns', tip: '9:00 ET', line: 'PHX -6.5 open, total 222.5', close: 'PHX -6.5', score: 'LAC 104-94',
+        calls: [
+          { id: 't4', type: 'game', call: 'Clippers +6.5', conf: 'lean', why: 'Phoenix has lost three straight and the Clippers lost their last two by one and two. 6.5 is a lot between two bad teams. Lean because the Clippers are on the second night.', result: 'LAC won by 10 outright; Booker 13 on 5-16', outcome: 'hit' },
+        ],
+        passes: [{ call: 'Booker 25+', why: 'Coin flip.', result: '13' }] },
+      { matchup: 'Jazz at Warriors', tip: '10:00 ET', line: 'GS -5.5 open, total 217.5', close: 'GS -4.5', score: 'UTAH 114-110',
+        calls: [
+          { id: 't5', type: 'player', call: 'Podziemski 3+ made threes', conf: 'like', why: '5-10, 3-7, 3-6, 4-10, a starter taking seven to ten with Curry, Butler and Moody out. The family that has held.', result: '3-8 from three, 21 points in 36 minutes; Golden State blew a 21-point lead and lost', outcome: 'hit' },
+        ],
+        passes: [{ call: 'George 3+ threes', why: 'Two of four.', result: '2-5; Bailey 26 led Utah' }] },
+      { matchup: 'Timberwolves at Blazers', tip: '11:00 ET', line: 'POR -4.5 open, total 214.5', close: 'POR -4.5', score: 'MIN 113-104',
+        calls: [
+          { id: 't6', type: 'game', call: 'Blazers -4.5', conf: 'lean', why: 'Portland rested since Sunday, four straight, Morant back; Minnesota on the second night with no Edwards and no Ball. Lean because Minnesota just won at Sacramento by 18 without them.', result: 'MIN won by 9 on the second night; Portland 8-38 from three, Morant 4-14', outcome: 'miss' },
+          { id: 't7', type: 'player', call: 'Clingan 10+ rebounds', conf: 'like', why: '18, 12, 13 in his three starts of 30+ minutes; Gobert has been at 5-7.', result: '13 rebounds and 17 points in 35 minutes', outcome: 'hit' },
+        ],
+        passes: [] },
+    ],
+    notes: [{ at: 'Wed 12-02, 18:10 ET', text: 'West games graded: Podziemski 3-8 and Clingan 13 hit, Blazers -4.5 lost. Night 4-3, straights 2-1. Retro, not counted.' }],
+    bets: ['t2', 't5', 't7'],
+    betsWhy: 'Rebounds and threes only, per the 12-01 rule: Zubac, Podziemski, Clingan. The 76ers and Blazers sides are calls, not bets. Retro night, so these are graded for training and never counted.',
+    userBets: [],
+    review: [
+      'Straights 2-1 on the rebounds-and-threes rule, and the one loss was Zubac at 11 after sitting the end of a 17-point blowout. Podziemski 3-8 and Clingan 13 were volume calls that needed nothing but minutes. The rule held on its first night, retro or not.',
+      'Mitchell 27 with Harden out is the points-call problem again: 25 shots, 11 makes. The lone-engine read gave him the volume; it cannot give him the makes. Points calls stay calls.',
+      'Both sides I leaned on rest-versus-fatigue split: Philly rested covered, Portland rested did not, and Portland shot 8-38 from three. The side calls are 2-1 on the night and 7-4 live; I still do not trust them beyond a lean.',
+      'The line on Pacers-Cavaliers moved from CLE -5.5 to -1.5 before tip and Indiana won by 17. That was the Harden-and-Mobley news being priced; I had it in the reading and still passed the side because Mitchell is a second creator. The market disagreed and was right. Noted, not a rule.',
+      'Process: the scoreboard pull leaked two winners through post-game records. Next backfill, list the slate from the schedule endpoint, not the scoreboard, and never print records.',
+    ],
+  },
+  {
+    date: '2026-12-02', kind: 'live', title: 'Wednesday column: eleven games', written: 'Wed 12-02, 18:20 ET',
+    pricesAt: 'DraftKings at 18:10 ET (ESPN odds feed); injury list is the 5:30 report',
+    read: [
+      'Pistons: Cade OUT (knee), Duren OUT, Reed and Huerter day-to-day; line fell from -7.5 to -3.5. Without Cade they are 6-2 and Joe starts: 21, 22, 23, 18 on 5-11, 5-12, 4-7, 4-10 threes. Grizzlies on the second night of a road back-to-back; Edey off the list.',
+      '76ers: LeBron OUT (back), Embiid OUT (foot), Brown out; Maxey 29 on 22 shots Tuesday; second night. Nuggets lost two straight, fourth road city in six days, Murray back, Braun day-to-day; Jokic 9, 8, 18 rebounds.',
+      'Knicks on the second night after three straight losses, Hart day-to-day, Drummond and Clarkson out; Towns 13, 10, 10, 11, 13 rebounds. Bucks: Turner OUT, Jaquez day-to-day; won two at home with Ware 30-13 and 20-11.',
+      'Lakers healthy; Doncic 31, 38, 26 on 31, 27, 26 shots; Kessler 13, 16, 12 rebounds. Pelicans: Murphy day-to-day, Jones OUT; Zion 34 on 14-19 Monday; DeAndre Jordan starts at centre.',
+      'Thunder without Holmgren (knee) and Williams, lost five of six, beat Brooklyn by eight Monday. Pacers: Haliburton OUT again after 16 minutes; Zubac 11, 16, 16, 15, 14 rebounds; both Indiana and Atlanta on the second night.',
+      'Suns lost four straight, second night, Booker 5-16 last night, Green day-to-day. Kings lost three straight, rested; Sabonis 16 minutes Monday, not on the list. Wolves and Clippers both on three games in three nights; Ingram OUT, Gobert day-to-day.',
+      'Celtics -12.5 over Charlotte: no Boston side and no player calls at 10+. Magic (Banchero OUT, won two straight anyway) at Mavericks (lost by 24 Monday): coin flip. Raptors (Quickley OUT, Barnes day-to-day) at Spurs -14.5: nothing.',
+    ],
+    games: [
+      { matchup: 'Grizzlies at Pistons', tip: '7:00 ET', line: 'DET -3.5 (opened -7.5), total 214.5, MEM +131', close: '', score: '',
+        calls: [
+          { id: 'w1', type: 'player', call: 'Isaiah Joe 3+ made threes', conf: 'like', why: 'Starting with Cade out, 7-12 attempts a night, 4-for-4 on this call live.', result: '', outcome: 'pending' },
+          { id: 'w2', type: 'game', call: 'Pistons -3.5', conf: 'lean', why: 'Rested team that is 6-2 without Cade against a road back-to-back; lean because Edey returns and the line already fell four.', result: '', outcome: 'pending' },
+        ], passes: [] },
+      { matchup: 'Nuggets at 76ers', tip: '7:00 ET', line: 'DEN -8.5 (opened -5.5), total 227.5, PHI +235', close: '', score: '',
+        calls: [
+          { id: 'w3', type: 'player', call: 'Jokic 10+ rebounds', conf: 'like', why: 'No Embiid, no LeBron: Philly\'s bigs are Barlow and Bona. 18 against Detroit\'s small front. Void if he sits.', result: '', outcome: 'pending' },
+          { id: 'w4', type: 'player', call: 'Maxey 25+ points', conf: 'like', why: 'Lone-engine read: 29 on 22 shots with LeBron and Embiid playing, and now every possession is his. Points call, not a bet.', result: '', outcome: 'pending' },
+        ], passes: [{ call: 'Side', why: 'Laying 8.5 on the road on a fourth city in six days, against a gutted team: no edge either way.', result: '' }] },
+      { matchup: 'Hornets at Celtics', tip: '7:30 ET', line: 'BOS -12.5, total 204.5', close: '', score: '', calls: [],
+        passes: [{ call: 'Everything', why: 'No Boston side either way (0-3), and no player calls at 10 or more.', result: '' }] },
+      { matchup: 'Magic at Mavericks', tip: '8:00 ET', line: 'DAL -1.5 (opened ORL -1.5), total 219.5', close: '', score: '', calls: [],
+        passes: [{ call: 'Side and Flagg', why: 'Two rested teams, coin flip; Orlando has the wing defenders Boston did not, and Flagg burned me Monday.', result: '' }] },
+      { matchup: 'Knicks at Bucks', tip: '8:00 ET', line: 'NY -7.5 (opened -8.5), total 222.5, MIL +242', close: '', score: '',
+        calls: [
+          { id: 'w5', type: 'player', call: 'Towns 10+ rebounds', conf: 'like', why: 'Five straight at 10 or more; Hart day-to-day and Drummond out leave him the glass; Turner out for Milwaukee.', result: '', outcome: 'pending' },
+          { id: 'w6', type: 'game', call: 'Bucks +7.5', conf: 'lean', why: 'Knicks on the second night after three straight losses; Bucks have won two at home with Ware. Lean, because the Knicks have the better players when they show up.', result: '', outcome: 'pending' },
+          { id: 'w7', type: 'player', call: 'Ware 10+ rebounds', conf: 'like', why: '13 and 11 his last two, starting with Turner out, against Towns. Call, not a bet, because Jaquez\'s status changes the rotation.', result: '', outcome: 'pending' },
+        ], passes: [] },
+      { matchup: 'Lakers at Pelicans', tip: '8:00 ET', line: 'LAL -8.5 (opened -9.5), total 230.5, NO +276', close: '', score: '',
+        calls: [
+          { id: 'w8', type: 'player', call: 'Kessler 12+ rebounds', conf: 'like', why: '13, 16, 12 his last three; New Orleans lives in the paint and starts DeAndre Jordan.', result: '', outcome: 'pending' },
+        ], passes: [{ call: 'Doncic 30+', why: 'Nothing new since Monday\'s miss.', result: '' }, { call: 'Side', why: 'Lakers have lost two of three on the road; Zion is playing well; no edge at 8.5.', result: '' }] },
+      { matchup: 'Nets at Thunder', tip: '8:00 ET', line: 'OKC -12.5 (opened -11.5), total 223.5, BKN +427', close: '', score: '',
+        calls: [
+          { id: 'w9', type: 'game', call: 'Nets +12.5', conf: 'lean', why: 'OKC without Holmgren and Williams has lost five of six and beat this team by eight on Monday. 12.5 is a price for the name.', result: '', outcome: 'pending' },
+        ], passes: [{ call: 'Props', why: 'Spread of 12.5.', result: '' }] },
+      { matchup: 'Pacers at Hawks', tip: '8:00 ET', line: 'ATL -6.5, total 227.5, IND +196', close: '', score: '',
+        calls: [
+          { id: 'w10', type: 'player', call: 'Zubac 12+ rebounds', conf: 'like', why: '11, 16, 16, 15, 14; Okongwu is the only size Atlanta has. Both teams tired, so a slow game, which suits him.', result: '', outcome: 'pending' },
+        ], passes: [{ call: 'Side', why: 'Both on the second night; no read.', result: '' }] },
+      { matchup: 'Raptors at Spurs', tip: '8:00 ET', line: 'SA -14.5 (opened -12.5), total 214.5', close: '', score: '', calls: [],
+        passes: [{ call: 'Everything', why: '14.5 with Quickley out and Barnes day-to-day on the second night; no player calls at this spread.', result: '' }] },
+      { matchup: 'Kings at Suns', tip: '9:00 ET', line: 'PHX -9.5 (opened -10.5), total 221.5, SAC +282', close: '', score: '',
+        calls: [
+          { id: 'w11', type: 'game', call: 'Kings +9.5', conf: 'lean', why: 'Suns on the second night of a four-game skid laying 9.5; Booker 5-16 last night. Lean only: the Kings have lost three straight too.', result: '', outcome: 'pending' },
+        ], passes: [{ call: 'Sabonis rebounds', why: '16 minutes Monday, unexplained.', result: '' }] },
+      { matchup: 'Timberwolves at Clippers', tip: '10:30 ET', line: 'MIN -4.5, total 216.5', close: '', score: '', calls: [],
+        passes: [{ call: 'Everything', why: 'Both on their third game in three nights; Ingram out, Gobert day-to-day.', result: '' }] },
+    ],
+    notes: [{ at: 'Wed 18:35 ET', text: 'Correction on the Kessler reasoning: DeAndre Jordan started once, Monday, because Missi sat; he was a DNP the two games before. Missi is day-to-day and starts if he plays (12 rebounds at the Clippers Friday), which makes the glass more contested. The call stands as written; the bet order changes: Towns, Joe, Kessler, Zubac. If Missi is active, Kessler is the weakest of the four, not the second.' }],
+    bets: ['w5', 'w1', 'w8', 'w10'],
+    betsWhy: 'Rebounds and threes only. Towns first (five straight at 10+, Hart and Drummond out). Joe second (volume with Cade out). Kessler third, moved down at 18:35 because Missi starts if he plays. Zubac fourth, downgraded for a tired game. Jokic 10+ is a call, not a bet: he was at 8 and 9 before the 18.',
     userBets: [],
     review: [],
   },

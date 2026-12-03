@@ -226,9 +226,10 @@ button.res-cal-day:hover { border-color:var(--accent); }
 .bk-tile { margin-bottom:0; }
 .bk-conf-line { margin:0 0 18px; }
 .bk-written { margin:-8px 0 12px; }
-.bk-parlay { margin-bottom:12px; }
-.bk-parlay .pg-details { margin-top:6px; }
-.bk-parlay .pg-details summary { margin-bottom:4px; }
+.bk-parlay, .bk-bets { margin-bottom:12px; }
+.bk-parlay .pg-details, .bk-bets .pg-details { margin-top:6px; }
+.bk-parlay .pg-details summary, .bk-bets .pg-details summary { margin-bottom:4px; }
+.bk-bets .pg-legs li { margin-bottom:4px; }
 .bk-cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:12px; margin-bottom:14px; }
 .bk-card-open { grid-column:1 / -1; }
 .bk-card-h { cursor:pointer; }
