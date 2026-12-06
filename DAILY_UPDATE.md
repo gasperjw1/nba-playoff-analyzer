@@ -9,6 +9,13 @@ matters is the one between **11:00 AM and 1:00 PM ET**. morning-1 had 0 rows bef
 is usually stale then, and the ESPN fallback waited until 5 PM. In the window, the script now records
 from ESPN at once.
 
+**Missed days fill themselves in (from 2026-12-05).** Every run also calls `node backfill-day.js --write`.
+Any finished game from the last 7 days with no ledger row gets the leak-free replay's prediction (injury
+report 60+ minutes before tip, DraftKings' close as the price), plus pitch-3/pitch-4/flat-1 tickets over
+those games. It goes into `js/season/data/season-backfill.js`, tagged "Backfilled" on the site and never
+counted in any record. Commit that file with the rest. A day missed for more than a week needs
+`node backfill-day.js --days N --write`.
+
 ```bash
 ./season-daily.sh            # run between 11:00 AM and 1:00 PM ET: settles yesterday, records tonight, writes the morning rows (ESPN fallback if NB.AI is stale)
 # Run it again after NB.AI refreshes (early afternoon) or after the ~5:30 PM injury report: the main ledger rows are replaced before tip,

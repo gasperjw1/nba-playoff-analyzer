@@ -3,7 +3,9 @@
 # season-daily.sh — run the right fetch-slate.js phase for the
 # time of day, at most once per phase per day.
 #
-#   any hour        settle open ledger rows via ESPN (safe to repeat)
+#   any hour        settle open ledger rows via ESPN (safe to repeat), then backfill any
+#                   finished game of the last 7 days the record missed (backfill-day.js;
+#                   display only, tagged "Backfilled", never counted — commit season-backfill.js)
 #   from 11:00 ET   snapshot the NB.AI feed + record tonight's predictions
 #                   (the feed refreshes early afternoon; before that it is
 #                   usually yesterday's slate, which --record refuses)
@@ -92,6 +94,15 @@ if [ "$FORCE" -eq 1 ] || ! done_today settle; then
   fi
 else
   log "settle: already ran today"
+fi
+
+# ── 1b. backfill games the record missed (last 7 days) ───────
+# Display-only rows in season-backfill.js (backfill-day.js): the leak-free replay with the injury
+# report 60+ minutes before tip, priced at DraftKings' close. Never counted in any record.
+if bf=$(node backfill-day.js --write 2>&1); then
+  printf '%s\n' "$bf" | grep -E '^(Backfill:|[0-9]{4}-[0-9]{2}-[0-9]{2}: |  [A-Z]{2,4} @ )' | sed 's/^/[season-daily]   /'
+else
+  log "backfill FAILED: $(printf '%s\n' "$bf" | tail -2 | tr '\n' ' ')"
 fi
 
 # ── 2. snapshot + record tonight's slate ─────────────────────
