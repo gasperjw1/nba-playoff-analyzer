@@ -15619,5 +15619,130 @@ const SEASON_LEDGER = [
     "total": 226.5
    }
   }
+ },
+ {
+  "id": "401909456",
+  "date": "2026-12-11",
+  "tip": "2026-12-12T01:00Z",
+  "home": "BOS",
+  "away": "SA",
+  "pOurs": 0.6473,
+  "marginOurs": 4.73,
+  "totalOurs": 217.5,
+  "pOursClean": 0.6414,
+  "marginOursClean": 4.53,
+  "totalOursClean": 217.8,
+  "pOursAdj": 0.6615,
+  "marginOursAdj": 5.21,
+  "totalOursAdj": 217.8,
+  "trust": {
+   "side": "home",
+   "p": 0.6414,
+   "ml": 110,
+   "implied": 0.4762,
+   "edge": 0.1652,
+   "gap": 6.03,
+   "driver": "absent",
+   "rule": "AVOID",
+   "minEdge": 0.03,
+   "book": "DraftKings",
+   "comps": {
+    "prior": 0,
+    "current": -0.98,
+    "absent": 4.28,
+    "change": 0.22,
+    "aging": -0.3,
+    "fit": -0.69,
+    "rest": 0,
+    "hca": 2
+   }
+  },
+  "late": {
+   "home": "BOS",
+   "away": "SA",
+   "tip": "2026-12-12T01:00Z",
+   "pEve": 0.6485,
+   "pNow": 0.6485,
+   "marginEve": 4.77,
+   "marginNow": 4.77,
+   "flip": false,
+   "side": "home",
+   "compsEve": {
+    "prior": 0,
+    "current": -0.98,
+    "absent": 4.28,
+    "change": 0.48,
+    "aging": -0.3,
+    "fit": -0.71,
+    "rest": 0,
+    "hca": 2
+   },
+   "compsNow": {
+    "prior": 0,
+    "current": -0.98,
+    "absent": 4.28,
+    "change": 0.48,
+    "aging": -0.3,
+    "fit": -0.71,
+    "rest": 0,
+    "hca": 2
+   },
+   "reportEve": "Injury-Report_2026-12-10_08_30PM.pdf",
+   "reportNow": "Injury-Report_2026-12-11_11_30AM.pdf",
+   "engine": "2026-11-07.rotcap",
+   "spec": "replay-9"
+  },
+  "pOursReport": 0.6473,
+  "report": {
+   "name": "Injury-Report_2026-12-11_11_30AM.pdf",
+   "margin": 4.73,
+   "changes": [
+    {
+     "team": "SA",
+     "name": "Victor Wembanyama",
+     "from": "Day-To-Day",
+     "to": "Questionable"
+    },
+    {
+     "team": "SA",
+     "name": "Dylan Harper",
+     "from": "Day-To-Day",
+     "to": "Questionable"
+    }
+   ]
+  },
+  "b2b": {
+   "spec": "b2b-1",
+   "home": {
+    "b2b": false,
+    "split": -7.139,
+    "nB2b": 6,
+    "nRest": 18,
+    "n": 24
+   },
+   "away": {
+    "b2b": false,
+    "split": -1.759,
+    "nB2b": 4,
+    "nRest": 21,
+    "n": 25
+   },
+   "feature": 0,
+   "shift": 0,
+   "pOurs": 0.6473
+  },
+  "pFriend": null,
+  "pMarket": 0.4573,
+  "pBlend": 0.6473,
+  "mlHome": 110,
+  "mlAway": -130,
+  "spreadHome": 1.5,
+  "totalMarket": 214.5,
+  "book": "DraftKings",
+  "feedVersion": null,
+  "source": "espn",
+  "engine": "2026-11-07.rotcap",
+  "recordedAt": "2026-12-11T16:51:03.966Z",
+  "result": null
  }
 ];
