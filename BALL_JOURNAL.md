@@ -10,7 +10,7 @@ From 12-01 there is no parlay. Each call stands on its own as a straight bet; th
 ones I would actually put money on, in order, and those are graded won-lost beside the call record.
 The three parlays (11-27 to 11-30) stay in the record as they were.
 
-Record: live 15-11 (game 5-3, player 10-8) through 11-30; straight bets (from 12-01) 0-0; prop parlays 0-3, retired 12-01. Retro (blind backfill, training only) 5-6 with 1 void (game 2-2, player 3-4) for 11-28; 12-01 backfill 4-3 (game 2-1, player 2-2), straights 2-1.
+Record: live 26-17 (game 8-4, player 18-13) through 12-16, 1 void; straight bets (from 12-01) 2-5 with 1 void; prop parlays 0-3, retired 12-01. Retro (blind backfill, training only): 11-28 5-6 with 1 void; 12-01 4-3, straights 2-1; 12-03 to 12-15 (13 nights, written 12-16) 28-23 with 1 void (game 9-8, player 19-15), straights 17-14. See "Two weeks of backfill" after the 12-16 column.
 
 ---
 
@@ -859,3 +859,754 @@ stands at like; the bet order changes to Towns, Joe, Kessler, Zubac, and if Miss
 is the weakest of the four.
 
 Live record going in: 15-11, straights 0-0. Grade after the games.
+
+---
+
+## 2026-12-03 — Thursday backfill: three games, written blind 12-16
+
+Blind backfill written 12-16 from each team's last three games, the opening line and the final availability. Scores masked until the calls were written. Retro, training only.
+
+### What I read
+
+- Wizards at Heat (MIA -10.5): Miami has won four of five, Giannis 36, 22-23, 27 since moving to the bench and back; Washington lost by 12 at Charlotte with Davis 20 on 7-16 and Coulibaly 0-2 in 26 minutes. Spread rules out player calls.
+- Cavaliers at Bulls (CLE -4.5): Cleveland has lost four straight, the last at home by 17 to Indiana; nobody sat tonight, so Harden and Mobley are back. Chicago has won four straight at home, including Cleveland by 14 nine days ago with 63 bench points, and came from 17 down to beat New York; Hield 5-11, 7-13, 3-6, 4-11 then 2-3 in 17 minutes; Giddey 12 assists; Jalen Smith 6-10 from three.
+- Jazz at Blazers (POR -11.5): Utah on the second night after winning at Golden State from 21 down (Bailey 26); Lillard sat for Portland, Morant played. Portland lost at home to Minnesota shooting 8-38 from three. Spread rules out player calls; no side at 11.5 either way.
+
+### Calls (DraftKings opening line from the ESPN odds feed; who sat is taken from the box, as the final report would have shown)
+
+| # | Game | Call | Conf. | Why |
+|---|---|---|---|---|
+| 1 | Cavaliers at Bulls (CLE -4.5 open, total 236.5) | Hield 3+ made threes | like | Starter taking 6-13 a night, 3+ in four of his last five; the 17-minute game was the exception, not the rotation. |
+| 2 | Cavaliers at Bulls (CLE -4.5 open, total 236.5) | Bulls +4.5 | lean | Chicago is 4-0 at home in this stretch and beat this Cleveland team by 14; Cleveland has lost four straight. Lean, because Harden and Mobley are back and that is new. |
+| 3 | Cavaliers at Bulls (CLE -4.5 open, total 236.5) | Allen 10+ rebounds | lean | 12 and 11 his last two at home, but Chicago plays Jalen Smith at centre and spreads him out: 5 in New York against a similar look. |
+
+**Straight bets, in order:** Hield 3+ made threes. One bet: Hield threes. The Allen rebound call is a lean, not a bet, because of Chicago's small centre.
+
+**Passes.** Wizards at Heat: Everything (Spread of 10.5; Miami is the better team and I have nothing beyond that.) Cavaliers at Bulls: Mitchell points (27 on 25 shots with Harden out; with him back the shots drop.) Jazz at Blazers: Everything (11.5 rules out players; Utah on a back-to-back against a Portland team that just shot 8-38 is a coin flip I do not need.)
+
+### Grading (DraftKings close from the ESPN odds feed; graded Wed 12-16)
+
+| # | Call | What happened | Grade |
+|---|---|---|---|
+| 1 | Joe 3+ threes (bet 3) | 4-10 from three, 15 points in 36 minutes | HIT |
+| 2 | Pistons -3.5 (closed -3.5) | DET by 8; Jenkins 17 straight in the fourth; MEM 89 on the second night | HIT |
+| 3 | Jokic 10+ reb | 13 rebounds, 18 points; Denver lost by 16 | HIT |
+| 4 | Maxey 25+ | 26 on 7-18, plus 11 rebounds and 7 assists | HIT |
+| 5 | Towns 10+ reb (bet 1) | Did not play (not in the box); the line moved from -7.5 to -4.5 on it | VOID |
+| 6 | Bucks +7.5 (closed +4.5) | MIL won outright 114-103, third straight; closed +4.5 after Towns sat | HIT |
+| 7 | Ware 10+ reb | 13 rebounds, 18 points on 7-9, starting | HIT |
+| 8 | Kessler 12+ reb (bet 2) | 10 in 32 minutes; Missi played 17 and took 9; Doncic had 12 himself | MISS |
+| 9 | Nets +12.5 (closed +12.5) | BKN won outright 119-111; Porter 35 | HIT |
+| 10 | Zubac 12+ reb (bet 4) | 4 in 19 minutes (12 points on 4-4); Indiana went small and won by 8 | MISS |
+| 11 | Kings +9.5 (closed +9.5) | PHX by 15, led all night; Booker 31 | MISS |
+| – | Nuggets at 76ers: Side (passed) | PHI won by 16 without LeBron, Embiid or Brown; Edgecombe 26 | – |
+| – | Hornets at Celtics: Everything (passed) | BOS by 6, did not cover | – |
+| – | Magic at Mavericks: Side and Flagg (passed) | ORL from 17 down; Flagg 28 on 10-24 | – |
+| – | Lakers at Pelicans: Doncic 30+ (passed) | 45-12-11 with 7 threes; the pass was wrong | – |
+| – | Lakers at Pelicans: Side (passed) | LAL by 6, did not cover | – |
+| – | Pacers at Hawks: Side (passed) | IND won outright on the second night | – |
+| – | Raptors at Spurs: Everything (passed) | Barnes sat (elbow); SA by 11, did not cover 16.5 | – |
+| – | Kings at Suns: Sabonis rebounds (passed) | 11 in 33 minutes, 21 points | – |
+| – | Timberwolves at Clippers: Everything (passed) | MIN from 23 down at the half; Hyland 32 | – |
+
+Night 7-3 with one void (game 3-1, player 4-2). Straights 1-2 (Joe won; Kessler and Zubac lost; Towns void). Live record 22-14 (game 8-4, player 14-10); straights 1-2.
+
+### Review
+
+**The night was the schedule reads.** Pistons rested over Memphis on a back-to-back, Bucks at home over Knicks on a back-to-back, Nets over a Thunder team missing Holmgren and Williams: 3-0 on the leans that were about who had played last night, 0-1 on the one that was only about form (Kings +9.5; Phoenix led all night). That is the back-to-back split the research found, in my own words.
+
+**Lone-engine reads 2-for-2 again.** Maxey 26-11-7 with LeBron and Embiid out; Jokic 13 rebounds against Barlow and Bona. The family that has held since week one.
+
+**The rebounds bets lost on minutes, not matchups.** Zubac 4 in 19 minutes because Indiana went small and won; Kessler 10 because Missi did start (the correction was right) and Doncic took 12 himself. Towns void. The straights went 1-2 and the two losses were both rotation, which the box score the night before cannot show me.
+
+**Doncic 45-12-11 on the pass.** I passed because Monday's 26 was fresh. The shots were 24-31 every night and he took 25; a cold night is not a reason to pass the next one. Points calls stay calls, but that pass was recency, not a read.
+
+**Boston covered nothing again (won by 6 at -11.5)** and Orlando's wings did what I said they would to Flagg (10-24). Both passes were right.
+
+### Grading (DraftKings close from the ESPN odds feed)
+
+| # | Call | What happened | Grade |
+|---|---|---|---|
+| 1 | Hield 3+ threes (bet) | 5-6 from three, 17 points in 30 minutes | HIT |
+| 2 | Bulls +4.5 (closed +4.5) | CLE won by 12 with Harden (19) and Mobley back; Allen and Harden +32 | MISS |
+| 3 | Allen 10+ reb | 12 rebounds and 22 points on 7-9 | HIT |
+| – | Wizards at Heat: Everything (passed) | MIA from 16 down, by 4; did not cover | – |
+| – | Cavaliers at Bulls: Mitchell points (passed) | 22 on 9-21 with Harden back (19) | – |
+| – | Jazz at Blazers: Everything (passed) | POR by 9 after a 13-point first quarter; did not cover | – |
+
+Night 2-1 (game 0-1, player 2-0). Straights 1-0. Retro, not counted.
+
+### Review
+
+The side was form against health and health won: Cleveland with Harden and Mobley back is not the team that lost four straight, and I wrote that caveat and leaned anyway. The two player calls were volume and both hit, including Allen against a small centre, which I had doubted.
+
+---
+
+## 2026-12-04 — Friday backfill: two games, written blind 12-16
+
+Blind backfill written 12-16. Scores masked until the calls were written. Retro, training only.
+
+### What I read
+
+- 76ers at Hawks (PHI -3.5): both on the second night. Philly beat Denver by 16 without LeBron, Embiid or Brown (Maxey 26-11-7, Edgecombe 26); nobody sat tonight, so LeBron and Embiid return from back and foot on a back-to-back. Atlanta lost to Indiana at home by 8 after losing at Miami; Johnson 26-12, 29-9, 26-8; Alexander-Walker 3-14.
+- Spurs at Mavericks (SA -9.5): both on the second night. Wembanyama 40-10, 34-11, 25-16; Harper 31. Dallas has lost two straight at home by 24 and 8, shooting 6-27 from three against Orlando; Gafford 8 rebounds in 33 minutes, Lively out; Flagg 28 on 24 shots; Irving back at 15 and 15.
+
+### Calls (DraftKings opening line from the ESPN odds feed; who sat is taken from the box)
+
+| # | Game | Call | Conf. | Why |
+|---|---|---|---|---|
+| 1 | 76ers at Hawks (PHI -3.5 open, total 226.5) | Hawks +3.5 | lean | Road favourite on a back-to-back whose two stars are returning from injury the night after the team won without them; Atlanta at home has the better bench and Johnson is playing like a star. Lean, because Atlanta has also lost two straight. |
+| 2 | Spurs at Mavericks (SA -9.5 open, total 224.5) | Wembanyama 10+ rebounds | like | 11, 10, 16 his last three; Dallas has Gafford and no Lively, and has been outrebounded in both losses. Volume. |
+
+**Straight bets, in order:** Wembanyama 10+ rebounds. One bet: Wembanyama rebounds against a Dallas front without Lively.
+
+**Passes.** 76ers at Hawks: Johnson 10+ rebounds (12, 9, 8: on the line, and Embiid is back on the glass.) Spurs at Mavericks: Side (9.5 between two tired teams; Dallas at home after two bad losses is either a bounce or a collapse and I cannot tell which.)
+
+### Grading (DraftKings close from the ESPN odds feed)
+
+| # | Call | What happened | Grade |
+|---|---|---|---|
+| 1 | Hawks +3.5 (closed +1.5) | ATL won 107-98; Wiggins 18 in the fourth; LeBron 28 and Embiid 24 came back, Maxey 5-21; closed PHI -1.5 | HIT |
+| 2 | Wembanyama 10+ reb (bet) | 6 rebounds in 36 minutes with 40 points; Dallas went small and he lived on the perimeter | MISS |
+| – | 76ers at Hawks: Johnson 10+ rebounds (passed) | 9, with 23 points | – |
+| – | Spurs at Mavericks: Side (passed) | SA by 7, did not cover; Flagg 38 | – |
+
+Night 1-1 (game 1-0, player 0-1). Straights 0-1. Retro, not counted.
+
+### Review
+
+The Hawks lean hit for half its reason: LeBron and Embiid did return and Maxey went 5-21 around them, but nobody was on a back-to-back and I wrote that they were (UTC dates read as Eastern; fixed). The Wembanyama rebound miss is the Giannis lesson again: a star whose rebounds and points trade off is not a volume rebounder, and a 40-point night can carry 6 boards. Volume rebounders are centres whose job is the glass: Clingan, Zubac, Allen, Kessler. Not Wembanyama.
+
+**Note, 12-16 15:05 ET (12-03 and 12-04).** The digest printed UTC dates and I read them as Eastern, so the "second night" claims in both nights' reading were wrong: Utah, Philadelphia, Atlanta, San Antonio and Dallas had each rested a day. Calls stand as written; the tool now prints Eastern dates.
+
+---
+
+## 2026-12-05 — Saturday backfill: two games, written blind 12-16
+
+Blind backfill written 12-16. Scores masked until the calls were written. Retro, training only.
+
+### What I read
+
+- Celtics at Pistons (BOS -1.5, total 205.5): Boston won by 6 at home over Charlotte at -11.5, by 24 at Dallas, lost by 21 at San Antonio; Tatum 5-18 and 7-19 the last two with 11 and 7 rebounds. Detroit without Cade and Duren is 7-2, beat Denver by 13 and Memphis by 8 at home; Joe 4-10, 4-10, 4-10 from three starting; Collins 33 then 8; Jenkins 24. No Boston side.
+- Grizzlies at Blazers (POR -2.5): Memphis has lost three straight (Lakers, Philly, Detroit), Edey back at 22 minutes and 5 rebounds. Portland won two of three at home, Avdija 27-8-10, Henderson 26; Clingan 12, 13, 13, 14 rebounds in his last four, Lillard out, Morant playing.
+
+### Calls (DraftKings opening line from the ESPN odds feed; who sat is taken from the box)
+
+| # | Game | Call | Conf. | Why |
+|---|---|---|---|---|
+| 1 | Celtics at Pistons (BOS -1.5 open, total 205.5) | Isaiah Joe 3+ made threes | like | Four made in each of his last three on ten attempts, starting with Cade out. Boston closes out on shooters, but the attempts are the call. |
+| 2 | Grizzlies at Blazers (POR -2.5 open, total 222.5) | Clingan 10+ rebounds | like | 12, 13, 13, 14 his last four as the starter; Edey is back for Memphis but played 22 minutes and took 5, and Memphis has been outrebounded in all three losses. |
+| 3 | Grizzlies at Blazers (POR -2.5 open, total 222.5) | Blazers -2.5 | lean | Memphis has lost three straight and scored 89 in Detroit; Portland at home with Morant and a working bench (Henderson 26). Lean because 2.5 is a coin-flip price and Portland shot 8-38 four nights ago. |
+
+**Straight bets, in order:** Clingan 10+ rebounds; Isaiah Joe 3+ made threes. Clingan first (four straight at 12+), Joe second (Boston's closeouts are the risk).
+
+**Passes.** Celtics at Pistons: Side (No Boston side either way.) Celtics at Pistons: Tatum rebounds (11, 7, 7: on the line.)
+
+### Grading (DraftKings close from the ESPN odds feed)
+
+| # | Call | What happened | Grade |
+|---|---|---|---|
+| 1 | Joe 3+ threes (bet 2) | 5-9 from three, 21 points | HIT |
+| 2 | Clingan 10+ reb (bet 1) | 6 rebounds in 28 minutes; Portland scored 88 and he sat the end | MISS |
+| 3 | Blazers -2.5 (closed -3.5) | MEM won by 14; Spencer 5 threes; Portland 42 in the first half | MISS |
+| – | Celtics at Pistons: Side (passed) | BOS by 14; the line moved from -1.5 to -5.5 before tip | – |
+| – | Celtics at Pistons: Tatum rebounds (passed) | 6, with 27 points | – |
+
+Night 1-2 (game 0-1, player 1-1). Straights 1-1. Retro, not counted.
+
+### Review
+
+Joe's threes are now 7-for-7 on the call across live and retro; it is the single most reliable thing in this journal. Clingan is the second rebound miss in two nights where the team lost badly: blowout losses cut a centre's minutes before a shooter's. The Blazers side was a form read against a Memphis team I had written off after three losses, and the market had moved the other way (2.5 to 3.5): fading three losses in a row is not a read.
+
+---
+
+## 2026-12-06 — Sunday backfill: seven games, written blind 12-16
+
+Blind backfill written 12-16. Scores masked until the calls were written. Most teams had not played since Wednesday (only the Cup quarterfinal teams played Thursday and Saturday). Retro, training only.
+
+### What I read
+
+- Suns at Rockets (HOU -8.5): Houston has won four straight at home (Philly by 38, Lakers, Toronto); Sengun 7, 3, 10 rebounds, VanVleet sat the last one. Phoenix beat Sacramento after four straight losses, Gillespie into the starting lineup. Nothing I trust at 8.5.
+- Bucks at Jazz (UTAH -2.5): Milwaukee has won three straight with Turner out and Ware starting: 13, 11, 13 rebounds, 30-20-18 points; Rollins and Kuzma scoring. Utah beat Golden State from 21 down and lost at Portland after a 13-point first quarter; Nurkic 20-22 minutes, Hayes 10 rebounds off the bench; Mykhailiuk sat. Utah favoured at home over a team that has won three straight.
+- Magic at Cavaliers (CLE -3.5): Orlando has won three straight (Washington by 25, Detroit, Dallas from 17 down) with Wagner 26-12 and Bane 7 threes; Banchero out. Cleveland snapped four losses at Chicago with Harden (19) and Mobley back; Allen 12, 12, 11 rebounds his last three. Rule from the research: trust roster change over form, and Cleveland's change is the good kind.
+- Wizards at Knicks (NY -12.5): no player calls at 12.5 and no side.
+- Clippers at Wolves (MIN -7.5): Minnesota won at Los Angeles from 23 down (Hyland 32) with Gobert sitting; McDaniels sits tonight, Gobert plays. Gobert 11, 12 rebounds in his two before the foot. Clippers without Ingram, Lopez 11 rebounds.
+- Lakers at Thunder (LAL -2.5): Doncic 38, 26, 45-12-11 on 27, 26, 25 shots. Oklahoma City has lost six of seven, Holmgren and Williams out, SGA 31, 31, 33 on 25-27 shots. Lakers favoured on the road.
+- Kings at Nuggets (DEN -14.5): no player calls at 14.5 and no side.
+
+### Calls (DraftKings opening line from the ESPN odds feed; who sat is taken from the box)
+
+| # | Game | Call | Conf. | Why |
+|---|---|---|---|---|
+| 1 | Bucks at Jazz (UTAH -2.5 open, total 229.5) | Ware 10+ rebounds | like | 13, 11, 13 starting with Turner out; Utah's centre minutes are split between Nurkic at 20 and Hayes. Volume. |
+| 2 | Bucks at Jazz (UTAH -2.5 open, total 229.5) | Bucks +2.5 | lean | Three straight wins with the Ware-Rollins-Kuzma version, getting points at a 5-18 team. Lean because Utah has beaten Phoenix and Golden State in the last week. |
+| 3 | Magic at Cavaliers (CLE -3.5 open, total 220.5) | Allen 10+ rebounds | like | 12, 12, 11 his last three; Orlando's bigs are Carter and Bitadze and Orlando rebounds by committee. Volume. |
+| 4 | Clippers at Wolves (MIN -7.5 open, total 219.5) | Gobert 10+ rebounds | like | 11 and 12 before the foot, back tonight; the Clippers start Lopez and have no Ingram to pull him out. Volume; void if he sits. |
+| 5 | Lakers at Thunder (LAL -2.5 open, total 222.5) | Doncic 30+ points | like | 38, 26, 45 on 25-27 shots; Oklahoma City without Holmgren has nobody at the rim. Points call, so a call, not a bet. The Monday pass on him was recency and I am not repeating it. |
+
+**Straight bets, in order:** Ware 10+ rebounds; Allen 10+ rebounds; Gobert 10+ rebounds. Three centre rebound bets against split or small centre minutes: Ware, Allen, Gobert. Doncic is a call.
+
+**Passes.** Suns at Rockets: Everything (Houston is the better team at home and 8.5 says so; Sengun's rebounds swing 3 to 10.) Bucks at Jazz: George threes (7, 2, 1, 1 made: too wide.) Magic at Cavaliers: Side (Orlando's form against Cleveland's returning roster; the research says roster beats form and I am not betting against it at 3.5.) Wizards at Knicks: Everything (Spread of 12.5.) Clippers at Wolves: Side (Minnesota needed a buzzer-beater to beat this team from 23 down four nights ago; 7.5 is fair.) Lakers at Thunder: Side (A road favourite at a team that has lost six of seven: either read is a guess at 2.5.) Lakers at Thunder: Kessler rebounds (16, 12, 10 against Hartenstein's 13, 11, 12: contested.) Kings at Nuggets: Everything (Spread of 14.5.)
+
+### Grading (DraftKings close from the ESPN odds feed)
+
+| # | Call | What happened | Grade |
+|---|---|---|---|
+| 1 | Ware 10+ reb (bet 1) | 9 rebounds in 32 minutes, 0-5 from three; Milwaukee lost by 27 and the game was gone early | MISS |
+| 2 | Bucks +2.5 (closed +2.5) | UTAH won by 27; Bailey 23; Milwaukee gave up 136 | MISS |
+| 3 | Allen 10+ reb (bet 2) | 9 rebounds, 14 points in 32 minutes; Wagner scored 21 in the fourth | MISS |
+| 4 | Gobert 10+ reb (bet 3) | 7 rebounds in 32 minutes; Lopez 7 too; a one-point game with nobody rebounding | MISS |
+| 5 | Doncic 30+ | 27 on 8-22, 3-10 from three; Reaves scored 12 of his 26 in the fourth | MISS |
+| – | Suns at Rockets: Everything (passed) | HOU by 11; Sengun 35 and 12 | – |
+| – | Bucks at Jazz: George threes (passed) | 1-5 | – |
+| – | Magic at Cavaliers: Side (passed) | ORL by 13, Wagner 37; the line moved to -1.5 and Orlando won anyway | – |
+| – | Wizards at Knicks: Everything (passed) | WSH won outright; Davis 37 and 16 | – |
+| – | Clippers at Wolves: Side (passed) | MIN by 1 on a Kuminga dunk at 6.4 seconds; did not cover | – |
+| – | Lakers at Thunder: Side (passed) | LAL won by 4 after closing as the dog | – |
+| – | Lakers at Thunder: Kessler rebounds (passed) | 11 | – |
+| – | Kings at Nuggets: Everything (passed) | DEN by 13, did not cover; Jokic 30-13-10 | – |
+
+Night 0-5 (game 0-1, player 0-4). Straights 0-3. Retro, not counted.
+
+### Review
+
+Three centre rebound bets, three misses at 9, 9 and 7. The 10+ line on a player averaging 11-13 is a coin flip dressed as a volume call: one blowout (Ware, out by 27) or one game where nobody rebounds (Gobert and Lopez 7 each) and it is gone. The 12+ calls that hit (Zubac, Clingan, Jokic) were players running at 13-16; the number has to sit three below the recent run, not one. Rule from here: a rebound bet needs the recent average at least three above the line, and no bet on a centre whose team is a 7+ point favourite or dog, because blowouts cut centre minutes first.
+
+The Bucks lean was the form read the research says not to make, and Utah won by 27. Doncic 27 on 8-22 is a points call missing on efficiency, as every points miss has. Nothing on this night was wrong for a new reason; it was the old reasons all at once.
+
+---
+
+## 2026-12-07 — Monday backfill: four games, written blind 12-16
+
+Blind backfill written 12-16. Scores masked until the calls were written. New rule applied from this night: rebound bets need the recent average three above the line and no 7+ spread. Retro, training only.
+
+### What I read
+
+- Heat at Pacers (IND -1.5): Giannis sits. Miami beat Washington from 16 down with Giannis 29-13 and Bam 23-13-9; without him it is Bam, Mitchell, Klay and the bench. Indiana has won two straight on the road (Cleveland by 17, Atlanta by 8) with Siakam 38 and 24, Haliburton out again; Zubac 11, 4 in 19 minutes.
+- Hornets at Raptors (TOR -6.5): Toronto lost at Houston and San Antonio (Barnes 39, then sat with an elbow); Barnes plays tonight. Charlotte lost at Boston by 6 shooting 13-51; White 32, 25; Miller 1-14 and 5-18. Poeltl 8, 10, 7 rebounds.
+- Nets at Bulls (CHI -2.5): Brooklyn beat OKC on the road (Porter 35, Brown 24) after losing there by 8. Chicago lost at home to Cleveland by 12; Hield 5-11, 2-3 in 17 minutes, 5-6 from three.
+- Warriors at Pelicans (GS -3.5): Golden State blew a 21-point lead to Utah at home; Lendeborg 26, 22, Podziemski 5-10, 3-8 from three; still no Curry, Butler or Moody. New Orleans lost to the Lakers by 6 after beating Sacramento (Zion 34, then 18); Missi back at 17 minutes.
+
+### Calls (DraftKings opening line from the ESPN odds feed; who sat is taken from the box)
+
+| # | Game | Call | Conf. | Why |
+|---|---|---|---|---|
+| 1 | Heat at Pacers (IND -1.5 open, total 232.5) | Pacers -1.5 | lean | Giannis sits and the line is a coin flip; Miami without him is a good defence and not much offence, and Indiana has scored 124 and 127 in its last two. Lean, not more, because Bam and Mitchell have beaten better teams than this. |
+| 2 | Nets at Bulls (CHI -2.5 open, total 226.5) | Hield 3+ made threes | like | 5-6, 5-11, 5-11, 3-6 in his last four full games; Brooklyn gives up 17-18 threes a night. 2-for-2 on this call. |
+| 3 | Warriors at Pelicans (GS -3.5 open, total 234.5) | Podziemski 3+ made threes | like | 5-10, 3-8, 3-7, 4-10, 3-6 over his last five, the team's first option from outside with Curry out; New Orleans gave the Lakers 46 attempts. 2-for-2 on this call. |
+
+**Straight bets, in order:** Hield 3+ made threes; Podziemski 3+ made threes. Two made-threes bets on starters who take seven to eleven: Hield and Podziemski. No rebound bets under the new rule.
+
+**Passes.** Heat at Pacers: Zubac rebounds (11 then 4 in 19 minutes; Bam pulls him out. New rule: no rebound bet unless the run is three above the line.) Hornets at Raptors: Everything (Barnes back from an elbow, Charlotte cannot shoot, 6.5 is about right.) Nets at Bulls: Side (Two streaky teams at a coin-flip price.) Warriors at Pelicans: Side (A road favourite without its stars at a bad team; I do not trust either.)
+
+### Grading (DraftKings close from the ESPN odds feed)
+
+| # | Call | What happened | Grade |
+|---|---|---|---|
+| 1 | Pacers -1.5 (closed -3.5) | IND by 28; Haliburton returned for 33 in 21 minutes with 6 threes; closed -3.5 | HIT |
+| 2 | Hield 3+ threes (bet 1) | 3-6 from three in 16 minutes of a 27-point blowout | HIT |
+| 3 | Podziemski 3+ threes (bet 2) | 3-8 from three in 37 minutes, with Curry back and taking the shots | HIT |
+| – | Heat at Pacers: Zubac rebounds (passed) | 12 in 24 minutes, 16 points on 5-5; would have hit | – |
+| – | Hornets at Raptors: Everything (passed) | Barnes 54 on 23-38; TOR by 6, covered by half a point | – |
+| – | Nets at Bulls: Side (passed) | BKN by 27 | – |
+| – | Warriors at Pelicans: Side (passed) | GS by 1; Curry back for 47 after nine games out | – |
+
+Night 3-0 (game 1-0, player 2-0). Straights 2-0. Retro, not counted.
+
+### Review
+
+Made-threes calls on starters who take seven to eleven are now 10-for-10 across live and retro (Joe x4, Hield x3, Podziemski x3). They survive blowouts (Hield in 16 minutes) and lineup changes (Curry back) because the attempts come in the first half and the makes are a rate, not a role. This is the one family I would call a love from here when the attempts are there.
+
+Pacers -1.5 hit by 28 for the reason written (Giannis out, Indiana scoring) plus one I could not know (Haliburton back). Zubac 12 in 24 minutes would have hit the rebound call I passed under the new rule; one pass that would have won does not break the rule, and the new rule would have saved three bets on Sunday.
+
+---
+
+## 2026-12-08 — Tuesday backfill: two Cup games, written blind 12-16
+
+Blind backfill written 12-16. Scores masked until the calls were written. Retro, training only.
+
+### What I read
+
+- Celtics at Hawks (BOS -4.5): Boston has won three straight (Dallas by 24, Charlotte by 6, Detroit by 14) with Pritchard 23 and Walsh 17 off the bench; Tatum 27 with 6 rebounds. Atlanta beat Philly with Wiggins 18 in the fourth, Daniels 17 and 10; Johnson 9, 8, 9 rebounds. No Boston side, and nothing at 4.5 on the players.
+- Spurs at Grizzlies (SA -7.5): San Antonio has won three of four (Boston, Toronto, Dallas) with Wembanyama 40, 34, 40 and Harper 31, 31; rebounds 10, 11, 6. Memphis won at Portland by 14 with Spencer 24 and five threes; Edey back at 22 minutes with 5 and 7 rebounds; Stewart 13. Memphis at home has beaten Minnesota, Charlotte and the Clippers and lost to the Lakers by 8.
+
+### Calls (DraftKings opening line from the ESPN odds feed; who sat is taken from the box)
+
+| # | Game | Call | Conf. | Why |
+|---|---|---|---|---|
+| 1 | Spurs at Grizzlies (SA -7.5 open, total 218.5) | Grizzlies +7.5 | lean | Memphis at home has lost only to the Lakers by 8 in this stretch and just won by 14 with Edey back; San Antonio is laying 7.5 on the road on a third road game in four. Lean, because Wembanyama has scored 40 twice in a week and that beats any read. |
+
+**Straight bets, in order:** none. No bets: no made-threes starter in either game with the attempts, and no rebound line under the new rule.
+
+**Passes.** Celtics at Hawks: Everything (No Boston side either way; Tatum and Johnson rebounds both sit on the line.) Spurs at Grizzlies: Wembanyama rebounds (10, 11, 6: the run is not three above the line, and he is a scorer first this month.) Spurs at Grizzlies: Spencer threes (5-8, 2-5, 1-5: too wide.)
+
+### Grading (DraftKings close from the ESPN odds feed)
+
+| # | Call | What happened | Grade |
+|---|---|---|---|
+| 1 | Grizzlies +7.5 (closed +9.5) | SA led wire to wire and won by 18; Wembanyama 35 and 14; the line moved to -9.5 before tip | MISS |
+| – | Celtics at Hawks: Everything (passed) | BOS by 14; Tatum 33 with 7 threes and 10 rebounds | – |
+| – | Spurs at Grizzlies: Wembanyama rebounds (passed) | 14, with 35 points | – |
+| – | Spurs at Grizzlies: Spencer threes (passed) | 1-3 | – |
+
+Night 0-1 (game 0-1). No straights. Retro, not counted.
+
+### Review
+
+A home-dog lean against a team whose best player had scored 40 twice in a week, with the line moving the other way before tip. I wrote the caveat and leaned anyway, as with the Bulls on 12-03. When the caveat is 'their best player beats any read', that is a pass, not a lean.
+
+---
+
+## 2026-12-10 — Thursday backfill: thirteen games, written blind 12-16
+
+Blind backfill written 12-16. Scores masked until the calls were written. Nobody played on 12-09, so no back-to-backs. Rules: made-threes bets on starters with the attempts; rebound bets only where the recent average is three above the line and the spread is under 7; points calls are calls. Retro, training only.
+
+### What I read
+
+- Knicks at Hornets (NY -5.5): New York has lost four straight (Chicago, Milwaukee, Washington at home); Towns 13, 13, 13 rebounds around the game he sat; Brunson 37. Charlotte lost three straight, Reid 14 and Diabate 11 rebounds at Toronto.
+- Bulls at Magic (ORL -8.5): Orlando four straight, Wagner 37 at Cleveland. Chicago lost by 12 and 27 at home; Hield 5-6, 3-6 from three in 30 and 16 minutes.
+- Pacers at Wizards (IND -4.5): Indiana three straight by 17, 8 and 28 with Haliburton back (33 in 21 minutes); Zubac 11, 4, 12. Washington beat the Knicks with Davis 37 and 16; Davis 10, 14, 16 rebounds his last three.
+- Pistons at 76ers (PHI -5.5): Detroit lost to Boston by 14 at home after two wins; Joe 4-10, 4-10, 5-9 from three, Thompson 13 and 10. Philly lost at Atlanta with LeBron and Embiid back (Maxey 5-21); nobody sits tonight.
+- Pelicans at Nets (BKN -1.5): Brooklyn has won three straight, the last by 27 at Chicago; Porter 6-14, 6-12, 5-8 from three; Wolf 6-8. New Orleans lost to Golden State by one with Zion 29.
+- Cavaliers at Heat (MIA -1.5): Cleveland lost to Orlando at home by 13; Allen 12, 12, 9. Miami lost by 28 at Indiana without Giannis; he plays tonight. Nothing at 1.5 and no rebound line that clears the rule.
+- Raptors at Bucks (TOR -6.5): Barnes 54 on 38 shots. Milwaukee lost by 27 at Utah; Ware 9 after 13, 13, 11; Poeltl 10, 10, 10. Nothing clears the rebound rule.
+- Blazers at Mavericks (DAL -1.5): Holiday and Lillard sit for Portland, which lost at home to Memphis by 14 shooting 15-47 and 5-14 from the line. Dallas lost to San Antonio by 7 with Flagg 38 and Gafford 32-11; Irving 6-19.
+- Thunder at Suns (OKC -2.5): Oklahoma City has lost six of seven, Holmgren and Williams out, and is a road favourite again after closing as a home dog to the Lakers and losing. Phoenix lost at Houston with Booker 31 and Brooks 32.
+- Nuggets at Warriors (DEN -1.5): Jokic 13, 13, 13 rebounds (30-13-10 Sunday). Golden State has Curry back (47 at New Orleans); Green and Melton sit; Podziemski 3-8, 3-8, 5-10 from three. Bassey 11 rebounds in 18 minutes.
+- Jazz at Lakers (LAL -6.5): Doncic 27, 45, 38; Kessler 11, 10, 11. Utah beat Milwaukee by 27 at home after losing at Portland.
+- Wolves at Kings (MIN -9.5): Beringer sits; Gobert 7 then 12. Nothing clears the rules at 9.5.
+- Rockets at Clippers (HOU -9.5): Sengun 35-12; Ingram back for 35. Nothing clears the rules at 9.5.
+
+### Calls (DraftKings opening line from the ESPN odds feed; who sat is taken from the box)
+
+| # | Game | Call | Conf. | Why |
+|---|---|---|---|---|
+| 1 | Knicks at Hornets (NY -5.5 open, total 208.5) | Towns 10+ rebounds | like | 13, 13, 13 his last three played; Charlotte's bigs are Diabate and Kalkbrenner. Average three above the line, spread under 7. |
+| 2 | Bulls at Magic (ORL -8.5 open, total 221.5) | Hield 3+ made threes | like | 5-6, 3-6 in 30 and 16 minutes; the attempts come early even in blowouts. 3-for-3 on this call. |
+| 3 | Pacers at Wizards (IND -4.5 open, total 234.5) | Davis 10+ rebounds | like | 10, 14, 16 his last three; Indiana's centre is Zubac but Washington's offence runs through Davis on the glass. Average three above the line, spread under 7. |
+| 4 | Pistons at 76ers (PHI -5.5 open, total 214.5) | Isaiah Joe 3+ made threes | like | 4-10, 4-10, 5-9; starting with Cade out and taking ten a night. 5-for-5 on this call. |
+| 5 | Pelicans at Nets (BKN -1.5 open, total 226.5) | Porter 3+ made threes | like | 6-14, 6-12, 5-8; the first option from outside on a team that takes 38-51 threes. Volume. |
+| 6 | Blazers at Mavericks (DAL -1.5 open, total 226.5) | Mavericks -1.5 | lean | Portland without Holiday and Lillard, on the road, after a 15-47 shooting night; Dallas has Flagg at 38 and Gafford at 32-11. Lean, because Dallas has lost three of four at home. |
+| 7 | Thunder at Suns (OKC -2.5 open, total 222.5) | Suns +2.5 | lean | Oklahoma City without Holmgren and Williams has lost six of seven and is still priced as the better team; Phoenix at home has Booker scoring 31 twice in a week. The same read I passed on Sunday and the Lakers cashed. |
+| 8 | Nuggets at Warriors (DEN -1.5 open, total 234.5) | Jokic 10+ rebounds | like | 13, 13, 13; Golden State's centre minutes are Bassey and Horford with Green sitting. Three above the line, spread under 7. |
+| 9 | Nuggets at Warriors (DEN -1.5 open, total 234.5) | Podziemski 3+ made threes | like | 3-8, 3-8, 5-10, and he took eight with Curry back. 3-for-3 on this call. |
+| 10 | Jazz at Lakers (LAL -6.5 open, total 224.5) | Doncic 30+ points | like | 27, 45, 38 on 22-25 shots against a Utah team that gave Milwaukee and Golden State 109 and 110. Points call, so a call, not a bet. |
+
+**Straight bets, in order:** Isaiah Joe 3+ made threes; Hield 3+ made threes; Podziemski 3+ made threes; Porter 3+ made threes; Jokic 10+ rebounds; Towns 10+ rebounds; Davis 10+ rebounds. Made threes first (Joe, Hield, Podziemski, Porter), all starters taking 8-14; then the three rebound lines that clear the new rule (Jokic, Towns, Davis). Seven straights is a lot; on a thirteen-game night with the rules met, I would rather take them than thin them by feel.
+
+**Passes.** Knicks at Hornets: Side (Four straight losses at -5.5 is a price I cannot read.) Pacers at Wizards: Zubac rebounds (11, 4, 12: does not clear the rule against Davis and Sarr.) Pistons at 76ers: Side (Philly with its stars back lost to Atlanta; Detroit without Cade beat Denver and Memphis. 5.5 is about right.) Pelicans at Nets: Side (Coin flip.) Cavaliers at Heat: Everything (Nothing clears a rule; Giannis back makes it a coin flip.) Raptors at Bucks: Everything (Ware and Poeltl both sit on the rebound line; Barnes after 54 is chasing.) Blazers at Mavericks: Clingan rebounds (14 then 6: does not clear the rule.) Thunder at Suns: SGA 30+ (23 on 21 shots last time; the shots are dropping with McCain and Mitchell scoring.) Nuggets at Warriors: Side (Coin flip with Curry back.) Jazz at Lakers: Kessler rebounds (11, 10, 11: does not clear the rule.) Wolves at Kings: Everything (9.5, and Gobert 7 then 12.) Rockets at Clippers: Everything (9.5; Sengun 12, 10, 3 does not clear the rule.)
+
+### Grading (DraftKings close from the ESPN odds feed)
+
+| # | Call | What happened | Grade |
+|---|---|---|---|
+| 1 | Towns 10+ reb (bet 6) | 10 rebounds exactly, with 33 points in 38 minutes | HIT |
+| 2 | Hield 3+ threes (bet 2) | 1-3 from three in 22 minutes off the bench; he lost his start to Kevin Porter Jr., which the box before could not show | MISS |
+| 3 | Davis 10+ reb (bet 7) | 14 rebounds, 15 points; Washington won on a Young floater | HIT |
+| 4 | Joe 3+ threes (bet 1) | 2-8 from three in 31 minutes of a 17-point win; the attempts came, the makes did not | MISS |
+| 5 | Porter 3+ threes (bet 4) | 3-8 from three, 21 and 13 in 42 minutes with overtime | HIT |
+| 6 | Mavericks -1.5 (closed -1.5) | DAL by 34; Flagg 25-10-8, Gafford 22 and 9 with four blocks | HIT |
+| 7 | Suns +2.5 (closed +3.5) | OKC by 19; SGA and Mitchell 25 each; the line moved to -3.5 before tip | MISS |
+| 8 | Jokic 10+ reb (bet 5) | 4 rebounds in 32 minutes; Denver lost by 25 and he sat the fourth | MISS |
+| 9 | Podziemski 3+ threes (bet 3) | 3-3 from three, 9-9 overall, 23 points | HIT |
+| 10 | Doncic 30+ | Did not play (not in the box); Utah won on a George three at 0.2 | VOID |
+| – | Knicks at Hornets: Side (passed) | NY by 11 from behind | – |
+| – | Pacers at Wizards: Zubac rebounds (passed) | 13 and 14 points; would have hit at 12 | – |
+| – | Pistons at 76ers: Side (passed) | DET by 17 on the road | – |
+| – | Pelicans at Nets: Side (passed) | BKN in overtime; Randle 32, Brown 29 | – |
+| – | Cavaliers at Heat: Everything (passed) | MIA by 50 | – |
+| – | Raptors at Bucks: Everything (passed) | TOR by 11; Ware 10 rebounds, Poeltl 9 | – |
+| – | Blazers at Mavericks: Clingan rebounds (passed) | 10 in 27 minutes, -23 | – |
+| – | Thunder at Suns: SGA 30+ (passed) | 25 on 8-24 | – |
+| – | Nuggets at Warriors: Side (passed) | GS by 25; Lendeborg 25-9-8 | – |
+| – | Jazz at Lakers: Kessler rebounds (passed) | 12, with 12 points; would have hit | – |
+| – | Wolves at Kings: Everything (passed) | SAC from 14 down in the fourth | – |
+| – | Rockets at Clippers: Everything (passed) | HOU by 14; Durant 33 | – |
+
+Night 5-4 with one void (game 1-1, player 4-3). Straights 4-3. Retro, not counted.
+
+### Review
+
+The made-threes family lost two in one night after ten straight, and for two different reasons. Joe went 2-8 with the attempts there: that is the rate, and a rate misses one night in four. Hield came off the bench behind Kevin Porter Jr. and took three: that is a role change, and the box score from two nights before cannot show it. The family stays a like, not a love; and when a team has just lost by 27 at home, a rotation change is more likely than usual.
+
+Jokic 4 rebounds in a 25-point loss is the blowout rule I wrote on Sunday and did not apply to a 1.5 spread: the rule says spread under 7, and this was a coin flip that became a rout. There is no rule that catches that, as with Flagg on 11-30, so it stays a miss and not a lesson.
+
+Towns at exactly 10 and Davis at 14: the three-above rule did its job twice and missed once. Zubac 13 and Kessler 12, both passed under the rule, would have hit; I will take two passes that would have won against the three bets it saved on Sunday.
+
+Dallas by 34 was the right read for the right reason (Portland without its guards after a 15-47 night). The Suns lean was the OKC read a night late: the market moved OKC to -3.5 and they won by 19. Twice now I have taken a side after the market had already moved against it (12-03, 12-08, now 12-10). Rule: if the line has moved a point or more against the read since the open, the read is a pass.
+
+---
+
+## 2026-12-11 — Friday backfill: the Cup final, written blind 12-16
+
+Blind backfill written 12-16. One game, and it is a Boston game. Retro, training only.
+
+### What I read
+
+- Spurs at Celtics, Cup final (SA -2.5): San Antonio has won four of five with Wembanyama 40, 34, 40, 35; Boston has won four straight, Tatum 33 with seven threes at Atlanta. No Boston side either way, and Wembanyama's rebounds (6, 14) do not clear the rule.
+
+### Calls (DraftKings opening line from the ESPN odds feed)
+
+| # | Game | Call | Conf. | Why |
+|---|---|---|---|---|
+
+**Straight bets, in order:** none. No bets.
+
+**Passes.** Spurs at Celtics (Cup final): Everything (No Boston side either way; no player line clears a rule.)
+
+### Grading (DraftKings close from the ESPN odds feed)
+
+| # | Call | What happened | Grade |
+|---|---|---|---|
+
+| – | Spurs at Celtics (Cup final): Everything (passed) | BOS won the Cup by 10 with Tatum 5-21 and 18 rebounds; Wembanyama 30 and 14. No side, as the rule says, and the rule would have been right either way | – |
+
+No calls. Retro.
+
+---
+
+## 2026-12-12 — Saturday backfill: eight games, written blind 12-16
+
+Blind backfill written 12-16. Scores masked until the calls were written. Nobody on this slate played Friday. Rules as before, plus the 12-10 rule: a side whose line has moved a point against the read is a pass. Retro, training only.
+
+### What I read
+
+- Bucks at Grizzlies (MEM -8.5): Milwaukee lost by 27 at Utah and 11 at home to Toronto; Herro 4-7, 5-8 from three on 16-19 shots; Ware 9, 10. Memphis lost by 18 to San Antonio at home; Edey 11 rebounds in 19 minutes.
+- Hornets at Wizards (WSH -1.5): Davis 14, 16, 14 rebounds his last three (37-16 against the Knicks). Charlotte has lost five straight; White 7-12, 4-10, 4-9, 4-8 from three, four straight at four or more; Reid 14 then 8 rebounds.
+- Magic at 76ers (PHI -3.5): Philly lost at home to Detroit by 17 with LeBron, Embiid (-30) and Maxey playing, 3-20 from three. Orlando lost at home to Chicago with Porter 24 off the bench; Bane 7-15, 3-9, 5-11 from three.
+- Warriors at Cavaliers (CLE -3.5): Curry back for 47 and 23 (9-12, 6-12 from three); Podziemski 3-8, 3-8, 3-3; Green sits. Cleveland lost by 50 at Miami with Mobley back (1-8).
+- Knicks at Heat (MIA -2.5): Towns 13, 13, 10, average not three above the line. Miami won by 50; Bam 11. Nothing clears a rule.
+- Wolves at Suns (MIN -2.5): Beringer and Clark sit; Gobert 7, 13. Phoenix lost by 19 to OKC at home; Brooks 33. Nothing clears a rule.
+- Nuggets at Jazz (DEN -6.5): Denver lost by 25 at Golden State; Jokic 4 rebounds there after 13, 13; Murray 6-15. Utah has won three of four, Markkanen back (24 at the Lakers), George 26 and 13, Nurkic 11 rebounds in 22 minutes.
+- Hawks at Blazers (POR -1.5): Holiday and Lillard sit; Portland lost by 34 at Dallas shooting 13-54 from three, Morant 4-16. Atlanta lost by 14 to Boston; Okongwu 19 and 14, Daniels 10 rebounds.
+
+### Calls (DraftKings opening line from the ESPN odds feed; who sat is taken from the box)
+
+| # | Game | Call | Conf. | Why |
+|---|---|---|---|---|
+| 1 | Bucks at Grizzlies (MEM -8.5 open, total 227.5) | Herro 3+ made threes | like | 4-7, 5-8 his last two on 16-19 shots, the first option on a team that takes 35-50 threes. Attempts are the call. |
+| 2 | Hornets at Wizards (WSH -1.5 open, total 216.5) | Davis 10+ rebounds | like | 14, 16, 14; Charlotte's centres are Diabate and Kalkbrenner. Average four above the line, spread under 7. 1-for-1 on this call. |
+| 3 | Hornets at Wizards (WSH -1.5 open, total 216.5) | White 3+ made threes | like | 7-12, 4-10, 4-9, 4-8: four straight at four or more on eight to twelve attempts. |
+| 4 | Magic at 76ers (PHI -3.5 open, total 211.5) | Bane 3+ made threes | like | 7-15, 3-9, 5-11: a starter taking nine to fifteen. Attempts are the call. |
+| 5 | Warriors at Cavaliers (CLE -3.5 open, total 235.5) | Curry 3+ made threes | like | 9-12 and 6-12 in his two games back; twelve attempts a night is the call. |
+| 6 | Warriors at Cavaliers (CLE -3.5 open, total 235.5) | Podziemski 3+ made threes | like | 3-8, 3-8, 3-3; still taking eight with Curry back. 4-for-4 on this call. |
+| 7 | Nuggets at Jazz (DEN -6.5 open, total 236.5) | Jazz +6.5 | lean | Markkanen is back and Utah has won three of four with him, including at the Lakers; Denver just lost by 25 and its bench is DeRozan and Strawther. The roster change is Utah's, which is the kind of read the research allows. Lean only: Jokic. |
+| 8 | Hawks at Blazers (POR -1.5 open, total 227.5) | Hawks +1.5 | lean | Portland without Holiday and Lillard just lost by 34 shooting 13-54; Atlanta defends (Daniels, Dort, Okongwu) and is getting points. Lean, because Atlanta is on a West trip and has lost two of three. |
+
+**Straight bets, in order:** Curry 3+ made threes; Podziemski 3+ made threes; Bane 3+ made threes; White 3+ made threes; Herro 3+ made threes; Davis 10+ rebounds. Made threes first (Curry, Podziemski, Bane, White, Herro), then the one rebound line that clears the rule (Davis).
+
+**Passes.** Bucks at Grizzlies: Ware rebounds (9, 10: does not clear the rule.) Hornets at Wizards: Side (Coin flip.) Magic at 76ers: Side (Two teams coming off bad home losses; no read.) Warriors at Cavaliers: Side (Cleveland after a 50-point loss is either furious or finished and I cannot tell which; Golden State is 3-0 with Curry.) Knicks at Heat: Everything (Towns 13, 13, 10 does not clear the rule; the side is a coin flip.) Wolves at Suns: Everything (Gobert 7, 13 does not clear the rule; Minnesota without Beringer and Clark against a Phoenix team that just lost by 19 is a coin flip.) Nuggets at Jazz: Jokic rebounds (13, 13, 4: average 10 on a 10 line, does not clear the rule.) Hawks at Blazers: Clingan rebounds (14, 6, 10: average 10, does not clear the rule.)
+
+### Grading (DraftKings close from the ESPN odds feed)
+
+| # | Call | What happened | Grade |
+|---|---|---|---|
+| 1 | Herro 3+ threes (bet 5) | 3-10 from three, 17 points in a 33-point loss | HIT |
+| 2 | Davis 10+ reb (bet 6) | 11 rebounds, 12 points in 32 minutes | HIT |
+| 3 | White 3+ threes (bet 4) | 2-9 from three, 6-20 overall; Charlotte won anyway | MISS |
+| 4 | Bane 3+ threes (bet 3) | 4-6 from three, 20 points | HIT |
+| 5 | Curry 3+ threes (bet 1) | 3-9 from three, 24 points in 30 minutes | HIT |
+| 6 | Podziemski 3+ threes (bet 2) | 4-5 from three, 8-10 overall, 24 points | HIT |
+| 7 | Jazz +6.5 (closed +5.5) | DEN won by 14; Murray 31; Markkanen 3-11 in 23 minutes; closed -5.5 | MISS |
+| 8 | Hawks +1.5 (closed +1.5) | ATL won 121-114 from 16 down; Flemings 16 and 17 assists | HIT |
+| – | Bucks at Grizzlies: Ware rebounds (passed) | 9 | – |
+| – | Hornets at Wizards: Side (passed) | CHA from 23 down; the line flipped to CHA -1.5 before tip | – |
+| – | Magic at 76ers: Side (passed) | ORL by 18; Wagner hurt his ankle | – |
+| – | Warriors at Cavaliers: Side (passed) | GS by 10, four straight with Curry | – |
+| – | Knicks at Heat: Everything (passed) | Towns 15 and 15 would have hit; MIA by 6 | – |
+| – | Wolves at Suns: Everything (passed) | MIN never trailed; Gobert 9 | – |
+| – | Nuggets at Jazz: Jokic rebounds (passed) | 5 in 30 minutes, +34 | – |
+| – | Hawks at Blazers: Clingan rebounds (passed) | 12; would have hit | – |
+
+Night 6-2 (game 1-1, player 5-1). Straights 5-1. Retro, not counted.
+
+### Review
+
+Five made-threes bets, four hits, and the hits were on nine, five, six and ten attempts: the attempts are the call and the rate does the rest. White's 2-9 is the rate missing, not a role change. Across the backfill the family is 15-3 and the three misses are one role change and two cold nights.
+
+Davis 11 on a 10 line with a 14-16 run clears the rule and hit; Towns (15) and Clingan (12), both passed under the rule, would have hit. The rule is costing hits at the margin and saving blowout misses; I will keep it one more week and count both columns.
+
+The Jazz lean was the research's warning in one game: Markkanen's return was the roster change, and he went 3-11 in 23 minutes while Denver's bench scored. Roster-change leans need the player to be good, not just back. The Hawks lean was the right read (Portland without its guards) and Atlanta won from 16 down.
+
+---
+
+## 2026-12-13 — Sunday backfill: six games, written blind 12-16
+
+Blind backfill written 12-16. Scores masked until the calls were written. Boston, Brooklyn, Houston and the Clippers are not on a back-to-back; nobody here played Saturday. Retro, training only.
+
+### What I read
+
+- Celtics at Nets (BOS -8.5): no Boston side. Brooklyn has won four straight; Porter 3-8 in the overtime win.
+- Raptors at Thunder (OKC -5.5): Hartenstein sits, so Mara (12, 14 rebounds) starts; Oklahoma City beat Phoenix by 19. Toronto has won two straight with Barrett back; Murray-Boyles sits; Quickley 3-9, 1-7, 3-9 from three.
+- Pistons at Pacers (DET -1.5): Haliburton sits again after 5-18 at Washington; Indiana lost there by one. Detroit won at Philly by 17; Joe 4-10, 4-10, 5-9, 2-8; Zubac 4, 12, 13.
+- Rockets at Bulls (HOU -11.5): spread rules it out.
+- Clippers at Spurs (SA -7.5): Wembanyama 6, 14, 14 rebounds, average not three above the line. Clippers lost by 14 at home to Houston.
+- Pelicans at Kings (NO -4.5): Sabonis 13, 13, 13 rebounds; Sacramento beat Minnesota from 14 down. New Orleans has lost three straight (Golden State by one, Brooklyn in overtime); Murphy 5-9, 1-5, 3-10.
+
+### Calls (DraftKings opening line from the ESPN odds feed; who sat is taken from the box)
+
+| # | Game | Call | Conf. | Why |
+|---|---|---|---|---|
+| 1 | Pistons at Pacers (DET -1.5 open, total 215.5) | Isaiah Joe 3+ made threes | like | Eight to ten attempts a night starting with Cade out; one miss in six on this call, and the miss had the attempts. |
+| 2 | Pistons at Pacers (DET -1.5 open, total 215.5) | Pistons -1.5 | lean | Haliburton sits and Indiana lost at Washington with him; Detroit without Cade is 9-3 and just won by 17 on the road. Lean, because Siakam is a second creator and the Giannis-out read on 12-07 was the same shape. |
+| 3 | Pelicans at Kings (NO -4.5 open, total 231.5) | Sabonis 10+ rebounds | like | 13, 13, 13; New Orleans starts Missi at 17-20 minutes and plays Queen and Watford behind him. Three above the line, spread under 7. |
+
+**Straight bets, in order:** Isaiah Joe 3+ made threes; Sabonis 10+ rebounds. Joe (threes) and Sabonis (rebounds, clears the rule).
+
+**Passes.** Celtics at Nets: Everything (No Boston side; Porter's attempts dropped to eight.) Raptors at Thunder: Everything (Hartenstein out changes OKC's glass and I have no line that clears a rule.) Pistons at Pacers: Zubac rebounds (4, 12, 13: average under 10, does not clear the rule.) Rockets at Bulls: Everything (Spread of 11.5.) Clippers at Spurs: Wembanyama rebounds (6, 14, 14: not three above the line, and he is a scorer first.) Pelicans at Kings: Murphy threes (5-9, 1-5, 3-10: too wide.) Pelicans at Kings: Side (A 4.5-point road favourite that has lost three straight: no read.)
+
+### Grading (DraftKings close from the ESPN odds feed)
+
+| # | Call | What happened | Grade |
+|---|---|---|---|
+| 1 | Joe 3+ threes (bet 1) | 1-6 from three in 32 minutes; the attempts have dropped to 8 and 6 in his last two | MISS |
+| 2 | Pistons -1.5 (closed -1.5) | IND by 14 without Haliburton; Zubac 28-16, Nesmith 32; the line closed at DET -1.5 | MISS |
+| 3 | Sabonis 10+ reb (bet 2) | 7 rebounds in 19 minutes; he played the fewest minutes of his last five and the box before could not say why | MISS |
+| – | Celtics at Nets: Everything (passed) | BOS by 10; Tatum 36-11; Trey Murphy started for Brooklyn, so the Porter trade happened before this game | – |
+| – | Raptors at Thunder: Everything (passed) | Mara 17 and 12 starting; OKC by 6 | – |
+| – | Pistons at Pacers: Zubac rebounds (passed) | 16, with 28 points; would have hit at any line | – |
+| – | Rockets at Bulls: Everything (passed) | CHI won outright; Houston 5-29 from three | – |
+| – | Clippers at Spurs: Wembanyama rebounds (passed) | 15, with 46 points, from 24 down | – |
+| – | Pelicans at Kings: Murphy threes (passed) | Traded to Brooklyn; Porter 28 in his New Orleans debut | – |
+| – | Pelicans at Kings: Side (passed) | NO by 12 | – |
+
+Night 0-3 (game 0-1, player 0-2). Straights 0-2. Retro, not counted.
+
+### Review
+
+Joe has gone 2-8 and 1-6: the attempts are falling (10, 10, 9, 8, 6) as Robinson and Jenkins take more, and a made-threes call needs the attempts first. Rule: the call needs eight or more attempts in each of the last three, not just the makes.
+
+Sabonis 19 minutes is the kind of thing a box score two nights old cannot show, and the Porter trade landed between the reading and the game. Two of three misses on this night were roster or minutes news the reading could not have had; the live column with a 5:30 report sees some of that, the backfill sees none. That is a reason to weight the live record over the retro one, not a reason to change the rule.
+
+Pistons -1.5 with Haliburton out was the lone-engine shape and it failed because Indiana has Siakam, Nesmith and Zubac, which is three engines. The read works when the remaining roster has no second creator; Indiana without Haliburton still scored 122. Same lesson as week one, now with the counter-example written down.
+
+---
+
+## 2026-12-14 — Monday backfill: eleven games, written blind 12-16
+
+Blind backfill written 12-16. Scores masked until the calls were written. Seven teams here played Sunday: Toronto, Brooklyn, Detroit, Boston, Chicago, Houston and New Orleans. New rule from 12-13: a made-threes call needs eight or more attempts in each of the last three. Retro, training only.
+
+### What I read
+
+- Raptors at Hornets (TOR -1.5): Toronto on the second night after losing at Oklahoma City (Barnes 9-22, Poeltl 13 rebounds). Charlotte won at Washington from 23 down; Miller 4-10, 3-7, 2-7 from three, 25 points; Reid 14 and 8 rebounds.
+- Nets at Pistons (DET -8.5): both on the second night. Brooklyn traded Porter for Trey Murphy and lost to Boston by 10. Detroit lost at Indiana by 14; Joe 2-8, 1-6, attempts falling, so no call on him.
+- 76ers at Magic (PHI -2.5): Philly has lost two straight at home by 17 and 18 with LeBron, Embiid and Maxey all playing; Simons 3-10. Orlando won at Philly by 18 two nights ago; Wagner sprained an ankle but nobody sits tonight; Bane 4-6, 5-11, 3-9 from three on nine to fifteen attempts.
+- Wizards at Celtics (BOS -11.5): no Boston side and no player calls at 11.5.
+- Heat at Bulls (MIA -8.5): Miami has won three straight (by 50, by 6); Giannis 13, 4, 17 rebounds, not three above the line. Chicago beat Houston on the second night of Houston's road trip; Hield 1-3 off the bench, then 4-7 starting again: the role is unstable, so no call.
+- Bucks at Mavericks (DAL -6.5): Milwaukee has lost three straight by 27, 11 and 33; Herro 4-7, 5-8, 3-10 from three on 16-19 shots. Dallas beat Portland by 34 with Flagg 25-10-8 and Gafford 22; rested since Thursday.
+- Warriors at Grizzlies (GS -1.5): Golden State has won four straight with Curry (3-9, 6-12, 3-9 from three); Podziemski 3-8, 3-3, 4-5. Memphis beat Milwaukee by 33 at home; Coward 6-11 from three, Edey 19 and 8.
+- Knicks at Rockets (HOU -3.5): Sengun sits; Houston on the second night after losing at Chicago 5-29 from three. New York lost at Miami; Towns 13, 10, 15 rebounds, Anunoby 7-13 from three.
+- Hawks at Suns (PHX -2.5): Atlanta won at Portland from 16 down (Flemings 17 assists), third road game in six days. Phoenix has lost two straight at home by 19 and 12; Booker 19, 22.
+- Wolves at Jazz (MIN -6.5): Minnesota won at Phoenix by 12; Hyland started and went 7-14 from three after 6-12 and 3-7; Gobert 13, 9, 9. Utah lost to Denver by 14, Markkanen 3-11 in 23 minutes.
+- Pelicans at Lakers (LAL -6.5): New Orleans on the second night after winning at Sacramento with Porter 28 in his debut. The Lakers lost at home to Utah on a buzzer three; Reaves 34; Doncic's status unknown from the box; Kessler 12, 11, 12.
+
+### Calls (DraftKings opening line from the ESPN odds feed; who sat is taken from the box)
+
+| # | Game | Call | Conf. | Why |
+|---|---|---|---|---|
+| 1 | Raptors at Hornets (TOR -1.5 open, total 211.5) | Hornets +1.5 | lean | Toronto on the second night after a loss, Charlotte rested and coming off a comeback win at Washington. The back-to-back is the only schedule read that has held. |
+| 2 | Raptors at Hornets (TOR -1.5 open, total 211.5) | Miller 3+ made threes | like | 4-10, 3-7, 2-7, seven or more attempts each night; Toronto on tired legs. Attempts clear the new rule. |
+| 3 | 76ers at Magic (PHI -2.5 open, total 211.5) | Bane 3+ made threes | like | 4-6, 5-11, 3-9 on six to fifteen attempts; the first option from outside. 1-for-1 on this call. |
+| 4 | 76ers at Magic (PHI -2.5 open, total 211.5) | Magic +2.5 | lean | Philly has lost by 17 and 18 at home with its stars playing; Orlando beat them by 18 two nights ago and is at home. Lean, because Wagner's ankle is a question. |
+| 5 | Bucks at Mavericks (DAL -6.5 open, total 232.5) | Herro 3+ made threes | like | 4-7, 5-8, 3-10 on 16-19 shots; the only Buck taking them. 1-for-1 on this call. |
+| 6 | Bucks at Mavericks (DAL -6.5 open, total 232.5) | Mavericks -6.5 | lean | Milwaukee has lost three straight by 27, 11 and 33 and gave up 136 on Saturday; Dallas rested with Flagg and Gafford at home. Lean, because laying 6.5 on form is the read the research warns about. |
+| 7 | Warriors at Grizzlies (GS -1.5 open, total 223.5) | Podziemski 3+ made threes | like | 3-8, 3-3, 4-5; 5-for-5 on this call. Attempts dipped to five, so this is the one that needs watching. |
+| 8 | Warriors at Grizzlies (GS -1.5 open, total 223.5) | Curry 3+ made threes | like | 3-9, 6-12, 3-9: nine or more every night since he came back. 1-for-1. |
+| 9 | Knicks at Rockets (HOU -3.5 open, total 214.5) | Knicks +3.5 | lean | Sengun sits and Houston is on the second night after losing at Chicago; New York rested since Saturday. Absence plus back-to-back, the two reads that have held. |
+| 10 | Knicks at Rockets (HOU -3.5 open, total 214.5) | Towns 10+ rebounds | like | 13, 10, 15, and Houston's bigs without Sengun are Adams and Smith. Average 2.7 above the line, so a call, not a bet. |
+| 11 | Hawks at Suns (PHX -2.5 open, total 222.5) | Hawks +2.5 | lean | Phoenix has lost two straight at home by 19 and 12; Atlanta has won two straight on the road with Flemings running it. Lean, because it is Atlanta's third road game in six days. |
+| 12 | Wolves at Jazz (MIN -6.5 open, total 228.5) | Hyland 3+ made threes | like | 3-7, 6-12, 7-14 and now starting; Utah gave Denver 16 threes. Attempts clear the rule. |
+
+**Straight bets, in order:** Curry 3+ made threes; Podziemski 3+ made threes; Bane 3+ made threes; Herro 3+ made threes; Hyland 3+ made threes; Miller 3+ made threes. Six made-threes bets, all on starters with the attempts: Curry, Podziemski, Bane, Herro, Hyland, Miller. No rebound line clears the rule tonight.
+
+**Passes.** Raptors at Hornets: Poeltl rebounds (9, 13: not three above the line.) Nets at Pistons: Everything (Both on the second night; Joe's attempts are falling; nothing clears a rule.) Wizards at Celtics: Everything (No Boston side; 11.5.) Heat at Bulls: Everything (Hield's role is unstable; Giannis's rebounds swing 4 to 17; Chicago on the second night against a hot Miami at 8.5 is a coin flip on the number.) Bucks at Mavericks: Ware rebounds (9, 10, 9: no.) Warriors at Grizzlies: Side (Coin flip between a hot road team and a home team that just won by 33.) Wolves at Jazz: Gobert rebounds (13, 9, 9: no.) Wolves at Jazz: Side (Utah after a 14-point loss at home against a Minnesota team on a run: no read at 6.5.) Pelicans at Lakers: Everything (Doncic's status is unknown and Kessler's average is not three above the line; New Orleans on the second night after a trade.)
+
+### Grading (DraftKings close from the ESPN odds feed)
+
+| # | Call | What happened | Grade |
+|---|---|---|---|
+| 1 | Hornets +1.5 (closed -1.5) | CHA won 110-99 at home against a Toronto team on the second night; the line flipped to CHA -1.5 | HIT |
+| 2 | Miller 3+ threes (bet 6) | 2-10 from three, 23 points; the attempts came, the makes did not | MISS |
+| 3 | Bane 3+ threes (bet 3) | 4-8 from three in 28 minutes of a 32-point win | HIT |
+| 4 | Magic +2.5 (closed +2.5) | ORL won 133-101; Suggs 26-10-7; Philly's third straight loss by 17 or more | HIT |
+| 5 | Herro 3+ threes (bet 4) | 2-5 from three in 27 minutes; five attempts, down from 7-10 | MISS |
+| 6 | Mavericks -6.5 (closed -7.5) | DAL won by 15; Flagg 35-11-7; closed -7.5 | HIT |
+| 7 | Podziemski 3+ threes (bet 2) | 1-4 from three, 4 points in 30 minutes; four attempts, the dip I flagged | MISS |
+| 8 | Curry 3+ threes (bet 1) | 8-14 from three, 40 points | HIT |
+| 9 | Knicks +3.5 (closed +1.5) | NY won 113-107 with Sengun out (illness); Bridges 30; closed HOU -1.5 | HIT |
+| 10 | Towns 10+ reb | 13 rebounds in 28 minutes, 17 points on 6-8 | HIT |
+| 11 | Hawks +2.5 (closed +1.5) | PHX won by 18; Booker 33, Gillespie 25; the line flipped to PHX -1.5 | MISS |
+| 12 | Hyland 3+ threes (bet 5) | 4-10 from three, 20 points off the bench with Ball back; the attempts held | HIT |
+| – | Raptors at Hornets: Poeltl rebounds (passed) | not checked | – |
+| – | Nets at Pistons: Everything (passed) | BKN won on a Randle jumper at the buzzer | – |
+| – | Wizards at Celtics: Everything (passed) | BOS by 31 | – |
+| – | Heat at Bulls: Everything (passed) | MIA by 5, did not cover; Giannis 28-13 triple-double; Hield 13 minutes off the bench | – |
+| – | Bucks at Mavericks: Ware rebounds (passed) | not checked | – |
+| – | Warriors at Grizzlies: Side (passed) | MEM by 6; Coward 44 | – |
+| – | Wolves at Jazz: Gobert rebounds (passed) | not checked | – |
+| – | Wolves at Jazz: Side (passed) | MIN by 4, did not cover; Ball back for 29 | – |
+| – | Pelicans at Lakers: Everything (passed) | Doncic out again; Reaves 31-10; LAL by 8 | – |
+
+Night 8-4 (game 4-1, player 4-3). Straights 3-3. Retro, not counted.
+
+### Review
+
+The side leans went 4-1 and every hit was a schedule or absence read: Toronto and Houston on the second night, Sengun out, Philly's collapse at Orlando, Milwaukee's collapse at Dallas. The miss was Atlanta on a third road game in six days, which was the fatigue being on my side of the bet. Across the backfill, sides built on who played last night or who is out are 8-3; sides built on form alone are 2-6.
+
+Made threes 3-3, and the three misses had four, five and ten attempts: Podziemski and Herro lost attempts (the dip I flagged on Podziemski in the column), Miller had the attempts and missed. The attempts rule needs to look at the trend, not the floor: three straight nights of falling attempts is a pass even if each clears eight.
+
+Towns 13 with Sengun out would have been a bet at 10 under a 2.5-above rule; I held to three and it cost a win. I will keep three for one more week and count the margin cases either way; so far the rule has saved three misses and cost three hits, which is a wash, and a wash with less variance is fine for straights.
+
+---
+
+## 2026-12-15 — Tuesday backfill: two games, written blind 12-16
+
+Blind backfill written 12-16. Scores masked until the calls were written. Nobody here played Monday. Retro, training only.
+
+### What I read
+
+- Spurs at Cavaliers (SA -4.5): Wembanyama 14, 15, 15 rebounds in his last three (30, 46 points in the last two); San Antonio came from 24 down to beat the Clippers in overtime. Cleveland lost by 50 at Miami and by 10 to Golden State at home; Mitchell 38, Mobley 25 and 10, Allen 24 minutes.
+- Nuggets at Blazers (DEN -1.5): Portland without Holiday and Lillard has lost three straight (Memphis by 14, Dallas by 34, Atlanta from 16 up); Clingan 10, 12. Denver won at Utah by 14 with Murray 31 and rested since Saturday; Jokic 4, 5 rebounds in the last two, so no rebound call.
+
+### Calls (DraftKings opening line from the ESPN odds feed; who sat is taken from the box)
+
+| # | Game | Call | Conf. | Why |
+|---|---|---|---|---|
+| 1 | Spurs at Cavaliers (SA -4.5 open, total 223.5) | Wembanyama 10+ rebounds | like | 14, 15, 15; the 12-04 note said he is a scorer first, and this run says the glass came back. Average four above the line, spread under 7, so the rule allows it. |
+| 2 | Nuggets at Blazers (DEN -1.5 open, total 234.5) | Nuggets -1.5 | lean | Portland without both guards has lost three straight and Denver is rested with Murray scoring; the absence read, not the form read. Lean, because Portland at home beat Golden State by 22 in this stretch. |
+
+**Straight bets, in order:** Wembanyama 10+ rebounds. One bet: Wembanyama's rebounds, which clear the rule for the first time.
+
+**Passes.** Spurs at Cavaliers: Side (Cleveland after two bad home losses against a road favourite coming off overtime: no read.) Nuggets at Blazers: Jokic rebounds (4, 5: no.)
+
+### Grading (DraftKings close from the ESPN odds feed)
+
+| # | Call | What happened | Grade |
+|---|---|---|---|
+| 1 | Wembanyama 10+ reb (bet) | 12 rebounds and 39 points in 31 minutes | HIT |
+| 2 | Nuggets -1.5 (closed -1.5) | DEN won by 9 even with Jokic ejected in the fourth; Portland without its guards lost a fourth straight | HIT |
+| – | Spurs at Cavaliers: Side (passed) | SA by 4 on 19 fourth-quarter points from Wembanyama; covered -3.5 by half a point | – |
+| – | Nuggets at Blazers: Jokic rebounds (passed) | 5, with 30 points before an ejection | – |
+
+Night 2-0 (game 1-0, player 1-0). Straights 1-0. Retro, not counted.
+
+### Review
+
+Wembanyama's rebounds cleared the rule for the first time and hit; the 12-04 miss was a 6 against a small Dallas front in a 40-point scoring night, and the rule would have passed it then (10, 11, 6 is not three above). The rule is doing the sorting the 12-04 note tried to do by feel. The Nuggets lean was the absence read on Portland (no Holiday, no Lillard) and it is now 3-0 against this version of Portland.
+
+---
+
+## 2026-12-16 — Wednesday column: thirteen games
+
+Live column, written before tip after the two-week backfill. Rules in force from the backfill: a made-threes bet needs a starter with eight or more attempts in each of his last three and no falling trend; a rebound bet needs the recent average three above the line and a spread under 7; no player calls at a spread of 10 or more; no Boston side; a side whose line has moved a point against the read since the open is a pass; points calls are calls, not bets.
+
+### What I read
+
+- San Antonio and Cleveland are on the second night (both played Tuesday, San Antonio winning at Cleveland on 19 fourth-quarter points from Wembanyama). Wembanyama and Harper are day-to-day and the Toronto line has moved from SA -1.5 to TOR -3.5, so that game is a pass. Cleveland at Orlando moved from ORL -3.5 to -2.5, against the back-to-back read, so that side is a pass too; Wagner and Banchero are out for Orlando.
+- Warriors at Pacers moved from IND -1.5 to -4.5 with Curry and Green day-to-day; Haliburton is day-to-day for Indiana after sitting Sunday. Zubac 12, 13, 16 rebounds in his last three (28 and 16 against Detroit) and Golden State's centre is Bassey.
+- Heat at Grizzlies: Miami has won four straight; Giannis 13, 17, 13 rebounds with a triple-double at Chicago. Memphis has won three straight at home (Milwaukee by 33, Golden State by 6 with Coward 44); Coward 3-10, 6-11, 4-10 from three; Jerome out, Lovering day-to-day.
+- Knicks at Pelicans: New York won at Houston; Anunoby 3-8, 7-13, 4-10 from three; Towns 10, 15, 13 rebounds (2.7 above the line, so a call). New Orleans lost at the Lakers; Porter 5-15 in his second game; Missi 10 rebounds in 19 minutes.
+- Mavericks at Nets (DAL -4.5, moved from -3.5): Flagg 35-11-7 and 25-10-8; Dallas has won two straight by 15 and 34. Brooklyn beat Detroit at the buzzer, Randle 25 and 11. Points call on Flagg only.
+- Lakers at Wolves (MIN -3.5, moved from -2.5): LeBron out, Doncic day-to-day after missing Monday; Reaves 34, 31; Kessler 12, 12, 10. Minnesota has Ball back (29 with 7 threes); Hyland day-to-day. No read until Doncic is decided.
+- Suns at Pistons: Gillespie (25 on Monday) and Kennard out for Phoenix; Joe day-to-day for Detroit, which has lost two straight. Nothing clears a rule.
+- Clippers at Hornets, Jazz at Bulls: no starter clears the attempts rule (Miller 7, 10, 10 attempts), no rebound line is three above, and the sides are form reads. Wizards at Celtics, Kings at Thunder, Bucks at Rockets: spreads of 11.5, 13.5 and 15.5.
+
+### Calls (DraftKings at 14:50 ET (ESPN odds feed); injury list is the midday report, the 5:30 report decides the day-to-days)
+
+| # | Game | Call | Conf. | Why |
+|---|---|---|---|---|
+| 1 | Warriors at Pacers (IND -4.5 (opened -1.5), total 228.5, GS +149) | Zubac 10+ rebounds | like | 12, 13, 16 his last three against Bassey and Horford; Haliburton's status does not change his glass. Average 3.7 above the line, spread under 7. Void if he sits. |
+| 2 | Cavaliers at Magic (ORL -2.5 (opened -3.5), total 219.5) | Bane 3+ made threes | like | 4-8, 4-8, 4-6 with Wagner out and Banchero out: the attempts are his. Six attempts on Monday misses the eight rule, so a call, not a bet. |
+| 3 | Mavericks at Nets (DAL -4.5 (opened -3.5), total 224.5) | Flagg 25+ points | like | 35 and 25 on 23 and 15 shots with Irving out of the lineup on Monday; Brooklyn gave Randle's Pistons 106 and Boston 115. Points call, so a call, not a bet. |
+| 4 | Heat at Grizzlies (MIA -1.5, total 227.5) | Giannis 10+ rebounds | like | 13, 17, 13 his last three, starting again; Memphis plays Edey 19-26 minutes. Average 4.3 above the line, spread under 7. The 11-29 note said his stats trade off; the rule says the run is there, and the rule has been right on Wembanyama. |
+| 5 | Heat at Grizzlies (MIA -1.5, total 227.5) | Coward 3+ made threes | like | 3-10, 6-11, 4-10 from three, ten or more attempts each night, 44 points on Monday. Attempts clear the rule. |
+| 6 | Knicks at Pelicans (NY -6.5, total 224.5) | Anunoby 3+ made threes | like | 3-8, 7-13, 4-10 from three, eight or more each night, and New Orleans gave the Lakers 38 attempts. Attempts clear the rule. |
+| 7 | Knicks at Pelicans (NY -6.5, total 224.5) | Towns 10+ rebounds | like | 10, 15, 13 against a Pelicans front of Missi and Queen; average 2.7 above the line, so a call, not a bet. |
+
+**Straight bets, in order:** Coward 3+ made threes; Anunoby 3+ made threes; Zubac 10+ rebounds; Giannis 10+ rebounds. Coward and Anunoby (threes, both clear the attempts rule), then Zubac and Giannis (rebounds, both clear the three-above rule under a 7-point spread). Bane, Flagg and Towns are calls.
+
+**Note, 16:30 ET.** Afternoon report check: Coward, Anunoby, Zubac and Giannis are all off the injury list, so the four straights stand. Myles Turner is out for Milwaukee, which leaves Giannis more of the glass. Doncic is off the Dallas list; Wembanyama, Harper, Haliburton, Curry, Green and Sengun are still day-to-day, so every pass stays a pass.
+
+**Passes.** Wizards at Celtics: Everything (No Boston side; 11.5.) Clippers at Hornets: Everything (Miller's attempts (7, 10, 10) miss the rule by one game; Diabate 11, 10, 16 is 2.3 above; the side is form.) Suns at Pistons: Everything (Gillespie and Kennard out for Phoenix, Joe day-to-day for Detroit; nothing clears a rule.) Warriors at Pacers: Side (Curry and Green day-to-day; the line has already moved three points on it.) Warriors at Pacers: Curry and Podziemski threes (Curry day-to-day; Podziemski's attempts have fallen to 5, 4.) Cavaliers at Magic: Magic side (Cleveland on the second night is the read, and the line moved a point against it. Pass by rule.) Mavericks at Nets: Side (Moved a point toward Dallas already; no edge at 4.5.) Spurs at Raptors: Everything (Wembanyama and Harper day-to-day on a back-to-back and the line moved five points: nothing to read until 5:30.) Jazz at Bulls: Everything (Coin flip that flipped; no starter clears the attempts rule.) Heat at Grizzlies: Side (Two hot teams at a coin-flip price.) Knicks at Pelicans: Side (6.5 on the road against a team that just beat Sacramento by 12: no read.) Kings at Thunder: Everything (13.5.) Bucks at Rockets: Everything (15.5; Sengun day-to-day.) Lakers at Wolves: Everything (Doncic day-to-day and LeBron out; Kessler 12, 12, 10 is not three above; no read until 5:30.)
+
+---
+
+## Two weeks of backfill, 12-03 to 12-15: what the record says (written 12-16)
+
+Thirteen nights written blind on 12-16 from each team's last three box scores, the opening line
+and who sat. 54 calls: 28-23 with one void (Doncic). By family:
+
+| Family | Record | What it says |
+|---|---|---|
+| Made threes (starter, 8+ attempts) | 13-7 | The one family worth a bet. Misses: two cold nights with the attempts (Joe 2-8, Miller 2-10), one role change (Hield to the bench), four nights where the attempts fell (Joe 1-6, Podziemski 1-4, Herro 2-5, White 2-9). The 12-12 review said 15-3; that count was wrong and this one is from the data file. |
+| Rebounds (centre, 10+) | 6-7 | Before the three-above rule, 0-3 on 12-06 at 9, 9 and 7. After it, 6-4, and the four misses were a 25-point blowout (Jokic 4), a trade-night minutes cut (Sabonis 19 minutes), and two passes-that-would-have-hit do not count. |
+| Sides, absence or back-to-back | 8-3 | Giannis out, Sengun out, Holiday and Lillard out (3-0 against that Portland), Toronto and Houston on the second night, Philly collapsing at Orlando. |
+| Sides, form only | 1-5 | Bulls +4.5 against a Cleveland with Harden back, Blazers -2.5, Bucks +2.5, Grizzlies +7.5, Suns +2.5, Hawks +2.5 on a third road game. Every one had a caveat written in the column and I leaned anyway. |
+| Points | 0-1 | Doncic 27 on 8-22. Points stay calls. |
+
+Straights 17-14 (the bets named each night). That is about what 55% picks on even-money props
+return after vig, which is nothing yet, and it is retro, so it counts for nothing in the record.
+What it bought is the rules, which are now in force for the live column:
+
+1. A made-threes bet needs a starter with eight or more attempts in each of his last three games
+   and no falling trend. Makes are a rate; attempts are the call.
+2. A rebound bet needs the recent average three or more above the line and a spread under 7.
+   Blowouts cut a centre's minutes first. Wembanyama cleared it once and hit; Giannis clears it
+   tonight.
+3. A side is a lean only when it rests on who is out or who played last night. Form alone is a
+   pass, however bad the other team looks. If the line has moved a point against the read since
+   the open, the read is a pass.
+4. Lone-engine sides need the remaining roster to have no second creator: Miami without Giannis
+   (hit), Indiana without Haliburton (miss, because Siakam, Nesmith and Zubac are three engines).
+5. Points calls are calls, never bets.
+6. No Boston side. The Cup final (Tatum 5-21, Boston by 10) was the rule's best night.
+7. (added 12-17) Every team attribution in a note or a bet check comes from the box-score pull, never
+   from memory. The 12-16 afternoon note put Giannis on Milwaukee and my chat put Zubac on the Clippers;
+   the written column, built from boxes, had both right. The injury check must print each bet player's
+   current team from his last box and that team's report, so the check cannot look at the wrong list.
+
+Process: the backfill saw no injury report, no trades (Porter to New Orleans landed between the
+reading and the game) and no rotation changes (Hield to the bench), and still went 28-23. The
+live column with a 5:30 report sees most of that, so the live record is the one to judge. Two
+tool mistakes are fixed: UTC dates read as Eastern on 12-03 and 12-04, and a scoreboard pull that
+leaked two winners on 12-01; slates now come from the schedule endpoint with scores masked.
+
+### Grading (DraftKings close from the ESPN odds feed)
+
+| # | Call | What happened | Grade |
+|---|---|---|---|
+| 1 | Zubac 10+ reb (bet) | 8 rebounds in 24 minutes; Indiana won by 23 and he sat the fourth | MISS |
+| 2 | Bane 3+ threes (call) | 7-11 from three, 22 points | HIT |
+| 3 | Flagg 25+ (call) | 35 points and 13 rebounds in 41 minutes | HIT |
+| 4 | Giannis 10+ reb (bet) | 20 rebounds and 12 points in 34 minutes | HIT |
+| 5 | Coward 3+ threes (bet) | 2-9 from three; 27 points and 10 rebounds on 22 shots | MISS |
+| 6 | Anunoby 3+ threes (bet) | 2-7 from three; 20 points, 10 rebounds | MISS |
+| 7 | Towns 10+ reb (call) | 11 rebounds in 36 minutes | HIT |
+| – | Wizards at Celtics: Everything (passed) | Boston won by 5 on a late Tatum three and missed the number; no Boston side held again | – |
+| – | Clippers at Hornets: Everything (passed) | Hornets by 23; Miller 1-9 from three (the attempts rule would have passed him anyway), Diabate exactly 10 rebounds | – |
+| – | Suns at Pistons: Everything (passed) | Booker 40, Suns won outright as a 4.5-point dog | – |
+| – | Warriors at Pacers: Side (passed) | Curry sat, line went from -1.5 to -7.5 and Indiana won by 23; the move was the whole read | – |
+| – | Warriors at Pacers: Curry and Podziemski threes (passed) | Curry DNP (void had it been a call); Podziemski 2-5 on five attempts, the falling trend held | – |
+| – | Cavaliers at Magic: Magic side (passed) | Cleveland won by 18 on the second night; the back-to-back read lost outright, so the moved-line pass saved a loss | – |
+| – | Mavericks at Nets: Side (passed) | Dallas by 6, covered by 1.5 | – |
+| – | Spurs at Raptors: Everything (passed) | Wembanyama played (26, 16, 8 blocks) and the line swung back five points to SA -2.5; Spurs by 13 on the back-to-back | – |
+| – | Jazz at Bulls: Everything (passed) | Bulls by 35 with 62 bench points; the coin flip flipped back to Chicago and landed | – |
+| – | Heat at Grizzlies: Side (passed) | Memphis won outright as a 1.5-point dog; Coward 17 of his 27 in the fourth | – |
+| – | Knicks at Pelicans: Side (passed) | Knicks by 1 on Brunson's late five; no cover | – |
+| – | Kings at Thunder: Everything (passed) | Thunder by 11, no cover at 15.5 | – |
+| – | Bucks at Rockets: Everything (passed) | Rockets by 11 with Sengun and VanVleet back; no cover at 16.5 | – |
+| – | Lakers at Wolves: Everything (passed) | Doncic played and scored 31 in the first quarter, 42 in all; the line flipped from MIN -3.5 to LAL -1.5; Kessler 12 rebounds | – |
+
+Night 4-3 (player 4-3, no game calls). Straights 1-3. Live record 26-17, straights 2-5.
+
+### Review
+
+The three calls I kept off the ticket all hit and three of the four bets missed. That is noise at seven calls, but the pattern inside it is not: both threes bets missed on attempts (9 and 7) that cleared the rule, and the two rebound bets split on minutes. Zubac's 8 came in 24 minutes of a 23-point win; the rule has no blowout check, and the IND -7.5 close after Curry sat was the warning. Rule change to pre-register for the next column: a rebound bet needs the closing spread under 7 at the time of the bet, not just the morning spread.
+
+Giannis 20 rebounds is the rule working: the 11-29 note about his stats trading off was feel, the three-above rule said bet, and it has now hit on Wembanyama twice and Giannis once.
+
+The threes rule is 13-9 after tonight. Coward and Anunoby both got their attempts and both shot under 30%. A made-threes bet at 3+ is a 40-50% event even for a volume shooter; the rule finds volume, not accuracy, so the sample has to be read over fifty bets, not five. No rule change.
+
+Passes: the moved-line pass saved the Cleveland back-to-back read from an 18-point outright loss and the Spurs read from nothing (Wembanyama played, Spurs by 13). The Warriors line going -1.5 to -7.5 before Curry was ruled out is the clearest case yet of the market moving on information I did not have at 2:55; the market knew. No sides is the right default on a day-to-day heavy slate.
+
+Correction (12-17): the 16:30 note said Myles Turner's absence left Giannis more of the glass. Giannis plays for Miami, not Milwaukee; the Memphis front (Edey, Jackson) was the matchup and the note's reasoning was wrong, though the bet it supported hit. The call text is as written at 14:55 and stands.
