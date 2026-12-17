@@ -1014,7 +1014,7 @@ const BALL_KNOWER_COLUMNS = [
     notes: [{ at: 'Thu 12-17, 14:25 ET', text: 'Prices pulled (The Odds API): Camara over 2.5 threes FanDuel -140, DraftKings -147 (alt 3.5 at +196 / +163); Flagg over 27.5 points FanDuel -108, DraftKings -112; Zubac rebounds line is 11.5 at +110, so the pass stands on the real line too. At -140 the book gives Camara 58%, which is where the threes family sits (13-9), so the bet is fair, not an edge. No parlay: the two legs together pay about +170 for roughly a 35% chance.' }],
     bets: ['y1'],
     betsWhy: 'One bet: Camara 3+ made threes. It is the only call that clears a rule. Flagg is a points call and never a bet; both sides had already moved on the reads I would have used.',
-    userBets: [{ bet: 'Three-leg parlay (FanDuel, reported 14:35 ET): Camara 2+ threes, Flagg 25+ points, Zubac 8+ rebounds', taken: 'lower lines than the column: Camara one make under the bet line, Flagg at the call line, Zubac on a passed call at 8 instead of the 11.5 the book posts. FanDuel singles at the time: Camara over 1.5 -440, Flagg over 24.5 -200, Zubac over 7.5 -520, which multiply to about +119 fair.', result: '' }],
+    userBets: [{ bet: 'Three-leg parlay at +121 (FanDuel, reported 14:35 ET): Camara 2+ threes, Flagg 25+ points, Zubac 8+ rebounds', taken: 'lower lines than the column: Camara one make under the bet line, Flagg at the call line, Zubac on a passed call at 8 instead of the 11.5 the book posts. FanDuel singles at the time: Camara over 1.5 -440, Flagg over 24.5 -200, Zubac over 7.5 -520, which multiply to about +119 fair; +121 paid is the fair price.', result: '' }],
     review: [],
   },
 ];
