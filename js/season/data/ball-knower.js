@@ -1011,7 +1011,7 @@ const BALL_KNOWER_COLUMNS = [
         ],
         passes: [{ call: 'Everything', why: 'Gordon traded yesterday and the line moved three points toward Atlanta on it; Jalen Johnson out for Atlanta pulls the other way. A Denver rotation I have not seen play against a Hawks team without its best player is no read. Jokic 4, 5, 5 rebounds fails the rule; no Hawk clears the attempts rule.', result: '' }] },
     ],
-    notes: [],
+    notes: [{ at: 'Thu 12-17, 12:10 ET', text: 'Prices pulled (The Odds API): Camara over 2.5 threes FanDuel -140, DraftKings -147 (alt 3.5 at +196 / +163); Flagg over 27.5 points FanDuel -108, DraftKings -112; Zubac rebounds line is 11.5 at +110, so the pass stands on the real line too. At -140 the book gives Camara 58%, which is where the threes family sits (13-9), so the bet is fair, not an edge. No parlay: the two legs together pay about +170 for roughly a 35% chance.' }],
     bets: ['y1'],
     betsWhy: 'One bet: Camara 3+ made threes. It is the only call that clears a rule. Flagg is a points call and never a bet; both sides had already moved on the reads I would have used.',
     userBets: [],
