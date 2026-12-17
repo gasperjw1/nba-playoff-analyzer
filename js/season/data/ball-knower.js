@@ -987,4 +987,34 @@ const BALL_KNOWER_COLUMNS = [
       'Correction (12-17): the 16:30 note said Myles Turner\'s absence left Giannis more of the glass. Giannis plays for Miami, not Milwaukee; the Memphis front (Edey, Jackson) was the matchup and the note\'s reasoning was wrong, though the bet it supported hit. The call text is as written at 14:55 and stands.',
     ],
   },
+  {
+    date: '2026-12-17', kind: 'live', title: 'Thursday column: three games', written: 'Thu 12-17, 11:50 ET',
+    pricesAt: 'DraftKings at 11:40 ET (ESPN odds feed); injury list is the morning report, the 5:30 report decides the day-to-days',
+    read: [
+      'Blazers at Pacers (POR -2.5, opened -1.5; 228.5). Indiana played last night (beat Golden State by 23; Zubac 8 rebounds in 24 minutes, Haliburton 19 minutes and day-to-day again). Portland last played Tuesday and has lost four straight without Lillard and Holiday; Sharpe is now out too, so the guards are Morant, Henderson, Cissoko and Kent. Camara 4-10, 4-11, 3-10 from three as a starter: the attempts are his with three guards out. Avdija\'s attempts have fallen 10, 7, 4. Clingan 10, 12, 8 rebounds.',
+      'Mavericks at 76ers (PHI -8.5, opened -5.5; 225.5). Dallas is on the second night after winning at Brooklyn (Flagg 35 in 41 minutes, Irving 20 minutes and day-to-day, Washington out with a finger). Philadelphia has lost four straight by 17, 18, 32 (Orlando twice) and Brown is out; rested since Monday. The line moved three points toward Philadelphia before I read it: the back-to-back and the Dallas absences are already in it. Flagg 25, 35, 35 his last three. Gafford 11, 11, 7 rebounds; Embiid 8, 11, 9.',
+      'Hawks at Nuggets (DEN -4.5, opened -7.5; 233.5). Denver traded Aaron Gordon to the Clippers yesterday; Hachimura, Jones and Dunn are listed day-to-day as not injury related, which reads as the incoming pieces. Jokic was fined, not suspended, for Tuesday\'s scuffle with Morant and plays. Atlanta is without Jalen Johnson (ankle) and McCollum. Jokic 4, 5, 5 rebounds in his last three; Alexander-Walker 7, 8, 9 attempts; Okongwu 12, 6, 8. Nothing clears a rule and the roster has not played a game yet.',
+    ],
+    games: [
+      { matchup: 'Blazers at Pacers', tip: '7:00 ET', line: 'POR -2.5 (opened -1.5), total 228.5', close: '', score: '',
+        calls: [
+          { id: 'y1', type: 'player', call: 'Camara 3+ made threes', conf: 'like', why: '4-10, 4-11, 3-10 from three, ten or more attempts in each of his last three as a starter, and Portland\'s attempts concentrate further with Lillard, Holiday and Sharpe all out. Clears the attempts rule; the makes trend 4, 4, 3, which is flat, not falling. Not on the report; void if he sits.', result: '', outcome: 'pending' },
+        ],
+        passes: [{ call: 'Side', why: 'Indiana on the second night says Portland; Portland without three guards says Indiana. The two reads cancel and the line has already moved a point toward the Portland read. Pass.', result: '' }, { call: 'Zubac rebounds', why: '13, 16, 8 his last three (the 8 in 24 minutes of a blowout): average 12.3, under three above the line.', result: '' }, { call: 'Clingan rebounds', why: '10, 12, 8: not three above.', result: '' }, { call: 'Avdija threes', why: 'Attempts 10, 7, 4: falling.', result: '' }] },
+      { matchup: 'Mavericks at 76ers', tip: '7:00 ET', line: 'PHI -8.5 (opened -5.5), total 225.5', close: '', score: '',
+        calls: [
+          { id: 'y2', type: 'player', call: 'Flagg 25+ points', conf: 'like', why: '25, 35, 35 his last three and 38 before that; with Washington out and Irving day-to-day the shots are his, 23 and 16 the last two nights. Second night in 41 minutes is the risk. Points call, so a call, not a bet.', result: '', outcome: 'pending' },
+        ],
+        passes: [{ call: 'Side', why: 'Dallas on the second night without Washington and maybe Irving is a back-to-back-plus-absence read for Philadelphia, and the market moved three points on it before I read the slate. Philadelphia\'s four straight losses are form, which is not a reason either way. Pass as priced.', result: '' }, { call: 'Gafford rebounds', why: '11, 11, 7: not three above.', result: '' }, { call: 'Embiid rebounds', why: '8, 11, 9: not three above.', result: '' }, { call: 'Maxey threes', why: 'Attempts 4, 5, 5.', result: '' }] },
+      { matchup: 'Hawks at Nuggets', tip: '9:00 ET', line: 'DEN -4.5 (opened -7.5), total 233.5', close: '', score: '',
+        calls: [
+        ],
+        passes: [{ call: 'Everything', why: 'Gordon traded yesterday and the line moved three points toward Atlanta on it; Jalen Johnson out for Atlanta pulls the other way. A Denver rotation I have not seen play against a Hawks team without its best player is no read. Jokic 4, 5, 5 rebounds fails the rule; no Hawk clears the attempts rule.', result: '' }] },
+    ],
+    notes: [],
+    bets: ['y1'],
+    betsWhy: 'One bet: Camara 3+ made threes. It is the only call that clears a rule. Flagg is a points call and never a bet; both sides had already moved on the reads I would have used.',
+    userBets: [],
+    review: [],
+  },
 ];

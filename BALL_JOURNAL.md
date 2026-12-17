@@ -10,7 +10,7 @@ From 12-01 there is no parlay. Each call stands on its own as a straight bet; th
 ones I would actually put money on, in order, and those are graded won-lost beside the call record.
 The three parlays (11-27 to 11-30) stay in the record as they were.
 
-Record: live 26-17 (game 8-4, player 18-13) through 12-16, 1 void; straight bets (from 12-01) 2-5 with 1 void; prop parlays 0-3, retired 12-01. Retro (blind backfill, training only): 11-28 5-6 with 1 void; 12-01 4-3, straights 2-1; 12-03 to 12-15 (13 nights, written 12-16) 28-23 with 1 void (game 9-8, player 19-15), straights 17-14. See "Two weeks of backfill" after the 12-16 column.
+Record: live 26-17 (game 8-4, player 18-13) through 12-16, 1 void; 12-17 column pending (2 calls, 1 straight); straight bets (from 12-01) 2-5 with 1 void; prop parlays 0-3, retired 12-01. Retro (blind backfill, training only): 11-28 5-6 with 1 void; 12-01 4-3, straights 2-1; 12-03 to 12-15 (13 nights, written 12-16) 28-23 with 1 void (game 9-8, player 19-15), straights 17-14. See "Two weeks of backfill" after the 12-16 column.
 
 ---
 
@@ -1610,3 +1610,26 @@ The threes rule is 13-9 after tonight. Coward and Anunoby both got their attempt
 Passes: the moved-line pass saved the Cleveland back-to-back read from an 18-point outright loss and the Spurs read from nothing (Wembanyama played, Spurs by 13). The Warriors line going -1.5 to -7.5 before Curry was ruled out is the clearest case yet of the market moving on information I did not have at 2:55; the market knew. No sides is the right default on a day-to-day heavy slate.
 
 Correction (12-17): the 16:30 note said Myles Turner's absence left Giannis more of the glass. Giannis plays for Miami, not Milwaukee; the Memphis front (Edey, Jackson) was the matchup and the note's reasoning was wrong, though the bet it supported hit. The call text is as written at 14:55 and stands.
+
+---
+
+## 2026-12-17 — Thursday column: three games
+
+Live column, written before tip. Rules in force (journal, 'Two weeks of backfill', rules 1-7): a made-threes bet needs a starter with eight or more attempts in each of his last three and no falling trend; a rebound bet needs the recent average three above the line and a spread under 7 at bet time; sides lean only on who is out or who played last night, and a line that has already moved on that read is a pass; points calls are calls, not bets; every team attribution below comes from the box-score pull.
+
+### What I read
+
+- Blazers at Pacers (POR -2.5, opened -1.5; 228.5). Indiana played last night (beat Golden State by 23; Zubac 8 rebounds in 24 minutes, Haliburton 19 minutes and day-to-day again). Portland last played Tuesday and has lost four straight without Lillard and Holiday; Sharpe is now out too, so the guards are Morant, Henderson, Cissoko and Kent. Camara 4-10, 4-11, 3-10 from three as a starter: the attempts are his with three guards out. Avdija's attempts have fallen 10, 7, 4. Clingan 10, 12, 8 rebounds.
+- Mavericks at 76ers (PHI -8.5, opened -5.5; 225.5). Dallas is on the second night after winning at Brooklyn (Flagg 35 in 41 minutes, Irving 20 minutes and day-to-day, Washington out with a finger). Philadelphia has lost four straight by 17, 18, 32 (Orlando twice) and Brown is out; rested since Monday. The line moved three points toward Philadelphia before I read it: the back-to-back and the Dallas absences are already in it. Flagg 25, 35, 35 his last three. Gafford 11, 11, 7 rebounds; Embiid 8, 11, 9.
+- Hawks at Nuggets (DEN -4.5, opened -7.5; 233.5). Denver traded Aaron Gordon to the Clippers yesterday; Hachimura, Jones and Dunn are listed day-to-day as not injury related, which reads as the incoming pieces. Jokic was fined, not suspended, for Tuesday's scuffle with Morant and plays. Atlanta is without Jalen Johnson (ankle) and McCollum. Jokic 4, 5, 5 rebounds in his last three; Alexander-Walker 7, 8, 9 attempts; Okongwu 12, 6, 8. Nothing clears a rule and the roster has not played a game yet.
+
+### Calls (DraftKings at 11:40 ET (ESPN odds feed); injury list is the morning report, the 5:30 report decides the day-to-days)
+
+| # | Game | Call | Conf. | Why |
+|---|---|---|---|---|
+| 1 | Blazers at Pacers (POR -2.5 (opened -1.5), total 228.5) | Camara 3+ made threes | like | 4-10, 4-11, 3-10 from three, ten or more attempts in each of his last three as a starter, and Portland's attempts concentrate further with Lillard, Holiday and Sharpe all out. Clears the attempts rule; the makes trend 4, 4, 3, which is flat, not falling. Not on the report; void if he sits. |
+| 2 | Mavericks at 76ers (PHI -8.5 (opened -5.5), total 225.5) | Flagg 25+ points | like | 25, 35, 35 his last three and 38 before that; with Washington out and Irving day-to-day the shots are his, 23 and 16 the last two nights. Second night in 41 minutes is the risk. Points call, so a call, not a bet. |
+
+**Straight bets, in order:** Camara 3+ made threes. One bet: Camara 3+ made threes. It is the only call that clears a rule. Flagg is a points call and never a bet; both sides had already moved on the reads I would have used.
+
+**Passes.** Blazers at Pacers: Side (Indiana on the second night says Portland; Portland without three guards says Indiana. The two reads cancel and the line has already moved a point toward the Portland read. Pass.) Blazers at Pacers: Zubac rebounds (13, 16, 8 his last three (the 8 in 24 minutes of a blowout): average 12.3, under three above the line.) Blazers at Pacers: Clingan rebounds (10, 12, 8: not three above.) Blazers at Pacers: Avdija threes (Attempts 10, 7, 4: falling.) Mavericks at 76ers: Side (Dallas on the second night without Washington and maybe Irving is a back-to-back-plus-absence read for Philadelphia, and the market moved three points on it before I read the slate. Philadelphia's four straight losses are form, which is not a reason either way. Pass as priced.) Mavericks at 76ers: Gafford rebounds (11, 11, 7: not three above.) Mavericks at 76ers: Embiid rebounds (8, 11, 9: not three above.) Mavericks at 76ers: Maxey threes (Attempts 4, 5, 5.) Hawks at Nuggets: Everything (Gordon traded yesterday and the line moved three points toward Atlanta on it; Jalen Johnson out for Atlanta pulls the other way. A Denver rotation I have not seen play against a Hawks team without its best player is no read. Jokic 4, 5, 5 rebounds fails the rule; no Hawk clears the attempts rule.)
