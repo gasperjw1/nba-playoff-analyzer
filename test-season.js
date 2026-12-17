@@ -42,6 +42,7 @@ function loadCtx(withSnapshot, withUi) {
   load('js/season/morning.js');
   load('js/season/pitch4.js');
   load('js/season/all25.js');
+  load('js/season/choices.js');
   load('js/season/scoreboard.js');
   load('js/season/data/ball-knower.js');
   load('js/season/ball.js');
@@ -2133,6 +2134,43 @@ console.log('TEST 42: model upset calls (pitch4.js, spec pitch-4)');
   assert(u.legs.n === 2 && u.legs.won === 1 && Math.abs(u.legs.market - 0.7) < 1e-9 && Math.abs(u.legs.ours - 1.2) < 1e-9, 'legs: each graded leg once a night (Ha won once, Ac lost), against the market and our model');
   const pu = c.renderProfitTab();
   assert(pu.includes('Your bets') && pu.includes('your own track') && pu.includes('Ha <span class="pos">✓</span> + Hf') && pu.includes('DraftKings') && pu.includes('+$35.00') && !pu.includes('undefined'), 'Profit lists your bets on their own track');
+}
+
+// ── TEST 43: your choices vs the site (choices.js, choices-1) ──────────
+console.log('TEST 43: your choices vs the site (choices.js, spec choices-1)');
+{
+  const c = loadCtx(true, true);
+  const R = (id, date, pMarket, pOurs, homeWon, o) => ({ id, date, tip: `${date}T23:59Z`, home: 'H' + id, away: 'A' + id, mlHome: -150, mlAway: 130, pMarket, pOurs, source: 'espn',
+    result: homeWon == null ? null : homeWon ? { homeScore: 100, awayScore: 90 } : { homeScore: 90, awayScore: 100 }, ...o });
+  const rows = [
+    R('a', '2026-11-09', 0.6, 0.62, true), R('b', '2026-11-09', 0.6, 0.62, false), R('c', '2026-11-09', 0.6, 0.7, true),   // bet night: took a, left b, own pick c; c is 10 points off but pitch-3 hadn't started
+    R('d', '2026-11-10', 0.6, 0.62, true),                                                                                  // sat out
+    R('e', '2026-11-15', 0.6, 0.62, true),                                                                                  // not reported: left out
+    R('f', '2026-11-15', 0.6, 0.62, true, { source: 'backfill' }), R('g', '2026-11-07', 0.6, 0.62, true),                   // backfilled, and before the tickets: never counted
+    R('h', '2026-11-30', 0.4, 0.55, true, { mlHome: 130, mlAway: -150 }),                                                   // on pitch-3 and pitch-4: one recommended pick
+    R('i', '2026-12-18', 0.6, 0.62, null),                                                                                  // bet, still open
+  ];
+  const p2 = (date, ...ids) => ({ date, ticket: { legs: ids.map(id => ({ type: 'ml', game: id, side: 'home', team: 'H' + id, odds: -150 })) } });
+  const pitch2 = [p2('2026-11-07', 'g'), p2('2026-11-09', 'a', 'b'), p2('2026-11-10', 'd'), p2('2026-11-15', 'e'), p2('2026-12-18', 'i')];
+  const leg = (id, side) => ({ gameId: id, team: (side === 'home' ? 'H' : 'A') + id, side, market: 'moneyline' });
+  const bets = [{ date: '2026-11-09', loggedAt: '2026-11-09T20:00:00Z', legs: [leg('a', 'home'), { gameId: 'a', market: 'knower', hit: true }] }, { date: '2026-11-30', loggedAt: '2026-12-01T09:00:00Z', legs: [leg('h', 'home')] }];
+  const legs = [leg('a', 'home'), leg('c', 'home'), leg('g', 'home'), leg('i', 'home')];
+  const x = c.seasonChoices(rows, bets, legs, pitch2, [{ date: '2026-11-10', choice: 'sat out' }]);
+  assert(x.you.n === 3 && x.you.won === 3 && x.you.open === 1, 'you: each moneyline once a night (a on a ticket and straight counts once), props left out, the open one waits');
+  assert(x.recommended.n === 4 && x.recommended.won === 3 && x.every.n === 5 && x.every.won === 4, 'recommended: live tickets only, a pick on two tickets once; every: the model\'s pick in each recorded game');
+  assert(x.took.n === 2 && x.took.won === 2 && x.turnedDown.n === 1 && x.turnedDown.won === 0 && x.satOut.n === 1 && x.own.n === 1, 'took, turned down, sat out and own picks');
+  assert(x.took.n + x.turnedDown.n + x.satOut.n === x.recommended.n && x.took.n + x.own.n === x.you.n, 'the splits add up to their groups');
+  assert(x.unreported.join() === '2026-11-15' && x.bet === 3 && x.satNights === 1, 'a night with no bet and no sat-out row is not reported and counts nowhere');
+  assert(Math.abs(x.you.expected - 1.6) < 1e-9 && Math.abs(x.you.profit - (2 * 25 / 1.5 + 32.5)) < 0.01, 'every group is priced at the recorded DraftKings moneyline');
+  assert(x.early.n === 1 && x.since.took.n === 0 && x.since.took.open === 1, 'only bets logged before tip are early; the test counts nights from Dec 17');
+  // The real files: every sat-out night is a recorded night without a moneyline bet, listed once.
+  vm.runInContext(fs.readFileSync(path.join(__dirname, 'js/season/data/user-nights.js'), 'utf8').replace(/^(const|let) /gm, 'var '), c);
+  for (const f of ['user-bets', 'user-legs', 'pitch2-ledger']) vm.runInContext(fs.readFileSync(path.join(__dirname, `js/season/data/${f}.js`), 'utf8').replace(/^(const|let) /gm, 'var '), c);
+  const N = c.SEASON_USER_NIGHTS, dates = new Set(c.SEASON_LEDGER.filter(r => r.source !== 'backfill').map(r => r.date)), bd = new Set(c.SEASON_USER_LEGS.map(l => l.date).concat(c.SEASON_USER_BETS.map(b => b.date)));
+  assert(new Set(N.map(n => n.date)).size === N.length && N.every(n => n.choice === 'sat out' && n.said >= n.date && dates.has(n.date) && !bd.has(n.date)), 'user-nights.js: each sat-out night was recorded, has no bet, and is listed once');
+  const html = c._pgChoices(c.SEASON_LEDGER);
+  assert(html.includes('What the site recommended') && html.includes('You turned down') && !/undefined|NaN/.test(html), 'Profit shows the three groups and what you did with the recommended picks');
+  assert(c.seasonChoices(rows, [], [], pitch2, []).nights.length === 0, 'nothing reported, nothing shown');
 }
 
 console.log(`\n${passed} passed, ${failed} failed`);

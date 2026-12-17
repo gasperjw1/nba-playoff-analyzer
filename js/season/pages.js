@@ -3,7 +3,8 @@
 // ============================================================
 // Today: the night's model upset calls (pitch-4, the one recommended record) and every game in one
 // table; the older tickets are recorded but shown under Research → Older tickets.
-// Profit: pitch-4's record from Nov 29, call by call, and the user's own bets on their own track.
+// Profit: pitch-4's record from Nov 29, call by call, the user's own bets on their own track, and
+// their choices against the site's (choices-1).
 // Older tickets (Research): all25-1, $25 on every parlay and leg of pitch-1/2/3 since Nov 8.
 // Models vs market: every model against DraftKings' close on settled games.
 // Everything else lives under Research (ui.js). Never a stake size.
@@ -12,7 +13,8 @@
 // projectSeasonGame, seasonCleanSlate, seasonTrustCheck, seasonTrustRecord, SEASON_TRUST, _noVigHome,
 // seasonAll25Summary, SEASON_ALL25_SPEC, seasonFlatSummary, seasonScoreboard, seasonCalibration,
 // seasonWeekly, seasonCloseHome, parlayFmtOdds, seasonFmtDay, seasonFmtTime, seasonTodayIso, pitch4Tonight,
-// pitch4Call, seasonPitch4Summary, _p4Record, SEASON_PITCH4_SPEC, SEASON_USER_BETS, SEASON_USER_LEGS.
+// pitch4Call, seasonPitch4Summary, _p4Record, SEASON_PITCH4_SPEC, SEASON_USER_BETS, SEASON_USER_LEGS,
+// seasonChoices, SEASON_CHOICES_SPEC, SEASON_USER_NIGHTS.
 // ============================================================
 
 const _pgPct = (p) => (p == null ? '—' : `${(p * 100).toFixed(1)}%`);
@@ -180,6 +182,7 @@ function renderProfitTab() {
     ${calls.length ? `<div style="overflow-x:auto"><table class="parlay-legs pg-bets"><tr><th>Night</th><th>Bet</th><th class="num">Odds</th><th class="num">Line moved</th><th>Result</th><th class="num">Profit</th></tr>${callRows}</table></div>` : '<p class="muted">No calls yet — most nights have none.</p>'}
     <p class="muted pg-small">Line moved = DraftKings' closing chance for the team minus the recorded one (a positive number means the market moved toward our call). AVOID-flagged calls are bet and tracked anyway: ${split(sum.avoid)}. The same rule on 2025-26 ratings (shadow, never bet): ${split(sum.shadow)}. Spec ${P4.version}; never a stake size.</p>
     ${_pgUserBets(rows)}
+    ${_pgChoices(rows)}
     <p class="muted pg-small">The older tickets (floor, favourites, edge, pitch-3) still record nightly${older && older.n ? `: $25 on every parlay and leg since Nov 8 is ${_pgMoney(older.profit)} on $${older.staked}` : ''}. Their full record and day-by-day list: <a href="#tickets" onclick="seasonSetTab('tickets');return false;">Research → Older tickets</a>.</p>
   </div>`;
 }
@@ -231,6 +234,35 @@ function _pgUserBets(rows) {
     <details class="pg-details"><summary>Every bet you logged (${u.all.length})</summary>
       <div style="overflow-x:auto"><table class="parlay-legs pg-bets"><tr><th>Night</th><th>Bet</th><th>Kind</th><th class="num">Odds</th><th>Price from</th><th>Result</th><th class="num">At $25</th></tr>${list}</table></div>
       <p class="muted pg-small">Prices: FanDuel where you gave the price you took; DraftKings (the close, or our record that day) where you didn't. Straight bets come from the legs you said you also bet on their own.</p></details>`;
+}
+
+// Your choices: what you bet vs what the tickets recommended vs every recorded game, then the
+// recommended picks split by what you did with them (choices.js). Display only.
+function _pgChoices(rows) {
+  if (typeof seasonChoices !== 'function') return '';
+  const or = (f) => { try { return f() || []; } catch (e) { return []; } };
+  const c = seasonChoices(rows, or(() => SEASON_USER_BETS), or(() => SEASON_USER_LEGS), or(() => SEASON_PITCH2_LEDGER), or(() => SEASON_USER_NIGHTS));
+  if (!c.you.n) return '';
+  const S = SEASON_CHOICES_SPEC;
+  const line = (label, sub, t) => `<tr><td><b>${label}</b><div class="muted pg-small">${sub}</div></td><td class="num">${t.n ? `${t.won} of ${t.n}` : '—'}</td><td class="num">${t.n ? t.expected.toFixed(1) : '—'}</td><td class="num">${t.n ? `${_pgMoney(t.profit)}<div class="muted pg-small">${_pgRoi(t.roi)}</div>` : '—'}</td></tr>`;
+  const head = (label) => `<tr><th style="white-space:normal">${label}</th><th class="num">Won</th><th class="num">Expected</th><th class="num">$${S.stake} each</th></tr>`;
+  const list = (ps) => ps.length ? ps.map(p => `${p.team}${p.hit == null ? '' : p.hit ? ' <span class="pos">✓</span>' : ' <span class="neg">✗</span>'}`).join(', ') : '<span class="muted">—</span>';
+  const nights = c.nights.slice().reverse().map(n => `<tr><td>${_pgDayLink(n.date)}</td><td>${n.status === 'bet' ? 'Bet' : '<span class="muted">Sat out</span>'}</td><td>${list(n.took)}</td><td>${list(n.own)}</td><td>${list(n.left)}</td><td class="num">${n.every.n ? `${n.every.won}/${n.every.n}` : '—'}</td></tr>`).join('');
+  const T = c.since;
+  return `<h3>Your choices <span class="res-tag">you vs the site</span></h3>
+    <p class="muted">Winner picks on the ${c.nights.length} nights recorded before tip since ${_pgDay(S.firstNight)}: you bet ${c.bet} and sat out ${c.satNights}. Backfilled nights don't count. All three groups use DraftKings' recorded price, so they compare like with like.</p>
+    <div style="overflow-x:auto"><table class="parlay-legs pg-bets">${head('Group')}
+      ${line('What you bet', 'each moneyline once a night', c.you)}
+      ${line('What the site recommended', 'moneylines on that night\'s tickets, older ones included', c.recommended)}
+      ${line('Every recorded game', 'our model\'s winner pick', c.every)}
+      ${head('Our recommended picks')}
+      ${line('You took', 'alone or in a parlay', c.took)}
+      ${line('You turned down', 'on nights you bet', c.turnedDown)}
+      ${line('You sat out', 'nights with no bets', c.satOut)}</table></div>
+    <p class="muted pg-small">Expected = the wins the market's price implied. These nights gave us the idea, so they can't prove it. The test is nights from ${_pgDay(S.testFrom)}: ${T.took.n || T.turnedDown.n || T.satOut.n ? `took ${T.took.won} of ${T.took.n}, turned down ${T.turnedDown.won} of ${T.turnedDown.n}, sat out ${T.satOut.won} of ${T.satOut.n}` : 'none graded yet'}. Bets reported before tip: ${c.early.won} of ${c.early.n} won; the rest were reported after the games.${c.unreported.length ? ` Not reported yet, so not counted: ${c.unreported.map(_pgDay).join(', ')}.` : ''}</p>
+    <details class="pg-details"><summary>Night by night (${c.nights.length})</summary>
+      <div style="overflow-x:auto"><table class="parlay-legs pg-bets"><tr><th>Night</th><th>You</th><th>Took</th><th>Your own picks</th><th>Left</th><th class="num">Every game</th></tr>${nights}</table></div>
+      <p class="muted pg-small">Your own picks = moneylines you bet that weren't on a ticket that night. Left = recommended picks you didn't bet. Spec ${S.version}.</p></details>`;
 }
 
 // Research → Older tickets: tonight's older tickets, then all25-1's record ($25 on every parlay and leg).

@@ -7,6 +7,9 @@
 // tracked as flat straight bets under spec flat-1 (FLAT_SPEC.md). Tickets,
 // with DraftKings prices and the models' chances, stay in user-bets.js.
 // Hand-maintained: add a row per leg the user reports, never a result.
+// straight marks a leg also bet on its own (the user said which from Nov 8 on).
+// Nov 29 MEM: the user gave no price; +164 is FanDuel's at 3:38 PM ET, 16
+// minutes before they reported the bet.
 // ============================================================
 const SEASON_USER_LEGS = [
  {"date":"2026-11-04","gameId":"401909922","team":"PHI","opponent":"DET","side":"away","odds":118,"book":"FanDuel"},
@@ -38,13 +41,13 @@ const SEASON_USER_LEGS = [
  {"date":"2026-11-07","gameId":"401909941","team":"OKC","opponent":"WSH","side":"home","odds":-520,"book":"FanDuel"},
  {"date":"2026-11-07","gameId":"401909942","team":"GS","opponent":"ORL","side":"home","odds":-220,"book":"FanDuel"},
  {"date":"2026-11-07","gameId":"401909943","team":"HOU","opponent":"PHX","side":"away","odds":-270,"book":"FanDuel"},
- {"date":"2026-11-08","gameId":"401909945","team":"PHI","opponent":"CHI","side":"away","odds":-390,"book":"FanDuel"},
- {"date":"2026-11-08","gameId":"401909946","team":"DET","opponent":"LAL","side":"home","odds":-255,"book":"FanDuel"},
- {"date":"2026-11-08","gameId":"401909947","team":"MIN","opponent":"UTAH","side":"home","odds":-650,"book":"FanDuel"},
- {"date":"2026-11-08","gameId":"401909948","team":"DAL","opponent":"BKN","side":"home","odds":-290,"book":"FanDuel"},
- {"date":"2026-11-08","gameId":"401909949","team":"BOS","opponent":"MIL","side":"away","odds":-720,"book":"FanDuel"},
- {"date":"2026-11-08","gameId":"401909951","team":"MIA","opponent":"SAC","side":"away","odds":-405,"book":"FanDuel"},
- {"date":"2026-11-08","gameId":"401909950","team":"NO","opponent":"LAC","side":"away","odds":-120,"book":"FanDuel"},
+ {"date":"2026-11-08","gameId":"401909945","team":"PHI","opponent":"CHI","side":"away","odds":-390,"book":"FanDuel","straight":true},
+ {"date":"2026-11-08","gameId":"401909946","team":"DET","opponent":"LAL","side":"home","odds":-255,"book":"FanDuel","straight":true},
+ {"date":"2026-11-08","gameId":"401909947","team":"MIN","opponent":"UTAH","side":"home","odds":-650,"book":"FanDuel","straight":true},
+ {"date":"2026-11-08","gameId":"401909948","team":"DAL","opponent":"BKN","side":"home","odds":-290,"book":"FanDuel","straight":true},
+ {"date":"2026-11-08","gameId":"401909949","team":"BOS","opponent":"MIL","side":"away","odds":-720,"book":"FanDuel","straight":true},
+ {"date":"2026-11-08","gameId":"401909951","team":"MIA","opponent":"SAC","side":"away","odds":-405,"book":"FanDuel","straight":true},
+ {"date":"2026-11-08","gameId":"401909950","team":"NO","opponent":"LAC","side":"away","odds":-120,"book":"FanDuel","straight":true},
  {"date":"2026-11-09","gameId":"401909959","team":"GS","opponent":"NO","side":"home","odds":-590,"book":"FanDuel","straight":true},
  {"date":"2026-11-09","gameId":"401909954","team":"DET","opponent":"WSH","side":"home","odds":-460,"book":"FanDuel","straight":true},
  {"date":"2026-11-09","gameId":"401909958","team":"SA","opponent":"PHX","side":"away","odds":-375,"book":"FanDuel","straight":true},
@@ -53,6 +56,7 @@ const SEASON_USER_LEGS = [
  {"date":"2026-11-12","gameId":"401909976","team":"PHI","opponent":"TOR","side":"home","odds":-335,"book":"FanDuel","straight":true},
  {"date":"2026-11-12","gameId":"401909978","team":"MIN","opponent":"DAL","side":"home","odds":-230,"book":"FanDuel","straight":true},
  {"date":"2026-11-12","gameId":"401909979","team":"PHX","opponent":"CHA","side":"home","odds":-225,"book":"FanDuel","straight":true},
+ {"date":"2026-11-29","gameId":"401910051","team":"MEM","opponent":"LAL","side":"home","odds":164,"book":"FanDuel","straight":true},
  {"date":"2026-12-16","gameId":"401910123","team":"SA","opponent":"TOR","side":"away","odds":140,"book":"FanDuel","straight":true},
  {"date":"2026-12-16","gameId":"401910125","team":"MEM","opponent":"MIA","side":"home","odds":106,"book":"FanDuel","straight":true},
  {"date":"2026-12-16","gameId":"401910117","team":"BOS","opponent":"WSH","side":"home","odds":-483,"book":"FanDuel","straight":false},
