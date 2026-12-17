@@ -52,5 +52,10 @@ const SEASON_USER_LEGS = [
  {"date":"2026-11-11","gameId":"401909973","team":"ORL","opponent":"UTAH","side":"away","odds":-168,"book":"FanDuel","straight":true},
  {"date":"2026-11-12","gameId":"401909976","team":"PHI","opponent":"TOR","side":"home","odds":-335,"book":"FanDuel","straight":true},
  {"date":"2026-11-12","gameId":"401909978","team":"MIN","opponent":"DAL","side":"home","odds":-230,"book":"FanDuel","straight":true},
- {"date":"2026-11-12","gameId":"401909979","team":"PHX","opponent":"CHA","side":"home","odds":-225,"book":"FanDuel","straight":true}
+ {"date":"2026-11-12","gameId":"401909979","team":"PHX","opponent":"CHA","side":"home","odds":-225,"book":"FanDuel","straight":true},
+ {"date":"2026-12-16","gameId":"401910123","team":"SA","opponent":"TOR","side":"away","odds":140,"book":"FanDuel","straight":true},
+ {"date":"2026-12-16","gameId":"401910125","team":"MEM","opponent":"MIA","side":"home","odds":106,"book":"FanDuel","straight":true},
+ {"date":"2026-12-16","gameId":"401910117","team":"BOS","opponent":"WSH","side":"home","odds":-483,"book":"FanDuel","straight":false},
+ {"date":"2026-12-16","gameId":"401910127","team":"OKC","opponent":"SAC","side":"home","odds":-557,"book":"FanDuel","straight":false},
+ {"date":"2026-12-16","gameId":"401910128","team":"HOU","opponent":"MIL","side":"home","odds":-710,"book":"FanDuel","straight":false}
 ];

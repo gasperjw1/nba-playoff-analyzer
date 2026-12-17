@@ -198,7 +198,7 @@ function seasonUserBetsSummary(rows, bets, legsIn) {
   const book = (b) => (/^FanDuel/i.test(b.oddsSource || '') ? 'FanDuel' : 'DraftKings');
   const tickets = (bets || []).map(b => {
     const hits = b.legs.map(legHit), out = b.result && b.result.outcome ? b.result.outcome : hits.some(h => h === false) ? 'loss' : hits.every(h => h === true) ? 'win' : null;
-    return { kind: 'parlay', date: b.date, legs: b.legs.map((l, i) => ({ team: l.team, hit: hits[i] })), odds: b.americanOdds, book: book(b), hit: out === 'win' ? true : out === 'loss' ? false : null, void: out === 'void' };
+    return { kind: 'parlay', date: b.date, legs: b.legs.map((l, i) => ({ team: l.label || l.team, hit: hits[i] })), odds: b.americanOdds, book: book(b), hit: out === 'win' ? true : out === 'loss' ? false : null, void: out === 'void' };
   });
   const straights = (legsIn || []).filter(l => l.straight).map(l => ({ kind: 'straight', date: l.date, legs: [{ team: l.team, hit: legHit(l) }], odds: l.odds, book: l.book || 'FanDuel', hit: legHit(l), void: false }));
   const tally = (list) => { const g = list.filter(b => b.hit != null && !b.void && _flatMl(b.odds));

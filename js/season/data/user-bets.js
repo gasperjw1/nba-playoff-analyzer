@@ -9,6 +9,10 @@
 // A ticket logged before its games are final has result null and each
 // leg's hit and final null until it is graded; pPicks is the picks
 // engine's chance when the ticket was checked (parlay checker).
+// A "knower" leg is a player prop the ball-knower session named (the
+// user may lower the line): parts list each player line as a minimum
+// (2+ threes is min 2), graded by hand from the box score, with no model
+// chance. Profit boosts are noted on the ticket; odds stay un-boosted.
 // ============================================================
 const SEASON_USER_BETS = [
  {
@@ -837,5 +841,157 @@ const SEASON_USER_BETS = [
    }
   ],
   "result": null
+ },
+ {
+  "id": "season-2026-12-16-001",
+  "date": "2026-12-16",
+  "loggedAt": "2026-12-17T10:08:58.457Z",
+  "type": "parlay",
+  "stake": null,
+  "americanOdds": 394,
+  "oddsSource": "FanDuel prices the user took, un-boosted (reported 2026-12-17)",
+  "boost": "100% profit boost (FanDuel); odds above are un-boosted",
+  "note": "SA and MEM were also bet straight (user reported +216 / +175 shown; logged un-boosted at +140 / +106)",
+  "legs": [
+   {
+    "gameId": "401910123",
+    "team": "SA",
+    "opponent": "TOR",
+    "side": "away",
+    "market": "moneyline",
+    "odds": 140,
+    "dkClose": -142,
+    "pOurs": 0.6167,
+    "pMarket": 0.4748,
+    "hit": true,
+    "final": "SA 106 – TOR 93"
+   },
+   {
+    "gameId": "401910125",
+    "team": "MEM",
+    "opponent": "MIA",
+    "side": "home",
+    "market": "moneyline",
+    "odds": 106,
+    "dkClose": 107,
+    "pOurs": 0.5907,
+    "pMarket": 0.4675,
+    "hit": true,
+    "final": "MIA 106 – MEM 113"
+   }
+  ],
+  "result": {
+   "outcome": "win",
+   "legsHit": 2,
+   "settledAt": "2026-12-17T10:08:58.457Z"
+  }
+ },
+ {
+  "id": "season-2026-12-16-002",
+  "date": "2026-12-16",
+  "loggedAt": "2026-12-17T10:08:58.457Z",
+  "type": "parlay",
+  "stake": null,
+  "americanOdds": 277,
+  "oddsSource": "FanDuel prices the user took, un-boosted (reported 2026-12-17)",
+  "boost": "30% profit boost (FanDuel); odds above are un-boosted",
+  "note": "Prop legs from the ball-knower session (it named Coward and Anunoby at 3+ threes; the user took 2+)",
+  "legs": [
+   {
+    "gameId": "401910117",
+    "team": "BOS",
+    "opponent": "WSH",
+    "side": "home",
+    "market": "moneyline",
+    "odds": -483,
+    "dkClose": -374,
+    "pOurs": 0.8697,
+    "pMarket": 0.8113,
+    "hit": true,
+    "final": "WSH 114 – BOS 119"
+   },
+   {
+    "gameId": "401910127",
+    "team": "OKC",
+    "opponent": "SAC",
+    "side": "home",
+    "market": "moneyline",
+    "odds": -557,
+    "dkClose": -790,
+    "pOurs": 0.8925,
+    "pMarket": 0.8407,
+    "hit": true,
+    "final": "SAC 102 – OKC 113"
+   },
+   {
+    "gameId": "401910128",
+    "team": "HOU",
+    "opponent": "MIL",
+    "side": "home",
+    "market": "moneyline",
+    "odds": -710,
+    "dkClose": -1020,
+    "pOurs": 0.9051,
+    "pMarket": 0.8666,
+    "hit": true,
+    "final": "MIL 111 – HOU 122"
+   },
+   {
+    "gameId": "401910126",
+    "label": "Anunoby 2+ threes",
+    "market": "knower",
+    "odds": -221,
+    "pOurs": null,
+    "pMarket": null,
+    "parts": [
+     {
+      "player": "3934719",
+      "name": "OG Anunoby",
+      "team": "NY",
+      "stat": "fg3m",
+      "min": 2,
+      "actual": 2,
+      "hit": true
+     }
+    ],
+    "hit": true,
+    "final": "NY 114 – NO 113"
+   },
+   {
+    "gameId": "401910125",
+    "label": "Coward 2+ threes & Giannis 10+ reb",
+    "market": "knower",
+    "odds": -167,
+    "pOurs": null,
+    "pMarket": null,
+    "parts": [
+     {
+      "player": "4903027",
+      "name": "Cedric Coward",
+      "team": "MEM",
+      "stat": "fg3m",
+      "min": 2,
+      "actual": 2,
+      "hit": true
+     },
+     {
+      "player": "3032977",
+      "name": "Giannis Antetokounmpo",
+      "team": "MIA",
+      "stat": "reb",
+      "min": 10,
+      "actual": 20,
+      "hit": true
+     }
+    ],
+    "hit": true,
+    "final": "MIA 106 – MEM 113"
+   }
+  ],
+  "result": {
+   "outcome": "win",
+   "legsHit": 5,
+   "settledAt": "2026-12-17T10:08:58.457Z"
+  }
  }
 ];

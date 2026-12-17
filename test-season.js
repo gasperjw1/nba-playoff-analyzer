@@ -800,6 +800,13 @@ console.log('TEST 18: team priors + user bet log');
     // An open ticket (result null) is checked against its games and recorded P; a graded one against results too.
     const legsOk = b.legs.every(l => {
       const r = byId[l.gameId];
+      if (r && l.market === 'knower') {
+        // A ball-knower prop leg (one or more player lines in one game, priced as one leg): no model chance;
+        // each part hits at its minimum or better, and the leg hits only if every part does.
+        if (l.pOurs != null || !Array.isArray(l.parts) || !l.parts.length || !l.parts.every(p => [r.home, r.away].includes(p.team) && p.min > 0)) return false;
+        if (!b.result) return l.hit === null && l.parts.every(p => p.actual === null && p.hit === null);
+        return l.parts.every(p => (p.actual >= p.min) === p.hit) && l.hit === l.parts.every(p => p.hit);
+      }
       if (!r || ![r.home, r.away].includes(l.team) || (l.side === 'home') !== (r.home === l.team)) return false;
       if (l.market === 'prop') {
         // A prop leg: the props ledger's recorded projection for that player and game, graded on his line.
