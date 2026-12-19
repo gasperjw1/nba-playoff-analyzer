@@ -10,7 +10,7 @@ From 12-01 there is no parlay. Each call stands on its own as a straight bet; th
 ones I would actually put money on, in order, and those are graded won-lost beside the call record.
 The three parlays (11-27 to 11-30) stay in the record as they were.
 
-Record: live 26-17 (game 8-4, player 18-13) through 12-16, 1 void; 12-17 column pending (2 calls, 1 straight); straight bets (from 12-01) 2-5 with 1 void; prop parlays 0-3, retired 12-01. Retro (blind backfill, training only): 11-28 5-6 with 1 void; 12-01 4-3, straights 2-1; 12-03 to 12-15 (13 nights, written 12-16) 28-23 with 1 void (game 9-8, player 19-15), straights 17-14. See "Two weeks of backfill" after the 12-16 column.
+Record: live 27-18 (game 8-4, player 19-14) through 12-17, 1 void; 12-19 column pending (6 calls, 4 straights; no column 12-18); straight bets (from 12-01) 3-5 with 1 void; prop parlays 0-3, retired 12-01. Retro (blind backfill, training only): 11-28 5-6 with 1 void; 12-01 4-3, straights 2-1; 12-03 to 12-15 (13 nights, written 12-16) 28-23 with 1 void (game 9-8, player 19-15), straights 17-14. See "Two weeks of backfill" after the 12-16 column.
 
 ---
 
@@ -1637,3 +1637,58 @@ Live column, written before tip. Rules in force (journal, 'Two weeks of backfill
 **User bet (reported 14:35 ET).** Three-leg FanDuel parlay at +121: Camara 2+ threes, Flagg 25+ points, Zubac 8+ rebounds. Lower lines than the column: Camara one make under the bet line, Flagg at the call line, Zubac on a passed call at 8 instead of the 11.5 the book posts. FanDuel singles at the time: Camara over 1.5 -440, Flagg over 24.5 -200, Zubac over 7.5 -520, which multiply to about +119 fair; +121 paid is the fair price. Graded with the column.
 
 **Passes.** Blazers at Pacers: Side (Indiana on the second night says Portland; Portland without three guards says Indiana. The two reads cancel and the line has already moved a point toward the Portland read. Pass.) Blazers at Pacers: Zubac rebounds (13, 16, 8 his last three (the 8 in 24 minutes of a blowout): average 12.3, under three above the line.) Blazers at Pacers: Clingan rebounds (10, 12, 8: not three above.) Blazers at Pacers: Avdija threes (Attempts 10, 7, 4: falling.) Mavericks at 76ers: Side (Dallas on the second night without Washington and maybe Irving is a back-to-back-plus-absence read for Philadelphia, and the market moved three points on it before I read the slate. Philadelphia's four straight losses are form, which is not a reason either way. Pass as priced.) Mavericks at 76ers: Gafford rebounds (11, 11, 7: not three above.) Mavericks at 76ers: Embiid rebounds (8, 11, 9: not three above.) Mavericks at 76ers: Maxey threes (Attempts 4, 5, 5.) Hawks at Nuggets: Everything (Gordon traded yesterday and the line moved three points toward Atlanta on it; Jalen Johnson out for Atlanta pulls the other way. A Denver rotation I have not seen play against a Hawks team without its best player is no read. Jokic 4, 5, 5 rebounds fails the rule; no Hawk clears the attempts rule.)
+
+### Grading (DraftKings close from the ESPN odds feed)
+
+| # | Call | What happened | Grade |
+|---|---|---|---|
+| 1 | Camara 3+ threes (bet) | 6-10 from three, 18 points in 37 minutes | HIT |
+| 2 | Flagg 25+ (call) | 19 points on 7-20 in his first triple-double (19-13-10) | MISS |
+| – | Blazers at Pacers: Side (passed) | Portland by 8 outright with Haliburton out; the cancelling reads resolved toward the back-to-back, and the market had moved there (open -1.5, close -1.5 after a -2.5 midday) | – |
+| – | Blazers at Pacers: Zubac rebounds (passed) | 10 in 28 minutes: under the 11.5 line, so the pass was right on the real line | – |
+| – | Blazers at Pacers: Clingan rebounds (passed) | 9 | – |
+| – | Blazers at Pacers: Avdija threes (passed) | 1-8 | – |
+| – | Mavericks at 76ers: Side (passed) | Philadelphia by 3, no cover at 7.5; the three-point move was too much, not too little | – |
+| – | Mavericks at 76ers: Gafford rebounds (passed) | 8 | – |
+| – | Mavericks at 76ers: Embiid rebounds (passed) | 3, with 30 points | – |
+| – | Mavericks at 76ers: Maxey threes (passed) | 5-8 | – |
+| – | Hawks at Nuggets: Everything (passed) | Atlanta from 19 down outright; Denver 24 hours after the Gordon trade with a thin rotation; Jokic 29 and 11 | – |
+
+Night 1-1 (player 1-1, no game calls). Straights 1-0. Live record 27-18, straights 3-5. User parlay (+121) lost on the Flagg leg: Camara 6 threes and Zubac 10 rebounds hit, Flagg 19.
+
+### Review
+
+Camara's six threes is the attempts rule doing what it is for: with three guards out the volume was his (10 attempts again) and the shooting came with it. The threes family is 14-9.
+
+Flagg at 19 is why points calls are never bets: a 7-20 night on the second night in 39 minutes, and he still filled the box (13 rebounds, 10 assists). The user's parlay died on this leg alone; the two legs built on rules (Camara, Zubac at 8) both hit. Points are the leg to leave off a ticket.
+
+Zubac 10 rebounds: the pass at 11.5 was right and the user's 8+ was right. The line matters more than the player; the column should carry the real line, which I now pull before writing.
+
+All three sides passed and all three results were against the morning number in some way: Portland won outright as the side both reads nearly cancelled on, Philadelphia failed to cover the moved line, Denver lost outright. Nothing to learn beyond the rule that a line that has already moved on my read is not mine to bet.
+
+---
+
+## 2026-12-19 — Saturday column: three games (Blazers at Hornets tipped before writing)
+
+Live column, written late: Blazers at Hornets tipped at 6:00 ET before I sat down, so it gets no calls and no grade. Three games remain. Rules 1-7 in force; from tonight every player call is written against the book's actual line, pulled before the call (rebounds already required this from 12-17; threes now do too, after Camara and Bane showed that the 2.5 and 3.5 lines are different bets). No column was written Friday 12-18.
+
+### What I read
+
+- Magic at Hawks (ATL -3.5, opened -4.5; 217.5). Orlando is on the second night after winning at Brooklyn (Suggs 45; Bane 2-8 from three after 7-11 and 4-8; da Silva 3-9, 1-9, 3-8). Banchero and Wagner remain out. Atlanta last played Thursday, beat Denver from 19 down; Jalen Johnson, McCollum and now Wiggins out, so Alexander-Walker (32 on 23 shots, 5-12 from three) and Flemings carry it. Daniels 15, 15, 11 rebounds; the book has him at 8.5. Okongwu 5-12, 4-8, 3-8 from three, the makes falling. The line moved a point toward Orlando against the back-to-back read.
+- Bulls at Mavericks (DAL -5.5, opened -6.5; 227.5). Chicago on the second night after winning at San Antonio, with Powell, Williams, Smith, Jones and Essengue all day-to-day on the evening report. Dallas rested since Thursday; Irving and Washington out. The line moved a point toward Chicago against the back-to-back read. Flagg 35, 35, 19 and the book has him at 29.5; Giddey 8, 10, 10 rebounds against a 7.5 line is 1.8 above; Powell's attempts 11, 5, 8.
+- Lakers at Nuggets (DEN -7.5, opened -2.5; 231.5). Doncic and LeBron are both out and the line moved five points on it. Reaves 31, 35, 35 points with 1-9, 5-10, 6-11 from three; tonight he is the only creator. Denver two days after the Gordon trade: Brazile out, Hachimura and Jones in; Jokic 5, 5, 11 rebounds against an 11.5 line; Murray's attempts 8, 5, 12. Kessler 10, 12, 8 against 11.5.
+
+### Calls (DraftKings sides at 18:25 ET (ESPN odds feed); player prices FanDuel and DraftKings at 18:30 ET (The Odds API); evening injury report)
+
+| # | Game | Call | Conf. | Why |
+|---|---|---|---|---|
+| 1 | Magic at Hawks (ATL -3.5 (opened -4.5), total 217.5) | Daniels 9+ rebounds (book line 8.5; FanDuel -102, DraftKings +101) | like | 15, 15, 11 his last three, average 5 above the line, spread 3.5. With Johnson and Wiggins out the forward minutes are his. Clears the rebound rule with room. |
+| 2 | Magic at Hawks (ATL -3.5 (opened -4.5), total 217.5) | da Silva 3+ made threes (book line 2.5; FanDuel -154, DraftKings -143) | like | 3-8, 1-9, 3-9: eight or more attempts each night as a starter with Wagner and Banchero out, makes 3, 1, 3 which is noisy, not falling. Clears the attempts rule; the 1-9 is the risk the price already carries. Second night for Orlando. |
+| 3 | Magic at Hawks (ATL -3.5 (opened -4.5), total 217.5) | Alexander-Walker 4+ made threes (book line 3.5; FanDuel +114, DraftKings +115) | lean | 3-8, 3-9, 5-12: attempts rising with three starters out, makes 3, 3, 5 rising. At 3.5 the book wants four, and he has done it once in three; the plus price is why this is a lean and the last bet, not the first. |
+| 4 | Magic at Hawks (ATL -3.5 (opened -4.5), total 217.5) | Bane 4+ made threes (book line 3.5; FanDuel -113) | lean | 4-8, 7-11, 2-8: attempts clear the rule, but the line is 3.5 and he is on the second night after a 2-8. A call, not a bet; the 2.5 alt at -290 is too short for the family's 61 percent. |
+| 5 | Lakers at Nuggets (DEN -7.5 (opened -2.5), total 231.5) | Reaves 3+ made threes (book line 2.5; FanDuel -156, DraftKings -158) | like | 1-9, 5-10, 6-11: nine or more attempts each night and tonight Doncic and LeBron are both out, so the attempts only go up. Makes rising. Clears the attempts rule. Not on the report. |
+| 6 | Lakers at Nuggets (DEN -7.5 (opened -2.5), total 231.5) | Reaves over 28.5 points (FanDuel +100, DraftKings -114) | like | 31, 35, 35 with Doncic playing; without Doncic and LeBron the usage is his alone. Points call, so a call, not a bet. |
+
+**Straight bets, in order:** Daniels 9+ rebounds (book line 8.5; FanDuel -102, DraftKings +101); Reaves 3+ made threes (book line 2.5; FanDuel -156, DraftKings -158); da Silva 3+ made threes (book line 2.5; FanDuel -154, DraftKings -143); Alexander-Walker 4+ made threes (book line 3.5; FanDuel +114, DraftKings +115). Daniels 9+ rebounds (DraftKings +101) first: five above the line in a 3.5-point game. Reaves 3+ threes (FanDuel -156) and da Silva 3+ threes (DraftKings -143) clear the attempts rule at the book's 2.5 line. Alexander-Walker 4+ (FanDuel +114) is the fourth and a lean: the rule finds his volume, the 3.5 line is the book's, and the plus price is the only reason it is on the ticket. Bane 4+ and Reaves points are calls.
+
+**Passes.** Blazers at Hornets: Everything (Tipped before the column was written. No calls, no grade.) Magic at Hawks: Side (Orlando on the second night says Atlanta; the line moved a point toward Orlando against that read. Pass by rule.) Magic at Hawks: Okongwu threes (5-12, 4-8, 3-8: attempts clear, makes falling. The rule says pass even at +162.) Magic at Hawks: Bitadze rebounds (7, 9, 12 against 8.5: not three above.) Bulls at Mavericks: Side (Chicago on the second night with five day-to-days says Dallas; the line moved a point toward Chicago against it. Pass by rule.) Bulls at Mavericks: Flagg points (35, 35, 19 and the book has him at 29.5. Points are never bets, and 19 on Thursday makes this no call either.) Bulls at Mavericks: Giddey rebounds (8, 10, 10 against 7.5: 1.8 above, not three.) Bulls at Mavericks: Powell threes (Attempts 11, 5, 8 and day-to-day.) Lakers at Nuggets: Side (Lakers without Doncic and LeBron is the absence read of the night and the line moved five points on it before I read it. Reaves is still a creator, so the lone-engine fade does not apply cleanly either. Pass as priced.) Lakers at Nuggets: Jokic rebounds (5, 5, 11 against 11.5.) Lakers at Nuggets: Kessler rebounds (10, 12, 8 against 11.5.) Lakers at Nuggets: Murray threes (Attempts 8, 5, 12.)
