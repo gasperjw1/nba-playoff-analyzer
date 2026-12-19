@@ -1,5 +1,5 @@
 // ============================================================
-// SEASON BACKFILL — the games the daily record did not record before tip (Nov 19–25, Nov 28, Nov 30–Dec 1, Dec 4–8, Dec 10, Dec 15)
+// SEASON BACKFILL — the games the daily record did not record before tip (Nov 19–25, Nov 28, Nov 30–Dec 1, Dec 4–8, Dec 10, Dec 15, Dec 18)
 // ============================================================
 // Nov 19–25 and Nov 28 written by one-off scripts (2026-11-26, 2026-11-29); Dec 1 from the 6:04 PM
 // snapshot as a 6:05 PM run (2026-12-02); Nov 30, Dec 4 and later by backfill-day.js (from 2026-12-05,
@@ -10,11 +10,11 @@
 // Do not hand-edit.
 // ============================================================
 const SEASON_BACKFILL = {
- "note": "Reconstructed after the fact for the games the daily record did not record before tip (Nov 19–25, Nov 28, Nov 30–Dec 1, Dec 4–8, Dec 10, Dec 15). Display only: no live score, ticket record or tracker counts these rows.",
+ "note": "Reconstructed after the fact for the games the daily record did not record before tip (Nov 19–25, Nov 28, Nov 30–Dec 1, Dec 4–8, Dec 10, Dec 15, Dec 18). Display only: no live score, ticket record or tracker counts these rows.",
  "method": "Model: replay-9 (engine 2026-11-07.rotcap), box scores before the day and the official injury report 60+ minutes before tip. Price: DraftKings close, standing in for the record-time price. Tickets: the frozen pitch-1/pitch-2/pitch-3/flat-1 code on that slate, \"recorded\" one hour before the first tip. pWalk: Claude's day-by-day pick, written before each day's results were fetched (WALK_2026-11-19_25.md). Dec 1 (night.method \"snapshot\"): not the replay — the 6:04 PM NB.AI snapshot run through the --record code path as of 6:05 PM ET, with the official injury report out by then, priced at the snapshot's DraftKings line. Nights with night.method \"replay-auto\" (backfill-day.js, from 2026-12-05): the same replay-9 method for any finished game the record missed, added on the next daily run; tickets over the missed games only — pitch-3, pitch-4 and flat-1 (pitch-1 and pitch-2 need the feed's slate and are not rebuilt).",
- "generatedAt": "2026-12-16T17:59:21.082Z",
+ "generatedAt": "2026-12-19T19:47:40.703Z",
  "from": "2026-11-19",
- "to": "2026-12-15",
+ "to": "2026-12-18",
  "rows": [
   {
    "id": "401910019",
@@ -5352,6 +5352,618 @@ const SEASON_BACKFILL = {
      "total": 230.5
     }
    }
+  },
+  {
+   "id": "401910133",
+   "date": "2026-12-18",
+   "tip": "2026-12-19T00:00Z",
+   "home": "CHA",
+   "away": "OKC",
+   "pOurs": null,
+   "marginOurs": null,
+   "pOursClean": 0.358,
+   "marginOursClean": -4.55,
+   "totalOurs": 213.9,
+   "pOursReport": 0.358,
+   "pOursMorning": 0.358,
+   "pOursEve": 0.358,
+   "pMarket": 0.4014,
+   "mlHome": 139,
+   "mlAway": -166,
+   "spreadHome": 3.5,
+   "totalMarket": 210.5,
+   "book": "DraftKings",
+   "trust": {
+    "side": "away",
+    "edge": 0.0179,
+    "driver": "fit",
+    "rule": null
+   },
+   "pWalk": null,
+   "walkNote": null,
+   "source": "backfill",
+   "engine": "2026-11-07.rotcap",
+   "replaySpec": "replay-9",
+   "recordedAt": "2026-12-18T23:00:00.000Z",
+   "report": "Injury-Report_2026-12-18_06_00PM.pdf",
+   "result": {
+    "homeScore": 121,
+    "awayScore": 109
+   },
+   "close": {
+    "mlHome": 139,
+    "mlAway": -166,
+    "spreadHome": 3.5,
+    "total": 210.5,
+    "book": "DraftKings",
+    "open": {
+     "mlHome": 127,
+     "mlAway": -151,
+     "spreadHome": 3.5,
+     "total": 213.5
+    }
+   }
+  },
+  {
+   "id": "401910135",
+   "date": "2026-12-18",
+   "tip": "2026-12-19T00:00Z",
+   "home": "WSH",
+   "away": "NY",
+   "pOurs": null,
+   "marginOurs": null,
+   "pOursClean": 0.2208,
+   "marginOursClean": -9.62,
+   "totalOurs": 219.8,
+   "pOursReport": 0.2208,
+   "pOursMorning": 0.2821,
+   "pOursEve": 0.2821,
+   "pMarket": 0.2489,
+   "mlHome": 286,
+   "mlAway": -358,
+   "spreadHome": 9.5,
+   "totalMarket": 222.5,
+   "book": "DraftKings",
+   "trust": {
+    "side": "away",
+    "edge": -0.0025,
+    "driver": "change",
+    "rule": null
+   },
+   "pWalk": null,
+   "walkNote": null,
+   "source": "backfill",
+   "engine": "2026-11-07.rotcap",
+   "replaySpec": "replay-9",
+   "recordedAt": "2026-12-18T23:00:00.000Z",
+   "report": "Injury-Report_2026-12-18_06_00PM.pdf",
+   "result": {
+    "homeScore": 108,
+    "awayScore": 105
+   },
+   "close": {
+    "mlHome": 286,
+    "mlAway": -358,
+    "spreadHome": 9.5,
+    "total": 222.5,
+    "book": "DraftKings",
+    "open": {
+     "mlHome": 219,
+     "mlAway": -268,
+     "spreadHome": 7.5,
+     "total": 219.5
+    }
+   }
+  },
+  {
+   "id": "401910139",
+   "date": "2026-12-18",
+   "tip": "2026-12-19T00:00Z",
+   "home": "TOR",
+   "away": "GS",
+   "pOurs": null,
+   "marginOurs": null,
+   "pOursClean": 0.5525,
+   "marginOursClean": 1.65,
+   "totalOurs": 222.4,
+   "pOursReport": 0.5525,
+   "pOursMorning": 0.5376,
+   "pOursEve": 0.5376,
+   "pMarket": 0.4286,
+   "mlHome": 124,
+   "mlAway": -147,
+   "spreadHome": 2.5,
+   "totalMarket": 227.5,
+   "book": "DraftKings",
+   "trust": {
+    "side": "home",
+    "edge": 0.1061,
+    "driver": "prior",
+    "rule": "R1"
+   },
+   "pWalk": null,
+   "walkNote": null,
+   "source": "backfill",
+   "engine": "2026-11-07.rotcap",
+   "replaySpec": "replay-9",
+   "recordedAt": "2026-12-18T23:00:00.000Z",
+   "report": "Injury-Report_2026-12-18_06_00PM.pdf",
+   "result": {
+    "homeScore": 115,
+    "awayScore": 112
+   },
+   "close": {
+    "mlHome": 124,
+    "mlAway": -147,
+    "spreadHome": 2.5,
+    "total": 227.5,
+    "book": "DraftKings",
+    "open": {
+     "mlHome": -116,
+     "mlAway": -102,
+     "spreadHome": -1.5,
+     "total": 222.5
+    }
+   }
+  },
+  {
+   "id": "401910136",
+   "date": "2026-12-18",
+   "tip": "2026-12-19T00:30Z",
+   "home": "BOS",
+   "away": "UTAH",
+   "pOurs": null,
+   "marginOurs": null,
+   "pOursClean": 0.8827,
+   "marginOursClean": 14.86,
+   "totalOurs": 222.6,
+   "pOursReport": 0.8827,
+   "pOursMorning": 0.8805,
+   "pOursEve": 0.8805,
+   "pMarket": 0.8207,
+   "mlHome": -585,
+   "mlAway": 436,
+   "spreadHome": -12.5,
+   "totalMarket": 225.5,
+   "book": "DraftKings",
+   "trust": {
+    "side": "home",
+    "edge": 0.0287,
+    "driver": null,
+    "rule": null
+   },
+   "pWalk": null,
+   "walkNote": null,
+   "source": "backfill",
+   "engine": "2026-11-07.rotcap",
+   "replaySpec": "replay-9",
+   "recordedAt": "2026-12-18T23:00:00.000Z",
+   "report": "Injury-Report_2026-12-18_06_30PM.pdf",
+   "result": {
+    "homeScore": 144,
+    "awayScore": 129
+   },
+   "close": {
+    "mlHome": -585,
+    "mlAway": 436,
+    "spreadHome": -12.5,
+    "total": 225.5,
+    "book": "DraftKings",
+    "open": {
+     "mlHome": -780,
+     "mlAway": 544,
+     "spreadHome": -13.5,
+     "total": 221.5
+    }
+   }
+  },
+  {
+   "id": "401910137",
+   "date": "2026-12-18",
+   "tip": "2026-12-19T00:30Z",
+   "home": "BKN",
+   "away": "ORL",
+   "pOurs": null,
+   "marginOurs": null,
+   "pOursClean": 0.4575,
+   "marginOursClean": -1.33,
+   "totalOurs": 221.6,
+   "pOursReport": 0.4575,
+   "pOursMorning": 0.4231,
+   "pOursEve": 0.4231,
+   "pMarket": 0.4304,
+   "mlHome": 123,
+   "mlAway": -146,
+   "spreadHome": 2.5,
+   "totalMarket": 215.5,
+   "book": "DraftKings",
+   "trust": {
+    "side": "home",
+    "edge": 0.0091,
+    "driver": "change",
+    "rule": null
+   },
+   "pWalk": null,
+   "walkNote": null,
+   "source": "backfill",
+   "engine": "2026-11-07.rotcap",
+   "replaySpec": "replay-9",
+   "recordedAt": "2026-12-18T23:00:00.000Z",
+   "report": "Injury-Report_2026-12-18_06_30PM.pdf",
+   "result": {
+    "homeScore": 97,
+    "awayScore": 101
+   },
+   "close": {
+    "mlHome": 123,
+    "mlAway": -146,
+    "spreadHome": 2.5,
+    "total": 215.5,
+    "book": "DraftKings",
+    "open": {
+     "mlHome": 121,
+     "mlAway": -143,
+     "spreadHome": 2.5,
+     "total": 215.5
+    }
+   }
+  },
+  {
+   "id": "401910138",
+   "date": "2026-12-18",
+   "tip": "2026-12-19T00:30Z",
+   "home": "DET",
+   "away": "CLE",
+   "pOurs": null,
+   "marginOurs": null,
+   "pOursClean": 0.5902,
+   "marginOursClean": 2.85,
+   "totalOurs": 223.3,
+   "pOursReport": 0.5902,
+   "pOursMorning": 0.5986,
+   "pOursEve": 0.5986,
+   "pMarket": 0.49,
+   "mlHome": -104,
+   "mlAway": -113,
+   "spreadHome": 1.5,
+   "totalMarket": 222.5,
+   "book": "DraftKings",
+   "trust": {
+    "side": "home",
+    "edge": 0.0804,
+    "driver": "current",
+    "rule": null
+   },
+   "pWalk": null,
+   "walkNote": null,
+   "source": "backfill",
+   "engine": "2026-11-07.rotcap",
+   "replaySpec": "replay-9",
+   "recordedAt": "2026-12-18T23:00:00.000Z",
+   "report": "Injury-Report_2026-12-18_06_30PM.pdf",
+   "result": {
+    "homeScore": 118,
+    "awayScore": 109
+   },
+   "close": {
+    "mlHome": -104,
+    "mlAway": -113,
+    "spreadHome": 1.5,
+    "total": 222.5,
+    "book": "DraftKings",
+    "open": {
+     "mlHome": -115,
+     "mlAway": -103,
+     "spreadHome": -1.5,
+     "total": 223.5
+    }
+   }
+  },
+  {
+   "id": "401910134",
+   "date": "2026-12-18",
+   "tip": "2026-12-19T01:00Z",
+   "home": "MIA",
+   "away": "LAC",
+   "pOurs": null,
+   "marginOurs": null,
+   "pOursClean": 0.7742,
+   "marginOursClean": 9.41,
+   "totalOurs": 228.2,
+   "pOursReport": 0.7742,
+   "pOursMorning": 0.8017,
+   "pOursEve": 0.8017,
+   "pMarket": 0.7616,
+   "mlHome": -382,
+   "mlAway": 303,
+   "spreadHome": -9.5,
+   "totalMarket": 232.5,
+   "book": "DraftKings",
+   "trust": {
+    "side": "home",
+    "edge": -0.0183,
+    "driver": null,
+    "rule": null
+   },
+   "pWalk": null,
+   "walkNote": null,
+   "source": "backfill",
+   "engine": "2026-11-07.rotcap",
+   "replaySpec": "replay-9",
+   "recordedAt": "2026-12-18T23:00:00.000Z",
+   "report": "Injury-Report_2026-12-18_07_00PM.pdf",
+   "result": {
+    "homeScore": 117,
+    "awayScore": 106
+   },
+   "close": {
+    "mlHome": -382,
+    "mlAway": 303,
+    "spreadHome": -9.5,
+    "total": 232.5,
+    "book": "DraftKings",
+    "open": {
+     "mlHome": -516,
+     "mlAway": 392,
+     "spreadHome": -11.5,
+     "total": 228.5
+    }
+   }
+  },
+  {
+   "id": "401910140",
+   "date": "2026-12-18",
+   "tip": "2026-12-19T01:00Z",
+   "home": "MEM",
+   "away": "HOU",
+   "pOurs": null,
+   "marginOurs": null,
+   "pOursClean": 0.3896,
+   "marginOursClean": -3.5,
+   "totalOurs": 226.6,
+   "pOursReport": 0.3896,
+   "pOursMorning": 0.3866,
+   "pOursEve": 0.3866,
+   "pMarket": 0.3466,
+   "mlHome": 177,
+   "mlAway": -213,
+   "spreadHome": 5.5,
+   "totalMarket": 222.5,
+   "book": "DraftKings",
+   "trust": {
+    "side": "home",
+    "edge": 0.0286,
+    "driver": "fit",
+    "rule": null
+   },
+   "pWalk": null,
+   "walkNote": null,
+   "source": "backfill",
+   "engine": "2026-11-07.rotcap",
+   "replaySpec": "replay-9",
+   "recordedAt": "2026-12-18T23:00:00.000Z",
+   "report": "Injury-Report_2026-12-18_07_00PM.pdf",
+   "result": {
+    "homeScore": 104,
+    "awayScore": 131
+   },
+   "close": {
+    "mlHome": 177,
+    "mlAway": -213,
+    "spreadHome": 5.5,
+    "total": 222.5,
+    "book": "DraftKings",
+    "open": {
+     "mlHome": 133,
+     "mlAway": -158,
+     "spreadHome": 3.5,
+     "total": 222.5
+    }
+   }
+  },
+  {
+   "id": "401910141",
+   "date": "2026-12-18",
+   "tip": "2026-12-19T01:00Z",
+   "home": "MIL",
+   "away": "PHX",
+   "pOurs": null,
+   "marginOurs": null,
+   "pOursClean": 0.315,
+   "marginOursClean": -6.02,
+   "totalOurs": 227.5,
+   "pOursReport": 0.315,
+   "pOursMorning": 0.3422,
+   "pOursEve": 0.3422,
+   "pMarket": 0.2992,
+   "mlHome": 221,
+   "mlAway": -270,
+   "spreadHome": 7.5,
+   "totalMarket": 223.5,
+   "book": "DraftKings",
+   "trust": {
+    "side": "home",
+    "edge": 0.0035,
+    "driver": "absent",
+    "rule": null
+   },
+   "pWalk": null,
+   "walkNote": null,
+   "source": "backfill",
+   "engine": "2026-11-07.rotcap",
+   "replaySpec": "replay-9",
+   "recordedAt": "2026-12-18T23:00:00.000Z",
+   "report": "Injury-Report_2026-12-18_07_00PM.pdf",
+   "result": {
+    "homeScore": 113,
+    "awayScore": 119
+   },
+   "close": {
+    "mlHome": 221,
+    "mlAway": -270,
+    "spreadHome": 7.5,
+    "total": 223.5,
+    "book": "DraftKings",
+    "open": {
+     "mlHome": 198,
+     "mlAway": -240,
+     "spreadHome": 6.5,
+     "total": 227.5
+    }
+   }
+  },
+  {
+   "id": "401910142",
+   "date": "2026-12-18",
+   "tip": "2026-12-19T01:00Z",
+   "home": "MIN",
+   "away": "LAL",
+   "pOurs": null,
+   "marginOurs": null,
+   "pOursClean": 0.6089,
+   "marginOursClean": 3.46,
+   "totalOurs": 225.5,
+   "pOursReport": 0.6089,
+   "pOursMorning": 0.5863,
+   "pOursEve": 0.5863,
+   "pMarket": 0.511,
+   "mlHome": -114,
+   "mlAway": -104,
+   "spreadHome": -1.5,
+   "totalMarket": 225.5,
+   "book": "DraftKings",
+   "trust": {
+    "side": "home",
+    "edge": 0.0762,
+    "driver": "current",
+    "rule": null
+   },
+   "pWalk": null,
+   "walkNote": null,
+   "source": "backfill",
+   "engine": "2026-11-07.rotcap",
+   "replaySpec": "replay-9",
+   "recordedAt": "2026-12-18T23:00:00.000Z",
+   "report": "Injury-Report_2026-12-18_07_00PM.pdf",
+   "result": {
+    "homeScore": 116,
+    "awayScore": 131
+   },
+   "close": {
+    "mlHome": -114,
+    "mlAway": -104,
+    "spreadHome": -1.5,
+    "total": 225.5,
+    "book": "DraftKings",
+    "open": {
+     "mlHome": -111,
+     "mlAway": -107,
+     "spreadHome": -1.5,
+     "total": 224.5
+    }
+   }
+  },
+  {
+   "id": "401910143",
+   "date": "2026-12-18",
+   "tip": "2026-12-19T01:00Z",
+   "home": "NO",
+   "away": "SAC",
+   "pOurs": null,
+   "marginOurs": null,
+   "pOursClean": 0.7715,
+   "marginOursClean": 9.3,
+   "totalOurs": 230.9,
+   "pOursReport": 0.7715,
+   "pOursMorning": 0.7724,
+   "pOursEve": 0.7724,
+   "pMarket": 0.7254,
+   "mlHome": -308,
+   "mlAway": 250,
+   "spreadHome": -8.5,
+   "totalMarket": 232.5,
+   "book": "DraftKings",
+   "trust": {
+    "side": "home",
+    "edge": 0.0166,
+    "driver": "aging",
+    "rule": null
+   },
+   "pWalk": null,
+   "walkNote": null,
+   "source": "backfill",
+   "engine": "2026-11-07.rotcap",
+   "replaySpec": "replay-9",
+   "recordedAt": "2026-12-18T23:00:00.000Z",
+   "report": "Injury-Report_2026-12-18_07_00PM.pdf",
+   "result": {
+    "homeScore": 112,
+    "awayScore": 123
+   },
+   "close": {
+    "mlHome": -308,
+    "mlAway": 250,
+    "spreadHome": -8.5,
+    "total": 232.5,
+    "book": "DraftKings",
+    "open": {
+     "mlHome": -358,
+     "mlAway": 285,
+     "spreadHome": -8.5,
+     "total": 232.5
+    }
+   }
+  },
+  {
+   "id": "401910144",
+   "date": "2026-12-18",
+   "tip": "2026-12-19T01:00Z",
+   "home": "SA",
+   "away": "CHI",
+   "pOurs": null,
+   "marginOurs": null,
+   "pOursClean": 0.8711,
+   "marginOursClean": 14.14,
+   "totalOurs": 228,
+   "pOursReport": 0.8711,
+   "pOursMorning": 0.8706,
+   "pOursEve": 0.8706,
+   "pMarket": 0.8233,
+   "mlHome": -598,
+   "mlAway": 444,
+   "spreadHome": -12.5,
+   "totalMarket": 224.5,
+   "book": "DraftKings",
+   "trust": {
+    "side": "home",
+    "edge": 0.0144,
+    "driver": "change",
+    "rule": null
+   },
+   "pWalk": null,
+   "walkNote": null,
+   "source": "backfill",
+   "engine": "2026-11-07.rotcap",
+   "replaySpec": "replay-9",
+   "recordedAt": "2026-12-18T23:00:00.000Z",
+   "report": "Injury-Report_2026-12-18_07_00PM.pdf",
+   "result": {
+    "homeScore": 107,
+    "awayScore": 111
+   },
+   "close": {
+    "mlHome": -598,
+    "mlAway": 444,
+    "spreadHome": -12.5,
+    "total": 224.5,
+    "book": "DraftKings",
+    "open": {
+     "mlHome": -680,
+     "mlAway": 492,
+     "spreadHome": -13.5,
+     "total": 225.5
+    }
+   }
   }
  ],
  "nights": [
@@ -9454,6 +10066,287 @@ const SEASON_BACKFILL = {
      "hit": true
     }
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "recordedAt": "2026-12-18T23:00:00.000Z",
+   "method": "replay-auto",
+   "note": "The daily record did not run before tip. Rebuilt by backfill-day.js on 2026-12-19: the replay-9 prediction for the 12 missed games with the injury report 60+ minutes before tip, priced at DraftKings' close; tickets over those games only (pitch-1 and pitch-2 not rebuilt).",
+   "pitch1": [],
+   "pitch2": null,
+   "pitch3": {
+    "legs": [
+     {
+      "date": "2026-12-18",
+      "gameId": "401910139",
+      "matchup": "GS @ TOR",
+      "tip": "2026-12-19T00:00Z",
+      "team": "TOR",
+      "opp": "GS",
+      "side": "home",
+      "tier": "8+",
+      "pModel": 0.5525,
+      "pFeed": null,
+      "pMarket": 0.4286,
+      "edge": 0.1239,
+      "odds": 124,
+      "close": 124,
+      "pClose": 0.4286,
+      "hours": 1,
+      "source": "backfill",
+      "hit": true
+     },
+     {
+      "date": "2026-12-18",
+      "gameId": "401910136",
+      "matchup": "UTAH @ BOS",
+      "tip": "2026-12-19T00:30Z",
+      "team": "BOS",
+      "opp": "UTAH",
+      "side": "home",
+      "tier": "5–8",
+      "pModel": 0.8827,
+      "pFeed": null,
+      "pMarket": 0.8207,
+      "edge": 0.062,
+      "odds": -585,
+      "close": -585,
+      "pClose": 0.8207,
+      "hours": 1.5,
+      "source": "backfill",
+      "hit": true
+     },
+     {
+      "date": "2026-12-18",
+      "gameId": "401910138",
+      "matchup": "CLE @ DET",
+      "tip": "2026-12-19T00:30Z",
+      "team": "DET",
+      "opp": "CLE",
+      "side": "home",
+      "tier": "8+",
+      "pModel": 0.5902,
+      "pFeed": null,
+      "pMarket": 0.49,
+      "edge": 0.1002,
+      "odds": -104,
+      "close": -104,
+      "pClose": 0.49,
+      "hours": 1.5,
+      "source": "backfill",
+      "hit": true
+     },
+     {
+      "date": "2026-12-18",
+      "gameId": "401910142",
+      "matchup": "LAL @ MIN",
+      "tip": "2026-12-19T01:00Z",
+      "team": "MIN",
+      "opp": "LAL",
+      "side": "home",
+      "tier": "8+",
+      "pModel": 0.6089,
+      "pFeed": null,
+      "pMarket": 0.511,
+      "edge": 0.0979,
+      "odds": -114,
+      "close": -114,
+      "pClose": 0.511,
+      "hours": 2,
+      "source": "backfill",
+      "hit": false
+     }
+    ],
+    "pair": {
+     "date": "2026-12-18",
+     "legs": [
+      {
+       "date": "2026-12-18",
+       "gameId": "401910139",
+       "matchup": "GS @ TOR",
+       "tip": "2026-12-19T00:00Z",
+       "team": "TOR",
+       "opp": "GS",
+       "side": "home",
+       "tier": "8+",
+       "pModel": 0.5525,
+       "pFeed": null,
+       "pMarket": 0.4286,
+       "edge": 0.1239,
+       "odds": 124,
+       "close": 124,
+       "pClose": 0.4286,
+       "hours": 1,
+       "source": "backfill",
+       "hit": true
+      },
+      {
+       "date": "2026-12-18",
+       "gameId": "401910138",
+       "matchup": "CLE @ DET",
+       "tip": "2026-12-19T00:30Z",
+       "team": "DET",
+       "opp": "CLE",
+       "side": "home",
+       "tier": "8+",
+       "pModel": 0.5902,
+       "pFeed": null,
+       "pMarket": 0.49,
+       "edge": 0.1002,
+       "odds": -104,
+       "close": -104,
+       "pClose": 0.49,
+       "hours": 1.5,
+       "source": "backfill",
+       "hit": true
+      }
+     ],
+     "pModel": 0.3261,
+     "pMarket": 0.21,
+     "odds": 339,
+     "close": 339,
+     "hit": true
+    }
+   },
+   "pitch4": {
+    "calls": [
+     {
+      "date": "2026-12-18",
+      "gameId": "401910139",
+      "matchup": "GS @ TOR",
+      "tip": "2026-12-19T00:00Z",
+      "team": "TOR",
+      "opp": "GS",
+      "side": "home",
+      "odds": 124,
+      "pModel": 0.5525,
+      "pMarket": 0.4286,
+      "gap": 0.1239,
+      "rule": "R1",
+      "avoid": false,
+      "pClose": 0.4286,
+      "hit": true
+     },
+     {
+      "date": "2026-12-18",
+      "gameId": "401910138",
+      "matchup": "CLE @ DET",
+      "tip": "2026-12-19T00:30Z",
+      "team": "DET",
+      "opp": "CLE",
+      "side": "home",
+      "odds": -104,
+      "pModel": 0.5902,
+      "pMarket": 0.49,
+      "gap": 0.1002,
+      "rule": null,
+      "avoid": false,
+      "pClose": 0.49,
+      "hit": true
+     }
+    ],
+    "shadow": [
+     {
+      "date": "2026-12-18",
+      "gameId": "401910139",
+      "matchup": "GS @ TOR",
+      "tip": "2026-12-19T00:00Z",
+      "team": "TOR",
+      "opp": "GS",
+      "side": "home",
+      "odds": 124,
+      "pModel": 0.5525,
+      "pMarket": 0.4286,
+      "gap": 0.1239,
+      "rule": "R1",
+      "avoid": false,
+      "pClose": 0.4286,
+      "hit": true
+     },
+     {
+      "date": "2026-12-18",
+      "gameId": "401910138",
+      "matchup": "CLE @ DET",
+      "tip": "2026-12-19T00:30Z",
+      "team": "DET",
+      "opp": "CLE",
+      "side": "home",
+      "odds": -104,
+      "pModel": 0.5902,
+      "pMarket": 0.49,
+      "gap": 0.1002,
+      "rule": null,
+      "avoid": false,
+      "pClose": 0.49,
+      "hit": true
+     }
+    ]
+   },
+   "flat": [
+    {
+     "date": "2026-12-18",
+     "gameId": "401910133",
+     "team": "OKC",
+     "side": "away",
+     "odds": -166,
+     "close": -166,
+     "hit": false
+    },
+    {
+     "date": "2026-12-18",
+     "gameId": "401910139",
+     "team": "GS",
+     "side": "away",
+     "odds": -147,
+     "close": -147,
+     "hit": false
+    },
+    {
+     "date": "2026-12-18",
+     "gameId": "401910137",
+     "team": "ORL",
+     "side": "away",
+     "odds": -146,
+     "close": -146,
+     "hit": true
+    },
+    {
+     "date": "2026-12-18",
+     "gameId": "401910138",
+     "team": "CLE",
+     "side": "away",
+     "odds": -113,
+     "close": -113,
+     "hit": false
+    },
+    {
+     "date": "2026-12-18",
+     "gameId": "401910140",
+     "team": "HOU",
+     "side": "away",
+     "odds": -213,
+     "close": -213,
+     "hit": true
+    },
+    {
+     "date": "2026-12-18",
+     "gameId": "401910141",
+     "team": "PHX",
+     "side": "away",
+     "odds": -270,
+     "close": -270,
+     "hit": true
+    },
+    {
+     "date": "2026-12-18",
+     "gameId": "401910142",
+     "team": "MIN",
+     "side": "home",
+     "odds": -114,
+     "close": -114,
+     "hit": false
+    }
+   ]
   }
  ],
  "summary": {
@@ -9472,34 +10365,34 @@ const SEASON_BACKFILL = {
    "units": -3.13
   },
   "pitch3Straights": {
-   "n": 23,
-   "won": 17,
+   "n": 27,
+   "won": 20,
    "open": 0,
-   "beWins": 12.35,
-   "z": 2.03,
-   "staked": 575,
-   "profit": 271.41,
-   "margin": 0.472
+   "beWins": 14.69,
+   "z": 2.14,
+   "staked": 675,
+   "profit": 305.73,
+   "margin": 0.4529
   },
   "pitch3Pairs": {
-   "n": 6,
-   "won": 3,
+   "n": 7,
+   "won": 4,
    "open": 0,
-   "beWins": 1.93,
-   "z": 0.97,
-   "staked": 150,
-   "profit": 136.08,
-   "margin": 0.9072
+   "beWins": 2.16,
+   "z": 1.56,
+   "staked": 175,
+   "profit": 220.83,
+   "margin": 1.2619
   },
   "flat": {
-   "n": 68,
-   "won": 39,
+   "n": 75,
+   "won": 42,
    "open": 0,
-   "beWins": 42.54,
-   "z": -0.89,
-   "staked": 1700,
-   "profit": -158.24,
-   "margin": -0.0931
+   "beWins": 46.82,
+   "z": -1.16,
+   "staked": 1875,
+   "profit": -220.12,
+   "margin": -0.1174
   }
  }
 };

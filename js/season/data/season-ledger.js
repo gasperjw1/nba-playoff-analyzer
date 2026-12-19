@@ -21735,7 +21735,24 @@ const SEASON_LEDGER = [
   "source": "espn",
   "engine": "2026-11-07.rotcap",
   "recordedAt": "2026-12-17T16:36:33.399Z",
-  "result": null
+  "result": {
+   "homeScore": 100,
+   "awayScore": 108,
+   "settledAt": "2026-12-19T19:47:31.114Z"
+  },
+  "close": {
+   "mlHome": 108,
+   "mlAway": -127,
+   "spreadHome": 1.5,
+   "total": 227.5,
+   "book": "DraftKings",
+   "open": {
+    "mlHome": -106,
+    "mlAway": -112,
+    "spreadHome": 1.5,
+    "total": 225.5
+   }
+  }
  },
  {
   "id": "401910131",
@@ -21866,7 +21883,24 @@ const SEASON_LEDGER = [
   "source": "espn",
   "engine": "2026-11-07.rotcap",
   "recordedAt": "2026-12-17T16:36:33.401Z",
-  "result": null
+  "result": {
+   "homeScore": 111,
+   "awayScore": 108,
+   "settledAt": "2026-12-19T19:47:31.115Z"
+  },
+  "close": {
+   "mlHome": -308,
+   "mlAway": 250,
+   "spreadHome": -7.5,
+   "total": 226.5,
+   "book": "DraftKings",
+   "open": {
+    "mlHome": -223,
+    "mlAway": 185,
+    "spreadHome": -5.5,
+    "total": 224.5
+   }
+  }
  },
  {
   "id": "401910132",
@@ -22015,6 +22049,631 @@ const SEASON_LEDGER = [
   "source": "espn",
   "engine": "2026-11-07.rotcap",
   "recordedAt": "2026-12-17T16:36:33.402Z",
+  "result": {
+   "homeScore": 115,
+   "awayScore": 122,
+   "settledAt": "2026-12-19T19:47:31.115Z"
+  },
+  "close": {
+   "mlHome": -172,
+   "mlAway": 145,
+   "spreadHome": -3.5,
+   "total": 234.5,
+   "book": "DraftKings",
+   "open": {
+    "mlHome": -242,
+    "mlAway": 200,
+    "spreadHome": -7.5,
+    "total": 232.5
+   }
+  }
+ },
+ {
+  "id": "401910145",
+  "date": "2026-12-19",
+  "tip": "2026-12-19T23:00Z",
+  "home": "CHA",
+  "away": "POR",
+  "pOurs": 0.3286,
+  "marginOurs": -5.55,
+  "totalOurs": 213.4,
+  "pOursClean": 0.3857,
+  "marginOursClean": -3.63,
+  "totalOursClean": 215.4,
+  "pOursAdj": 0.3657,
+  "marginOursAdj": -4.29,
+  "totalOursAdj": 215.4,
+  "trust": {
+   "side": "away",
+   "p": 0.6143,
+   "ml": -162,
+   "implied": 0.6183,
+   "edge": -0.004,
+   "gap": -0.13,
+   "driver": "aging",
+   "rule": null,
+   "minEdge": 0.03,
+   "book": "DraftKings",
+   "comps": {
+    "prior": 1.71,
+    "current": -4.57,
+    "absent": 1.23,
+    "change": -1.95,
+    "aging": -0.04,
+    "fit": -0.01,
+    "rest": -2,
+    "hca": 2
+   }
+  },
+  "late": {
+   "home": "CHA",
+   "away": "POR",
+   "tip": "2026-12-19T23:00Z",
+   "pEve": 0.355,
+   "pNow": 0.3615,
+   "marginEve": -4.65,
+   "marginNow": -4.43,
+   "flip": false,
+   "side": "away",
+   "compsEve": {
+    "prior": 1.74,
+    "current": -4.9,
+    "absent": 0.19,
+    "change": -1.52,
+    "aging": 0,
+    "fit": -0.16,
+    "rest": -2,
+    "hca": 2
+   },
+   "compsNow": {
+    "prior": 1.71,
+    "current": -4.57,
+    "absent": 0.4,
+    "change": -1.92,
+    "aging": -0.01,
+    "fit": -0.04,
+    "rest": -2,
+    "hca": 2
+   },
+   "reportEve": "Injury-Report_2026-12-18_08_30PM.pdf",
+   "reportNow": "Injury-Report_2026-12-19_04_00PM.pdf",
+   "engine": "2026-11-07.rotcap",
+   "spec": "replay-9"
+  },
+  "pOursReport": 0.3056,
+  "report": {
+   "name": "Injury-Report_2026-12-19_04_00PM.pdf",
+   "margin": -6.36,
+   "changes": [
+    {
+     "team": "CHA",
+     "name": "Brandon Miller",
+     "from": "Day-To-Day",
+     "to": "Probable"
+    },
+    {
+     "team": "CHA",
+     "name": "Liam McNeeley",
+     "from": "Available",
+     "to": "Out"
+    },
+    {
+     "team": "CHA",
+     "name": "Hannes Steinbach",
+     "from": "Available",
+     "to": "Out"
+    },
+    {
+     "team": "CHA",
+     "name": "PJ Hall",
+     "from": "Available",
+     "to": "Out"
+    },
+    {
+     "team": "CHA",
+     "name": "Michael Ajayi",
+     "from": "Available",
+     "to": "Out"
+    },
+    {
+     "team": "POR",
+     "name": "Yang Hansen",
+     "from": "Out",
+     "to": "Questionable"
+    },
+    {
+     "team": "POR",
+     "name": "Jrue Holiday",
+     "from": "Out",
+     "to": "Questionable"
+    },
+    {
+     "team": "POR",
+     "name": "John Tonje",
+     "from": "Available",
+     "to": "Out"
+    },
+    {
+     "team": "POR",
+     "name": "Chris Youngblood",
+     "from": "Available",
+     "to": "Out"
+    }
+   ]
+  },
+  "b2b": {
+   "spec": "b2b-1",
+   "home": {
+    "b2b": true,
+    "split": 2.028,
+    "nB2b": 2,
+    "nRest": 24,
+    "n": 26
+   },
+   "away": {
+    "b2b": false,
+    "split": -3.612,
+    "nB2b": 3,
+    "nRest": 24,
+    "n": 27
+   },
+   "feature": 2.028,
+   "shift": 0.568,
+   "pOurs": 0.3452
+  },
+  "pFriend": null,
+  "pMarket": 0.4066,
+  "pBlend": 0.3286,
+  "mlHome": 136,
+  "mlAway": -162,
+  "spreadHome": 3.5,
+  "totalMarket": 213.5,
+  "book": "DraftKings",
+  "feedVersion": null,
+  "source": "espn",
+  "engine": "2026-11-07.rotcap",
+  "recordedAt": "2026-12-19T21:02:59.519Z",
+  "result": null
+ },
+ {
+  "id": "401910146",
+  "date": "2026-12-19",
+  "tip": "2026-12-20T00:00Z",
+  "home": "ATL",
+  "away": "ORL",
+  "pOurs": 0.6334,
+  "marginOurs": 4.26,
+  "totalOurs": 218.3,
+  "pOursClean": 0.6168,
+  "marginOursClean": 3.72,
+  "totalOursClean": 218.3,
+  "pOursAdj": 0.6297,
+  "marginOursAdj": 4.14,
+  "totalOursAdj": 218.3,
+  "trust": {
+   "side": "home",
+   "p": 0.6168,
+   "ml": -173,
+   "implied": 0.6337,
+   "edge": -0.0169,
+   "gap": -0.78,
+   "driver": "fit",
+   "rule": null,
+   "minEdge": 0.03,
+   "book": "DraftKings",
+   "comps": {
+    "prior": 0.59,
+    "current": 1.21,
+    "absent": 0.19,
+    "change": -2.06,
+    "aging": -0.01,
+    "fit": -0.2,
+    "rest": 2,
+    "hca": 2
+   }
+  },
+  "late": {
+   "home": "ATL",
+   "away": "ORL",
+   "tip": "2026-12-20T00:00Z",
+   "pEve": 0.6275,
+   "pNow": 0.6168,
+   "marginEve": 4.07,
+   "marginNow": 3.72,
+   "flip": false,
+   "side": "home",
+   "compsEve": {
+    "prior": 0.59,
+    "current": 1.3,
+    "absent": 0.6,
+    "change": -2.12,
+    "aging": -0.02,
+    "fit": -0.28,
+    "rest": 2,
+    "hca": 2
+   },
+   "compsNow": {
+    "prior": 0.59,
+    "current": 1.21,
+    "absent": 0.19,
+    "change": -2.06,
+    "aging": -0.01,
+    "fit": -0.2,
+    "rest": 2,
+    "hca": 2
+   },
+   "reportEve": "Injury-Report_2026-12-18_08_30PM.pdf",
+   "reportNow": "Injury-Report_2026-12-19_04_00PM.pdf",
+   "engine": "2026-11-07.rotcap",
+   "spec": "replay-9"
+  },
+  "pOursReport": 0.6334,
+  "report": {
+   "name": "Injury-Report_2026-12-19_04_00PM.pdf",
+   "margin": 4.26,
+   "changes": [
+    {
+     "team": "ORL",
+     "name": "Wendell Carter Jr.",
+     "from": "Day-To-Day",
+     "to": "Questionable"
+    }
+   ]
+  },
+  "b2b": {
+   "spec": "b2b-1",
+   "home": {
+    "b2b": false,
+    "split": -2.767,
+    "nB2b": 4,
+    "nRest": 22,
+    "n": 26
+   },
+   "away": {
+    "b2b": true,
+    "split": 1.996,
+    "nB2b": 3,
+    "nRest": 23,
+    "n": 26
+   },
+   "feature": -1.996,
+   "shift": -0.559,
+   "pOurs": 0.6164
+  },
+  "pFriend": null,
+  "pMarket": 0.6082,
+  "pBlend": 0.6334,
+  "mlHome": -173,
+  "mlAway": 145,
+  "spreadHome": -4.5,
+  "totalMarket": 216.5,
+  "book": "DraftKings",
+  "feedVersion": null,
+  "source": "espn",
+  "engine": "2026-11-07.rotcap",
+  "recordedAt": "2026-12-19T21:02:59.520Z",
+  "result": null
+ },
+ {
+  "id": "401910147",
+  "date": "2026-12-19",
+  "tip": "2026-12-20T01:00Z",
+  "home": "DAL",
+  "away": "CHI",
+  "pOurs": 0.7324,
+  "marginOurs": 7.75,
+  "totalOurs": 226.8,
+  "pOursClean": 0.6967,
+  "marginOursClean": 6.44,
+  "totalOursClean": 226.2,
+  "pOursAdj": 0.6869,
+  "marginOursAdj": 6.09,
+  "totalOursAdj": 226.2,
+  "trust": {
+   "side": "home",
+   "p": 0.6967,
+   "ml": -230,
+   "implied": 0.697,
+   "edge": -0.0003,
+   "gap": -0.06,
+   "driver": "absent",
+   "rule": null,
+   "minEdge": 0.03,
+   "book": "DraftKings",
+   "comps": {
+    "prior": -0.1,
+    "current": 2.8,
+    "absent": -0.05,
+    "change": 0.22,
+    "aging": -0.02,
+    "fit": 0.09,
+    "rest": 1.5,
+    "hca": 2
+   }
+  },
+  "late": {
+   "home": "DAL",
+   "away": "CHI",
+   "tip": "2026-12-20T01:00Z",
+   "pEve": 0.6227,
+   "pNow": 0.7,
+   "marginEve": 3.91,
+   "marginNow": 6.56,
+   "flip": false,
+   "side": "home",
+   "compsEve": {
+    "prior": -0.06,
+    "current": 2.92,
+    "absent": -1.2,
+    "change": -1.2,
+    "aging": -0.03,
+    "fit": -0.02,
+    "rest": 1.5,
+    "hca": 2
+   },
+   "compsNow": {
+    "prior": -0.1,
+    "current": 2.8,
+    "absent": 0.02,
+    "change": 0.41,
+    "aging": -0.02,
+    "fit": -0.05,
+    "rest": 1.5,
+    "hca": 2
+   },
+   "reportEve": "Injury-Report_2026-12-18_08_30PM.pdf",
+   "reportNow": "Injury-Report_2026-12-19_04_00PM.pdf",
+   "engine": "2026-11-07.rotcap",
+   "spec": "replay-9"
+  },
+  "pOursReport": 0.7381,
+  "report": {
+   "name": "Injury-Report_2026-12-19_04_00PM.pdf",
+   "margin": 7.97,
+   "changes": [
+    {
+     "team": "CHI",
+     "name": "Jalen Smith",
+     "from": "Day-To-Day",
+     "to": "Doubtful"
+    },
+    {
+     "team": "CHI",
+     "name": "Norman Powell",
+     "from": "Day-To-Day",
+     "to": "Questionable"
+    },
+    {
+     "team": "CHI",
+     "name": "Josh Giddey",
+     "from": "Day-To-Day",
+     "to": "Probable"
+    },
+    {
+     "team": "CHI",
+     "name": "Tobe Awaka",
+     "from": "Available",
+     "to": "Out"
+    },
+    {
+     "team": "CHI",
+     "name": "Noa Essengue",
+     "from": "Day-To-Day",
+     "to": "Questionable"
+    },
+    {
+     "team": "CHI",
+     "name": "Tre Jones",
+     "from": "Day-To-Day",
+     "to": "Questionable"
+    },
+    {
+     "team": "CHI",
+     "name": "Jaylin Sellers",
+     "from": "Available",
+     "to": "Out"
+    },
+    {
+     "team": "CHI",
+     "name": "Patrick Williams",
+     "from": "Day-To-Day",
+     "to": "Probable"
+    },
+    {
+     "team": "CHI",
+     "name": "Drew Peterson",
+     "from": "Available",
+     "to": "Out"
+    },
+    {
+     "team": "DAL",
+     "name": "Sergio de Larrea",
+     "from": "Out",
+     "to": "Doubtful"
+    },
+    {
+     "team": "DAL",
+     "name": "Tobi Lawal",
+     "from": "Available",
+     "to": "Doubtful"
+    }
+   ]
+  },
+  "b2b": {
+   "spec": "b2b-1",
+   "home": {
+    "b2b": false,
+    "split": -8.144,
+    "nB2b": 5,
+    "nRest": 21,
+    "n": 26
+   },
+   "away": {
+    "b2b": true,
+    "split": 4.432,
+    "nB2b": 4,
+    "nRest": 23,
+    "n": 27
+   },
+   "feature": -4.432,
+   "shift": -1.241,
+   "pOurs": 0.6987
+  },
+  "pFriend": null,
+  "pMarket": 0.669,
+  "pBlend": 0.7324,
+  "mlHome": -230,
+  "mlAway": 190,
+  "spreadHome": -6.5,
+  "totalMarket": 226.5,
+  "book": "DraftKings",
+  "feedVersion": null,
+  "source": "espn",
+  "engine": "2026-11-07.rotcap",
+  "recordedAt": "2026-12-19T21:02:59.522Z",
+  "result": null
+ },
+ {
+  "id": "401910148",
+  "date": "2026-12-19",
+  "tip": "2026-12-20T02:00Z",
+  "home": "DEN",
+  "away": "LAL",
+  "pOurs": 0.6997,
+  "marginOurs": 6.54,
+  "totalOurs": 233.8,
+  "pOursClean": 0.7159,
+  "marginOursClean": 7.13,
+  "totalOursClean": 233.4,
+  "pOursAdj": 0.7353,
+  "marginOursAdj": 7.86,
+  "totalOursAdj": 233.4,
+  "trust": {
+   "side": "home",
+   "p": 0.7159,
+   "ml": -264,
+   "implied": 0.7253,
+   "edge": -0.0094,
+   "gap": -0.37,
+   "driver": "aging",
+   "rule": null,
+   "minEdge": 0.03,
+   "book": "DraftKings",
+   "comps": {
+    "prior": 1.14,
+    "current": -3.68,
+    "absent": 5.21,
+    "change": 0.05,
+    "aging": -0.23,
+    "fit": 0.64,
+    "rest": 2,
+    "hca": 2
+   }
+  },
+  "late": {
+   "home": "DEN",
+   "away": "LAL",
+   "tip": "2026-12-20T02:00Z",
+   "pEve": 0.5162,
+   "pNow": 0.7316,
+   "marginEve": 0.51,
+   "marginNow": 7.72,
+   "flip": false,
+   "side": "home",
+   "compsEve": {
+    "prior": 1.12,
+    "current": -3.41,
+    "absent": -0.01,
+    "change": -1.59,
+    "aging": -0.2,
+    "fit": 0.6,
+    "rest": 2,
+    "hca": 2
+   },
+   "compsNow": {
+    "prior": 1.14,
+    "current": -3.68,
+    "absent": 4.61,
+    "change": 1.25,
+    "aging": -0.23,
+    "fit": 0.63,
+    "rest": 2,
+    "hca": 2
+   },
+   "reportEve": "Injury-Report_2026-12-18_08_30PM.pdf",
+   "reportNow": "Injury-Report_2026-12-19_04_00PM.pdf",
+   "engine": "2026-11-07.rotcap",
+   "spec": "replay-9"
+  },
+  "pOursReport": 0.7005,
+  "report": {
+   "name": "Injury-Report_2026-12-19_04_00PM.pdf",
+   "margin": 6.57,
+   "changes": [
+    {
+     "team": "DEN",
+     "name": "DaRon Holmes II",
+     "from": "Available",
+     "to": "Out"
+    },
+    {
+     "team": "DEN",
+     "name": "Bryce Hopkins",
+     "from": "Available",
+     "to": "Out"
+    },
+    {
+     "team": "DEN",
+     "name": "Cam Whitmore",
+     "from": "Available",
+     "to": "Out"
+    },
+    {
+     "team": "LAL",
+     "name": "Matisse Thybulle",
+     "from": "Day-To-Day",
+     "to": "Questionable"
+    },
+    {
+     "team": "LAL",
+     "name": "Adou Thiero",
+     "from": "Day-To-Day",
+     "to": "Questionable"
+    }
+   ]
+  },
+  "b2b": {
+   "spec": "b2b-1",
+   "home": {
+    "b2b": false,
+    "split": -2.305,
+    "nB2b": 1,
+    "nRest": 24,
+    "n": 25
+   },
+   "away": {
+    "b2b": true,
+    "split": -0.102,
+    "nB2b": 5,
+    "nRest": 22,
+    "n": 27
+   },
+   "feature": 0.102,
+   "shift": 0.029,
+   "pOurs": 0.7005
+  },
+  "pFriend": null,
+  "pMarket": 0.6969,
+  "pBlend": 0.6997,
+  "mlHome": -264,
+  "mlAway": 217,
+  "spreadHome": -7.5,
+  "totalMarket": 231.5,
+  "book": "DraftKings",
+  "feedVersion": null,
+  "source": "espn",
+  "engine": "2026-11-07.rotcap",
+  "recordedAt": "2026-12-19T21:02:59.523Z",
   "result": null
  }
 ];
