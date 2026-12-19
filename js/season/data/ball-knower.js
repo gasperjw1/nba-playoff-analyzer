@@ -1023,7 +1023,7 @@ const BALL_KNOWER_COLUMNS = [
     ],
   },
   {
-    date: '2026-12-19', kind: 'live', title: 'Saturday column: three games (Blazers at Hornets tipped before writing)', written: 'Sat 12-19, 18:35 ET',
+    date: '2026-12-19', kind: 'live', title: 'Saturday column: three games (Blazers at Hornets tipped before writing)', written: 'Sat 12-19, 18:30 ET',
     pricesAt: 'DraftKings sides at 18:25 ET (ESPN odds feed); player prices FanDuel and DraftKings at 18:30 ET (The Odds API); evening injury report',
     read: [
       'Magic at Hawks (ATL -3.5, opened -4.5; 217.5). Orlando is on the second night after winning at Brooklyn (Suggs 45; Bane 2-8 from three after 7-11 and 4-8; da Silva 3-9, 1-9, 3-8). Banchero and Wagner remain out. Atlanta last played Thursday, beat Denver from 19 down; Jalen Johnson, McCollum and now Wiggins out, so Alexander-Walker (32 on 23 shots, 5-12 from three) and Flemings carry it. Daniels 15, 15, 11 rebounds; the book has him at 8.5. Okongwu 5-12, 4-8, 3-8 from three, the makes falling. The line moved a point toward Orlando against the back-to-back read.',
