@@ -1277,4 +1277,34 @@ const BALL_KNOWER_COLUMNS = [
       'Kessler 20 rebounds against an 11.5 line, passed because 12, 8, 13 is not three above: the second time this week the rule passed a Kessler winner. No change; the rule is about averages, and his average is not there.',
     ],
   },
+  {
+    date: '2026-12-22', kind: 'live', title: 'Tuesday column: three games', written: 'Tue 12-22, 08:55 ET',
+    pricesAt: 'DraftKings sides at 08:45 ET (ESPN odds feed); player lines FanDuel and DraftKings at 08:50 ET (The Odds API); morning injury report, the 5:30 report decides the day-to-days',
+    read: [
+      'Raptors at Wizards (WSH -1.5, opened TOR -1.5; 221.5). Toronto without Barnes for a third game and Poeltl day-to-day; the line moved three points to Washington since the open. Quickley 1-3, 4-12, 4-8 from three; Young 0-4, 2-8, 5-12; Davis 19 and 9 rebounds around a night off. Nothing clears a rule.',
+      'Pistons at Thunder (OKC -1.5, opened DET -2.5; 219.5). Four-point move to Oklahoma City. Hartenstein back with 16 rebounds Sunday (12, 5, 16 in his last three played, against an 11.5 line); Caruso out, Jalen Williams day-to-day. Detroit without Cunningham and Duren has gone 2-1 (beat Cleveland, lost at Boston by 3); Collins 5, 13, 10 rebounds against a 5.5 line at FanDuel and 6.5 at DraftKings; Robinson 3-8, 3-5, 5-8 from three; McCain 4-10, 5-8 but five attempts on Wednesday.',
+      'Mavericks at Warriors (GS -3.5; 227.5). Irving out and Marshall day-to-day for Dallas, rested since Flagg\'s 48 on Saturday; Flagg 35, 19, 48 against a 27.5 line. Golden State beat Milwaukee by 15 with Curry 6-11 (his line is 4.5 threes tonight), Green, Horford and Payton day-to-day, Melton out. Curry\'s attempts 14, sat, 7, 11 do not clear the rule and the 4.5 line is a different bet anyway.',
+    ],
+    games: [
+      { matchup: 'Raptors at Wizards', tip: '7:00 ET', line: 'WSH -1.5 (opened TOR -1.5), total 221.5', close: '', score: '',
+        calls: [
+        ],
+        passes: [{ call: 'Side', why: 'No back-to-back, Barnes already priced, and a three-point move since the open. Pass.', result: '' }, { call: 'Quickley threes', why: 'Attempts 3, 12, 8.', result: '' }, { call: 'Davis rebounds', why: '19, rest, 9 against 10.5: two games is not a run.', result: '' }, { call: 'Young threes', why: 'Attempts 4, 8, 12 and 0-4 in the first of them.', result: '' }] },
+      { matchup: 'Pistons at Thunder', tip: '8:00 ET', line: 'OKC -1.5 (opened DET -2.5), total 219.5', close: '', score: '',
+        calls: [
+          { id: 'i1', type: 'player', call: 'Collins 6+ rebounds (FanDuel line 5.5, -162; DraftKings 6.5, +110)', conf: 'like', why: '5, 13, 10 his last three starting at the four with Duren out: average 9.3, 3.8 above the FanDuel line, last game above it, spread 1.5. Clears the rebound rule at FanDuel\'s line and misses DraftKings\' 6.5 by 0.2. The -162 is a steep price for a family that is 9-9; the rule says bet, the price says small.', result: '', outcome: 'pending' },
+        ],
+        passes: [{ call: 'Side', why: 'No back-to-back; both teams missing starters; four points of movement since the open. Pass.', result: '' }, { call: 'Hartenstein rebounds', why: '12, 5, 16 in his last three played against 11.5: average 11, not three above.', result: '' }, { call: 'McCain threes', why: 'Attempts 5, 10, 8: the 5 fails.', result: '' }, { call: 'Robinson threes', why: 'Attempts 8, 5, 8.', result: '' }, { call: 'Thompson rebounds', why: '11, 13, 8 against 8.5: 2.2 above.', result: '' }] },
+      { matchup: 'Mavericks at Warriors', tip: '10:00 ET', line: 'GS -3.5, total 227.5', close: '', score: '',
+        calls: [
+          { id: 'i2', type: 'player', call: 'Flagg over 27.5 points (FanDuel -125; DraftKings 28.5 -111)', conf: 'like', why: '35, 19, 48 with Irving out; the shots are his (23, 20, 24). Points call, so a call, not a bet, and the 19 is why.', result: '', outcome: 'pending' },
+        ],
+        passes: [{ call: 'Side', why: 'Neither team on a back-to-back; Dallas\'s absences are a week old and in the line; Golden State\'s day-to-days decide it at 5:30. Pass.', result: '' }, { call: 'Curry threes', why: 'The line is 4.5, and his attempts 14, sat, 7, 11 do not clear the rule.', result: '' }, { call: 'Flagg rebounds', why: '7, 13, 7 against 7.5: 1.5 above.', result: '' }, { call: 'Podziemski threes', why: 'Attempts 5, 7, 9.', result: '' }, { call: 'Gafford rebounds', why: '7, 8, 5 against 6.5.', result: '' }] },
+    ],
+    notes: [],
+    bets: ['i1'],
+    betsWhy: 'One bet: Collins 6+ rebounds at FanDuel\'s 5.5 line. It is the only call that clears a rule against a real line tonight. Flagg is a points call. All three sides pass: no back-to-backs, and two of the three lines have already moved three or four points.',
+    userBets: [],
+    review: [],
+  },
 ];

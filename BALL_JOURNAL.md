@@ -10,7 +10,7 @@ From 12-01 there is no parlay. Each call stands on its own as a straight bet; th
 ones I would actually put money on, in order, and those are graded won-lost beside the call record.
 The three parlays (11-27 to 11-30) stay in the record as they were.
 
-Record: live 31-20 (game 8-4, player 23-16) through 12-19, 1 void; no live column 12-18, 12-20, 12-21 (all three backfilled blind on 12-22); straight bets (from 12-01) 6-6 with 1 void; prop parlays 0-3, retired 12-01. Retro (blind backfill, training only): 11-28 5-6 with 1 void; 12-01 4-3, straights 2-1; 12-03 to 12-21 (17 nights, written 12-16 and 12-22) 43-30 with 2 voids (game 14-12, player 29-18), straights 23-16. See "Two weeks of backfill" after the 12-16 column.
+Record: live 31-20 (game 8-4, player 23-16) through 12-19, 1 void; 12-22 column pending (2 calls, 1 straight); no live column 12-18, 12-20, 12-21 (all three backfilled blind on 12-22); straight bets (from 12-01) 6-6 with 1 void; prop parlays 0-3, retired 12-01. Retro (blind backfill, training only): 11-28 5-6 with 1 void; 12-01 4-3, straights 2-1; 12-03 to 12-21 (17 nights, written 12-16 and 12-22) 43-30 with 2 voids (game 14-12, player 29-18), straights 23-16. See "Two weeks of backfill" after the 12-16 column.
 
 ---
 
@@ -1937,3 +1937,26 @@ Towns 19 rebounds is the rebound rule with the new last-game check doing its job
 The two spread-barred calls on Orlando both hit (Bane 7-9, da Silva 3-8) while the spread bar was right on the Reaves side (0-5 in a one-point game). The bar is about blowouts cutting minutes; Bane had 27 minutes in a 33-point win and still made seven. The threes bar at 10 points is less necessary than the rebound bar; pre-register for the review: drop the spread bar for threes, keep it for rebounds.
 
 Kessler 20 rebounds against an 11.5 line, passed because 12, 8, 13 is not three above: the second time this week the rule passed a Kessler winner. No change; the rule is about averages, and his average is not there.
+
+---
+
+## 2026-12-22 — Tuesday column: three games
+
+Live column, written early against the book's real lines. Rules 1-7; the pre-registered changes from the backfill (rebound spread bar to 9, last-game check, no threes spread bar, a price cap) are queued for the review and not applied here. Nobody on tonight's slate is on a back-to-back: Toronto, Washington, Detroit, Oklahoma City and Golden State all played Sunday, Dallas on Saturday.
+
+### What I read
+
+- Raptors at Wizards (WSH -1.5, opened TOR -1.5; 221.5). Toronto without Barnes for a third game and Poeltl day-to-day; the line moved three points to Washington since the open. Quickley 1-3, 4-12, 4-8 from three; Young 0-4, 2-8, 5-12; Davis 19 and 9 rebounds around a night off. Nothing clears a rule.
+- Pistons at Thunder (OKC -1.5, opened DET -2.5; 219.5). Four-point move to Oklahoma City. Hartenstein back with 16 rebounds Sunday (12, 5, 16 in his last three played, against an 11.5 line); Caruso out, Jalen Williams day-to-day. Detroit without Cunningham and Duren has gone 2-1 (beat Cleveland, lost at Boston by 3); Collins 5, 13, 10 rebounds against a 5.5 line at FanDuel and 6.5 at DraftKings; Robinson 3-8, 3-5, 5-8 from three; McCain 4-10, 5-8 but five attempts on Wednesday.
+- Mavericks at Warriors (GS -3.5; 227.5). Irving out and Marshall day-to-day for Dallas, rested since Flagg's 48 on Saturday; Flagg 35, 19, 48 against a 27.5 line. Golden State beat Milwaukee by 15 with Curry 6-11 (his line is 4.5 threes tonight), Green, Horford and Payton day-to-day, Melton out. Curry's attempts 14, sat, 7, 11 do not clear the rule and the 4.5 line is a different bet anyway.
+
+### Calls (DraftKings sides at 08:45 ET (ESPN odds feed); player lines FanDuel and DraftKings at 08:50 ET (The Odds API); morning injury report, the 5:30 report decides the day-to-days)
+
+| # | Game | Call | Conf. | Why |
+|---|---|---|---|---|
+| 1 | Pistons at Thunder (OKC -1.5 (opened DET -2.5), total 219.5) | Collins 6+ rebounds (FanDuel line 5.5, -162; DraftKings 6.5, +110) | like | 5, 13, 10 his last three starting at the four with Duren out: average 9.3, 3.8 above the FanDuel line, last game above it, spread 1.5. Clears the rebound rule at FanDuel's line and misses DraftKings' 6.5 by 0.2. The -162 is a steep price for a family that is 9-9; the rule says bet, the price says small. |
+| 2 | Mavericks at Warriors (GS -3.5, total 227.5) | Flagg over 27.5 points (FanDuel -125; DraftKings 28.5 -111) | like | 35, 19, 48 with Irving out; the shots are his (23, 20, 24). Points call, so a call, not a bet, and the 19 is why. |
+
+**Straight bets, in order:** Collins 6+ rebounds (FanDuel line 5.5, -162; DraftKings 6.5, +110). One bet: Collins 6+ rebounds at FanDuel's 5.5 line. It is the only call that clears a rule against a real line tonight. Flagg is a points call. All three sides pass: no back-to-backs, and two of the three lines have already moved three or four points.
+
+**Passes.** Raptors at Wizards: Side (No back-to-back, Barnes already priced, and a three-point move since the open. Pass.) Raptors at Wizards: Quickley threes (Attempts 3, 12, 8.) Raptors at Wizards: Davis rebounds (19, rest, 9 against 10.5: two games is not a run.) Raptors at Wizards: Young threes (Attempts 4, 8, 12 and 0-4 in the first of them.) Pistons at Thunder: Side (No back-to-back; both teams missing starters; four points of movement since the open. Pass.) Pistons at Thunder: Hartenstein rebounds (12, 5, 16 in his last three played against 11.5: average 11, not three above.) Pistons at Thunder: McCain threes (Attempts 5, 10, 8: the 5 fails.) Pistons at Thunder: Robinson threes (Attempts 8, 5, 8.) Pistons at Thunder: Thompson rebounds (11, 13, 8 against 8.5: 2.2 above.) Mavericks at Warriors: Side (Neither team on a back-to-back; Dallas's absences are a week old and in the line; Golden State's day-to-days decide it at 5:30. Pass.) Mavericks at Warriors: Curry threes (The line is 4.5, and his attempts 14, sat, 7, 11 do not clear the rule.) Mavericks at Warriors: Flagg rebounds (7, 13, 7 against 7.5: 1.5 above.) Mavericks at Warriors: Podziemski threes (Attempts 5, 7, 9.) Mavericks at Warriors: Gafford rebounds (7, 8, 5 against 6.5.)
