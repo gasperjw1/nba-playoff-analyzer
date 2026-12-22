@@ -993,5 +993,44 @@ const SEASON_USER_BETS = [
    "legsHit": 5,
    "settledAt": "2026-12-17T10:08:58.457Z"
   }
+ },
+ {
+  "id": "season-2026-12-22-001",
+  "date": "2026-12-22",
+  "loggedAt": "2026-12-22T13:59:23.495Z",
+  "type": "parlay",
+  "stake": null,
+  "americanOdds": 304,
+  "oddsSource": "FanDuel prices the user took (reported 2026-12-22); dkClose filled at settle",
+  "note": "TOR and DET were also bet straight",
+  "legs": [
+   {
+    "gameId": "401910169",
+    "team": "TOR",
+    "opponent": "WSH",
+    "side": "away",
+    "market": "moneyline",
+    "odds": -102,
+    "dkClose": null,
+    "pOurs": 0.5282,
+    "pMarket": 0.4923,
+    "hit": null,
+    "final": null
+   },
+   {
+    "gameId": "401910170",
+    "team": "DET",
+    "opponent": "OKC",
+    "side": "away",
+    "market": "moneyline",
+    "odds": 104,
+    "dkClose": null,
+    "pOurs": 0.5064,
+    "pMarket": 0.4727,
+    "hit": null,
+    "final": null
+   }
+  ],
+  "result": null
  }
 ];
