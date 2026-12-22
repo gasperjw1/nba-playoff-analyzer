@@ -1304,7 +1304,7 @@ const BALL_KNOWER_COLUMNS = [
     notes: [],
     bets: ['i1'],
     betsWhy: 'One bet: Collins 6+ rebounds at FanDuel\'s 5.5 line. It is the only call that clears a rule against a real line tonight. Flagg is a points call. All three sides pass: no back-to-backs, and two of the three lines have already moved three or four points.',
-    userBets: [],
+    userBets: [{ bet: 'Collins 6+ rebounds, straight at -160 (FanDuel)', taken: 'the column\'s one straight, at the price it named (-162 at 08:50; -160 taken)', result: '' }],
     review: [],
   },
 ];
