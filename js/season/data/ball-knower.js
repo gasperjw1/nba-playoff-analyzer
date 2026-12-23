@@ -1313,7 +1313,7 @@ const BALL_KNOWER_COLUMNS = [
     ],
   },
   {
-    date: '2026-12-23', kind: 'live', title: 'Wednesday column: fifteen games', written: 'Wed 12-23, 15:50 ET',
+    date: '2026-12-23', kind: 'live', title: 'Wednesday column: fifteen games', written: 'Wed 12-23, 15:45 ET',
     pricesAt: 'DraftKings sides at 15:40 ET (ESPN odds feed); player lines FanDuel and DraftKings at 15:45 ET (The Odds API); afternoon injury report, the 5:30 report decides the day-to-days',
     read: [
       'Schedule. Pistons at Hawks (ATL -2.5, opened -1.5), Cavaliers at Wizards (CLE -8.5, opened -7.5), Raptors at Grizzlies (MEM -6.5), Warriors at Clippers (LAC +4.5): rested team against the second night, line unmoved or moved a point with the read. Leans. Thunder at Pelicans moved four points to Oklahoma City (NO -1.5 to OKC -2.5) and Mavericks at Kings two to Dallas (-5.5 to -7.5): the market has gone the other way on both, so they pass by rule. Toronto is also without Barnes and has Poeltl day-to-day; Golden State has Green out and Curry and Horford day-to-day, which is why the Clippers lean is last.',
