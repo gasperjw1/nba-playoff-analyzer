@@ -1286,25 +1286,116 @@ const BALL_KNOWER_COLUMNS = [
       'Mavericks at Warriors (GS -3.5; 227.5). Irving out and Marshall day-to-day for Dallas, rested since Flagg\'s 48 on Saturday; Flagg 35, 19, 48 against a 27.5 line. Golden State beat Milwaukee by 15 with Curry 6-11 (his line is 4.5 threes tonight), Green, Horford and Payton day-to-day, Melton out. Curry\'s attempts 14, sat, 7, 11 do not clear the rule and the 4.5 line is a different bet anyway.',
     ],
     games: [
-      { matchup: 'Raptors at Wizards', tip: '7:00 ET', line: 'WSH -1.5 (opened TOR -1.5), total 221.5', close: '', score: '',
+      { matchup: 'Raptors at Wizards', tip: '7:00 ET', line: 'WSH -1.5 (opened TOR -1.5), total 221.5', close: 'WSH +1.5', score: 'WSH 109-102',
         calls: [
         ],
-        passes: [{ call: 'Side', why: 'No back-to-back, Barnes already priced, and a three-point move since the open. Pass.', result: '' }, { call: 'Quickley threes', why: 'Attempts 3, 12, 8.', result: '' }, { call: 'Davis rebounds', why: '19, rest, 9 against 10.5: two games is not a run.', result: '' }, { call: 'Young threes', why: 'Attempts 4, 8, 12 and 0-4 in the first of them.', result: '' }] },
-      { matchup: 'Pistons at Thunder', tip: '8:00 ET', line: 'OKC -1.5 (opened DET -2.5), total 219.5', close: '', score: '',
+        passes: [{ call: 'Side', why: 'No back-to-back, Barnes already priced, and a three-point move since the open. Pass.', result: 'Washington by 7; the line moved back to Toronto by the close and lost' }, { call: 'Quickley threes', why: 'Attempts 3, 12, 8.', result: '4-11 and a career-high-tying 40; the attempts rule (3, 12, 8) passed a winner' }, { call: 'Davis rebounds', why: '19, rest, 9 against 10.5: two games is not a run.', result: '16 against 10.5; two-game run was not enough for the rule and it hit anyway' }, { call: 'Young threes', why: 'Attempts 4, 8, 12 and 0-4 in the first of them.', result: '1-5' }] },
+      { matchup: 'Pistons at Thunder', tip: '8:00 ET', line: 'OKC -1.5 (opened DET -2.5), total 219.5', close: 'DET -1.5', score: 'DET 127-117',
         calls: [
-          { id: 'i1', type: 'player', call: 'Collins 6+ rebounds (FanDuel line 5.5, -162; DraftKings 6.5, +110)', conf: 'like', why: '5, 13, 10 his last three starting at the four with Duren out: average 9.3, 3.8 above the FanDuel line, last game above it, spread 1.5. Clears the rebound rule at FanDuel\'s line and misses DraftKings\' 6.5 by 0.2. The -162 is a steep price for a family that is 9-9; the rule says bet, the price says small.', result: '', outcome: 'pending' },
+          { id: 'i1', type: 'player', call: 'Collins 6+ rebounds (FanDuel line 5.5, -162; DraftKings 6.5, +110)', conf: 'like', why: '5, 13, 10 his last three starting at the four with Duren out: average 9.3, 3.8 above the FanDuel line, last game above it, spread 1.5. Clears the rebound rule at FanDuel\'s line and misses DraftKings\' 6.5 by 0.2. The -162 is a steep price for a family that is 9-9; the rule says bet, the price says small.', result: '5 rebounds in 31 minutes with 17 points; under the 5.5 line by half', outcome: 'miss' },
         ],
-        passes: [{ call: 'Side', why: 'No back-to-back; both teams missing starters; four points of movement since the open. Pass.', result: '' }, { call: 'Hartenstein rebounds', why: '12, 5, 16 in his last three played against 11.5: average 11, not three above.', result: '' }, { call: 'McCain threes', why: 'Attempts 5, 10, 8: the 5 fails.', result: '' }, { call: 'Robinson threes', why: 'Attempts 8, 5, 8.', result: '' }, { call: 'Thompson rebounds', why: '11, 13, 8 against 8.5: 2.2 above.', result: '' }] },
-      { matchup: 'Mavericks at Warriors', tip: '10:00 ET', line: 'GS -3.5, total 227.5', close: '', score: '',
+        passes: [{ call: 'Side', why: 'No back-to-back; both teams missing starters; four points of movement since the open. Pass.', result: 'Detroit outright by 10 after the line swung back to Detroit -1.5' }, { call: 'Hartenstein rebounds', why: '12, 5, 16 in his last three played against 11.5: average 11, not three above.', result: '12 against 11.5; a rebound short of the rule and over the line' }, { call: 'McCain threes', why: 'Attempts 5, 10, 8: the 5 fails.', result: '2-8' }, { call: 'Robinson threes', why: 'Attempts 8, 5, 8.', result: '5-8; attempts 8, 5, 8 failed the rule and he hit' }, { call: 'Thompson rebounds', why: '11, 13, 8 against 8.5: 2.2 above.', result: '5' }] },
+      { matchup: 'Mavericks at Warriors', tip: '10:00 ET', line: 'GS -3.5, total 227.5', close: 'DAL -3.5', score: 'DAL 128-118',
         calls: [
-          { id: 'i2', type: 'player', call: 'Flagg over 27.5 points (FanDuel -125; DraftKings 28.5 -111)', conf: 'like', why: '35, 19, 48 with Irving out; the shots are his (23, 20, 24). Points call, so a call, not a bet, and the 19 is why.', result: '', outcome: 'pending' },
+          { id: 'i2', type: 'player', call: 'Flagg over 27.5 points (FanDuel -125; DraftKings 28.5 -111)', conf: 'like', why: '35, 19, 48 with Irving out; the shots are his (23, 20, 24). Points call, so a call, not a bet, and the 19 is why.', result: '29 points on 9-17, over 27.5 by 1.5', outcome: 'hit' },
         ],
-        passes: [{ call: 'Side', why: 'Neither team on a back-to-back; Dallas\'s absences are a week old and in the line; Golden State\'s day-to-days decide it at 5:30. Pass.', result: '' }, { call: 'Curry threes', why: 'The line is 4.5, and his attempts 14, sat, 7, 11 do not clear the rule.', result: '' }, { call: 'Flagg rebounds', why: '7, 13, 7 against 7.5: 1.5 above.', result: '' }, { call: 'Podziemski threes', why: 'Attempts 5, 7, 9.', result: '' }, { call: 'Gafford rebounds', why: '7, 8, 5 against 6.5.', result: '' }] },
+        passes: [{ call: 'Side', why: 'Neither team on a back-to-back; Dallas\'s absences are a week old and in the line; Golden State\'s day-to-days decide it at 5:30. Pass.', result: 'Curry sat and the line flipped seven points from GS -3.5 to DAL -3.5; Dallas by 10 covered the close' }, { call: 'Curry threes', why: 'The line is 4.5, and his attempts 14, sat, 7, 11 do not clear the rule.', result: 'Did not play' }, { call: 'Flagg rebounds', why: '7, 13, 7 against 7.5: 1.5 above.', result: '8 against 7.5' }, { call: 'Podziemski threes', why: 'Attempts 5, 7, 9.', result: 'not pulled' }, { call: 'Gafford rebounds', why: '7, 8, 5 against 6.5.', result: 'not pulled' }] },
     ],
     notes: [],
     bets: ['i1'],
     betsWhy: 'One bet: Collins 6+ rebounds at FanDuel\'s 5.5 line. It is the only call that clears a rule against a real line tonight. Flagg is a points call. All three sides pass: no back-to-backs, and two of the three lines have already moved three or four points.',
     userBets: [{ bet: 'Collins 6+ rebounds, straight at -160 (FanDuel)', taken: 'the column\'s one straight, at the price it named (-162 at 08:50; -160 taken)', result: '' }],
+    review: [
+      'Collins 5 at a 5.5 line is the rebound rule losing at a bad price: the rule qualified him at FanDuel\'s number and the market had it at -162 for a reason. The family is 9-10. The pre-registered price cap gets a number now: no rebound bet shorter than -140, judged at the review with the spread change.',
+      'Three passes hit that the rules would not take: Quickley 4-11 (an attempt count of 3 in one game failed him), Davis 16 (two games is not a run), Robinson 5-8 (five attempts one night). The attempts rule is strict on purpose and it is 26-11 at the 2.5 line because of it; one night of near-misses does not loosen it.',
+      'Dallas at Golden State flipped seven points when Curry was ruled out, from GS -3.5 to DAL -3.5, and Dallas covered the new number by 6.5. Same shape as the Pacers-Warriors game on 12-16: the market moves on the 5:30 report faster than a morning column can, and the morning side was a pass, which is the only right answer to that.',
+      'Flagg 29 is a points call hitting by 1.5. Still never a bet.',
+    ],
+  },
+  {
+    date: '2026-12-23', kind: 'live', title: 'Wednesday column: fifteen games', written: 'Wed 12-23, 15:50 ET',
+    pricesAt: 'DraftKings sides at 15:40 ET (ESPN odds feed); player lines FanDuel and DraftKings at 15:45 ET (The Odds API); afternoon injury report, the 5:30 report decides the day-to-days',
+    read: [
+      'Schedule. Pistons at Hawks (ATL -2.5, opened -1.5), Cavaliers at Wizards (CLE -8.5, opened -7.5), Raptors at Grizzlies (MEM -6.5), Warriors at Clippers (LAC +4.5): rested team against the second night, line unmoved or moved a point with the read. Leans. Thunder at Pelicans moved four points to Oklahoma City (NO -1.5 to OKC -2.5) and Mavericks at Kings two to Dallas (-5.5 to -7.5): the market has gone the other way on both, so they pass by rule. Toronto is also without Barnes and has Poeltl day-to-day; Golden State has Green out and Curry and Horford day-to-day, which is why the Clippers lean is last.',
+      'Threes, at the 2.5 line. Da Silva 3-9, 3-9, 3-8 (Orlando, spread 3.5); Quickley 4-12, 4-8, 4-11 (Toronto, 6.5, on the second night after a 40-point game); Markkanen 3-9, 3-11, 3-11 (Utah, 6.5). All three starters, eight or more attempts each night, makes flat. Bane 2-8, 5-11, 7-9 clears the attempts rule but his line is 3.5, so the bet is four or more at even money. Alexander-Walker 5-12, 3-10, 3-8 at a 3.5 line is a call. McCain 4-10, 5-8, 2-8 clears the rule and has no line posted.',
+      'Rebounds. Nothing clears the rule at a real line under a 7-point spread. Davis 19, 9, 16 is 4.2 above 10.5 but the spread is 8.5 and he is day-to-day; Morez Johnson 13, 9, 13 is 3.8 above 6.5 but Dallas moved to -7.5; Bassey 4, 13, 13 has no line posted; Towns\'s line jumped to 13.5 (19, 15, 11 is 1.5 above); Kessler 20, 13, 8 is 2.2 above 11.5; Jokic 8, 4, 4 against 10.5.',
+      'Spread-barred: Blazers at Celtics (10.5, and no Boston side), Spurs at Nets (11.5), Wolves at Bucks (11.5; Ball 5-15, 2-9, 6-10 at a 3.5 line would be a call anyway). Camara\'s attempts fell to 7 on Monday.',
+    ],
+    games: [
+      { matchup: 'Pistons at Hawks', tip: '7:00 ET', line: 'ATL -2.5 (opened -1.5), total 219.5', close: '', score: '',
+        calls: [
+          { id: 'j1', type: 'game', call: 'Hawks -2.5', conf: 'lean', why: 'Detroit on the second night after winning at Oklahoma City; Atlanta off since Sunday. Line moved one point with the read.', result: '', outcome: 'pending' },
+          { id: 'j2', type: 'player', call: 'Alexander-Walker 4+ made threes (book line 3.5; FanDuel +126, DraftKings +124)', conf: 'lean', why: '5-12, 3-10, 3-8: attempts clear the rule, makes 5, 3, 3. At 3.5 the book wants four, which he has done once in three. Call, not a bet; the 12-19 lesson.', result: '', outcome: 'pending' },
+        ],
+        passes: [{ call: 'Robinson threes', why: '3-5, 5-8, 5-8: five attempts on Friday fail the rule, as they did Tuesday when he hit.', result: '' }, { call: 'Daniels rebounds', why: '9, 6, 6 against 8.5.', result: '' }, { call: 'Okongwu rebounds', why: '8, 10, 10 against 7.5: 1.8 above.', result: '' }] },
+      { matchup: 'Cavaliers at Wizards', tip: '7:00 ET', line: 'CLE -8.5 (opened -7.5), total 224.5', close: '', score: '',
+        calls: [
+          { id: 'j3', type: 'game', call: 'Cavaliers -8.5', conf: 'lean', why: 'Washington on the second night after beating Toronto; Cleveland off since Monday. Line moved one point with the read. Big number for a schedule lean, which is the risk.', result: '', outcome: 'pending' },
+        ],
+        passes: [{ call: 'Davis rebounds', why: '19, 9, 16 clears the average by 4.2, but the spread is 8.5 and he is day-to-day. The spread rule is under review; it is still the rule.', result: '' }, { call: 'Mitchell threes', why: 'Attempts 7, 10, 9: the 7 fails.', result: '' }, { call: 'Merrill threes', why: '8-13 on Monday after 2-4 and 2-2: attempts fail.', result: '' }] },
+      { matchup: 'Raptors at Grizzlies', tip: '8:00 ET', line: 'MEM -6.5, total 218.5', close: '', score: '',
+        calls: [
+          { id: 'j4', type: 'game', call: 'Grizzlies -6.5', conf: 'lean', why: 'Toronto on the second night after Washington, without Barnes and with Poeltl day-to-day; Memphis off since Monday. Line unmoved.', result: '', outcome: 'pending' },
+          { id: 'j5', type: 'player', call: 'Quickley 3+ made threes (book line 2.5; FanDuel -120, DraftKings -123)', conf: 'like', why: '4-12, 4-8, 4-11: eight or more attempts each night with Barnes out, makes flat at four. Clears the attempts rule. Second night after 40 points is the risk.', result: '', outcome: 'pending' },
+        ],
+        passes: [{ call: 'Coward threes', why: 'Attempts 5, 14, 7 and day-to-day.', result: '' }, { call: 'Murray-Boyles rebounds', why: '7, 11, 8 against 6.5: 2.2 above.', result: '' }] },
+      { matchup: 'Warriors at Clippers', tip: '10:40 ET', line: 'LAC +4.5, total 229.5', close: '', score: '',
+        calls: [
+          { id: 'j6', type: 'game', call: 'Clippers +4.5', conf: 'lean', why: 'Golden State on the second night after losing to Dallas, Green out, Curry and Horford day-to-day; Clippers off since Monday\'s 38-point loss. Line unmoved. The weakest of the four schedule leans because Curry\'s status will move it at 5:30.', result: '', outcome: 'pending' },
+        ],
+        passes: [{ call: 'Bassey rebounds', why: '4, 13, 13 and no line posted.', result: '' }, { call: 'Podziemski threes', why: 'Attempts 7, 9, 9: the 7 fails.', result: '' }, { call: 'Curry threes', why: 'Day-to-day; line 4.5.', result: '' }] },
+      { matchup: 'Hornets at Magic', tip: '7:00 ET', line: 'ORL -3.5 (opened -2.5), total 207.5', close: '', score: '',
+        calls: [
+          { id: 'j7', type: 'player', call: 'da Silva 3+ made threes (book line 2.5; FanDuel -132, DraftKings -163)', conf: 'like', why: '3-9, 3-9, 3-8: starter with eight or more attempts each night, makes flat at three. Clears the attempts rule; 5-2 on this track.', result: '', outcome: 'pending' },
+          { id: 'j8', type: 'player', call: 'Bane 4+ made threes (book line 3.5; FanDuel +100, DraftKings -106)', conf: 'lean', why: '2-8, 5-11, 7-9: attempts clear the rule, makes rising, and the line is 3.5 at even money. A bet at the book\'s line, listed last among the straights because 3.5 is a different bet from 2.5.', result: '', outcome: 'pending' },
+        ],
+        passes: [{ call: 'Side', why: 'Neither team played Tuesday; Diabate out for Charlotte is the only news and the line has moved a point on it.', result: '' }, { call: 'Allen threes', why: '5-11, 0-7, 5-8: the 7 fails.', result: '' }, { call: 'Reid rebounds', why: '8, 16, 8 against 8.5: 2.2 above.', result: '' }] },
+      { matchup: 'Jazz at Knicks', tip: '7:30 ET', line: 'NY -6.5 (opened -8.5), total 224.5', close: '', score: '',
+        calls: [
+          { id: 'j9', type: 'player', call: 'Markkanen 3+ made threes (book line 2.5; FanDuel -166, DraftKings -164)', conf: 'like', why: '3-9, 3-11, 3-11: nine or more attempts each night, makes flat at three. Clears the attempts rule for a second column (3-11 hit on Sunday). The price is the steepest on the ticket.', result: '', outcome: 'pending' },
+        ],
+        passes: [{ call: 'Side', why: 'Neither team played Tuesday; Brunson day-to-day and the line has already moved two points on it.', result: '' }, { call: 'Towns rebounds', why: '19, 15, 11 against a 13.5 line: 1.5 above. The book moved the line to him.', result: '' }, { call: 'Brunson threes', why: 'Day-to-day; attempts 4, 7, sat.', result: '' }] },
+      { matchup: 'Thunder at Pelicans', tip: '8:00 ET', line: 'OKC -2.5 (opened NO -1.5), total 226.5', close: '', score: '',
+        calls: [
+        ],
+        passes: [{ call: 'Side', why: 'Oklahoma City on the second night says New Orleans, and the line moved four points to Oklahoma City. Pass by rule.', result: '' }, { call: 'McCain threes', why: '4-10, 5-8, 2-8 clears the attempts rule and no line is posted.', result: '' }, { call: 'Hartenstein rebounds', why: '12, 16, 5 against 11.5: average 11.', result: '' }] },
+      { matchup: 'Mavericks at Kings', tip: '10:00 ET', line: 'DAL -7.5 (opened -5.5), total 227.5', close: '', score: '',
+        calls: [
+        ],
+        passes: [{ call: 'Side', why: 'Dallas on the second night says Sacramento, and the line moved two points to Dallas. Pass by rule.', result: '' }, { call: 'Johnson rebounds', why: '13, 9, 9 against 6.5 is 3.8 above, and the spread is now 7.5. The spread rule is under review; it is still the rule.', result: '' }, { call: 'Sabonis rebounds', why: '9, 15, 19 against 11.5: 2.8 above and day-to-day.', result: '' }] },
+      { matchup: 'Bulls at Heat', tip: '7:30 ET', line: 'MIA -8.5, total 236.5', close: '', score: '',
+        calls: [
+        ],
+        passes: [{ call: 'Everything', why: 'Neither team played Tuesday. Powell\'s attempts 8, 4, 7; Thompson\'s 8, 6, 8 at a 3.5 line; Giannis 10, 9, 14 against 12.5.', result: '' }] },
+      { matchup: 'Rockets at 76ers', tip: '7:30 ET', line: 'HOU -5.5 (opened -4.5), total 224.5', close: '', score: '',
+        calls: [
+        ],
+        passes: [{ call: 'Everything', why: 'Neither team played Tuesday; Embiid and LeBron out is a week old. VanVleet\'s attempts 6, 7, 15; Maxey\'s 5, 8, 7; Sengun 10, 5, 6 rebounds against 9.5.', result: '' }] },
+      { matchup: 'Pacers at Suns', tip: '9:00 ET', line: 'PHX -2.5, total 223.5', close: '', score: '',
+        calls: [
+        ],
+        passes: [{ call: 'Everything', why: 'Neither team played Tuesday; Zubac and Bridges day-to-day. Zubac 9, 13, 10 against 10.5; Booker\'s attempts 9, 4, 10.', result: '' }] },
+      { matchup: 'Nuggets at Lakers', tip: '10:00 ET', line: 'LAL -3.5 (opened -4.5), total 234.5', close: '', score: '',
+        calls: [
+        ],
+        passes: [{ call: 'Everything', why: 'Neither team played Tuesday. Kessler 20, 13, 8 against 11.5 is 2.2 above; Jokic 8, 4, 4; Reaves\'s attempts 10, 5, 10; Doncic\'s line is 4.5.', result: '' }] },
+      { matchup: 'Blazers at Celtics', tip: '7:30 ET', line: 'BOS -10.5 (opened -9.5), total 215.5', close: '', score: '',
+        calls: [
+        ],
+        passes: [{ call: 'Everything', why: 'No Boston side; 10.5 bars player calls; Camara\'s attempts fell to 7.', result: '' }] },
+      { matchup: 'Spurs at Nets', tip: '7:30 ET', line: 'SA -11.5, total 215.5', close: '', score: '',
+        calls: [
+        ],
+        passes: [{ call: 'Everything', why: '11.5 bars player calls; Champagnie\'s makes fall 4, 4, 2 anyway.', result: '' }] },
+      { matchup: 'Wolves at Bucks', tip: '8:00 ET', line: 'MIN -11.5 (opened -10.5), total 226.5', close: '', score: '',
+        calls: [
+        ],
+        passes: [{ call: 'Everything', why: '11.5 bars player calls; Ball\'s line is 3.5.', result: '' }] },
+    ],
+    notes: [],
+    bets: ['j7', 'j5', 'j9', 'j8'],
+    betsWhy: 'Da Silva, Quickley and Markkanen clear the attempts rule at the book\'s 2.5 line, in that order of price (FanDuel -132, -120, -166). Bane 4+ is fourth, at even money on a 3.5 line. The four schedule leans (Hawks, Cavaliers, Grizzlies, Clippers) are game calls; Alexander-Walker 4+ is a call.',
+    userBets: [],
     review: [],
   },
 ];
