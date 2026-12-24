@@ -563,6 +563,8 @@ function renderPitchTab() {
 function renderLab() {
   const s = seasonState.slate, lab = seasonState.lab;
   const abbrs = Object.keys(s.teams).sort();
+  // The feed carries only the teams playing that day, so a day off leaves nobody to compare.
+  if (abbrs.length < 2) return `<div class="home-empty">No games on this slate, so there are no teams to compare. The Lab is back with the next slate that has games.</div>`;
   if (!lab.home || !s.teams[lab.home]) lab.home = abbrs[0];
   if (!lab.away || !s.teams[lab.away]) lab.away = abbrs.find(a => a !== lab.home) || abbrs[0];
   const game = makeCustomGame(lab.home, lab.away);

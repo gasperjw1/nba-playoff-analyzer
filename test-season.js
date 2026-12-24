@@ -24,7 +24,12 @@ function loadCtx(withSnapshot, withUi) {
   load('js/season/data/chemistry-fit.js');
   load('js/season/data/aging-fit.js');
   load('js/season/data/season-ledger.js');
-  if (withSnapshot && fs.existsSync(path.join(__dirname, 'js/season/data/slate-snapshot.js'))) load('js/season/data/slate-snapshot.js');
+  if (withSnapshot && fs.existsSync(path.join(__dirname, 'js/season/data/slate-snapshot.js'))) {
+    load('js/season/data/slate-snapshot.js');
+    // On a day with no NBA games the snapshot is empty; tests that need a real slate then use a saved two-game one.
+    ctx.committedSlate = ctx.SEASON_SLATE_SNAPSHOT;
+    if (!ctx.SEASON_SLATE_SNAPSHOT.games.length) ctx.SEASON_SLATE_SNAPSHOT = JSON.parse(fs.readFileSync(path.join(__dirname, 'test-fixtures/season-slate.json'), 'utf8'));
+  }
   load('js/season/adapters.js');
   load('js/season/engine.js');
   load('js/season/props.js');
@@ -382,8 +387,10 @@ console.log('TEST 11: committed snapshot projects cleanly');
   if (typeof c.SEASON_SLATE_SNAPSHOT === 'undefined') {
     console.log('  (no snapshot yet — run node fetch-slate.js)');
   } else {
-    const s = c.SEASON_SLATE_SNAPSHOT;
-    assert(s.games.length > 0, 'snapshot has games');
+    const s = c.SEASON_SLATE_SNAPSHOT, real = c.committedSlate;
+    if (!real.games.length) console.log(`  (no games on ${real.date} — using the saved test slate)`);
+    assert(real.games.length > 0 || Object.keys(real.teams).length === 0, 'snapshot has games, or is an empty day off');
+    assert(s.games.length > 0, 'the slate under test has games');
     s.games.forEach(g => {
       const p = c.projectSeasonGame(g, s);
       assert(p.pHome > 0.02 && p.pHome < 0.98 && isFinite(p.total) && p.total > 180 && p.total < 280, `${g.away}@${g.home} sane projection`);
@@ -410,6 +417,19 @@ console.log('TEST 12: UI boots under a stub DOM');
     }
   } catch (e) { ok = false; console.error('  boot error:', e.stack); }
   assert(ok, 'season UI boots and renders every tab');
+
+  // A day off: the feed sends no games and no teams. Every tab must still open.
+  const off = loadCtx(true, true);
+  off.SEASON_SLATE_SNAPSHOT = { ...off.SEASON_SLATE_SNAPSHOT, games: [], teams: {} };
+  off.seasonBoot();
+  const tabs = [...vm.runInContext('SEASON_MAIN_TABS.concat(SEASON_TABS)', off)].map(([id]) => id).filter(id => id !== 'research');
+  assert(tabs.length === 12, `day off: checks all 12 tabs (found ${tabs.length})`);
+  for (const t of tabs) {
+    let err = null;
+    try { off.seasonSetTab(t); } catch (e) { err = e; }
+    assert(!err, `day off: the ${t} tab opens${err ? ` (${err.message})` : ''}`);
+  }
+  assert(/No games on this slate/.test(off.renderLab()), 'day off: the Lab says there are no teams to compare');
 }
 
 console.log('TEST 13: season.html cache-busting matches the engine version');
