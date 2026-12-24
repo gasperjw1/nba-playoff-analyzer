@@ -1032,5 +1032,230 @@ const SEASON_USER_BETS = [
    }
   ],
   "result": null
+ },
+ {
+  "id": "season-2026-12-23-001",
+  "date": "2026-12-23",
+  "loggedAt": "2026-12-24T19:27:30.339Z",
+  "type": "parlay",
+  "stake": null,
+  "americanOdds": 222,
+  "oddsSource": "FanDuel prices the user took, un-boosted from the boosted values shown (reported 2026-12-24)",
+  "boost": "50% profit boost (FanDuel); odds above are un-boosted",
+  "note": "User reported boosted values HOU -170, MIN -353, MEM -204, DAL -236; originals worked out from the boost",
+  "legs": [
+   {
+    "gameId": "401910179",
+    "team": "HOU",
+    "opponent": "PHI",
+    "side": "away",
+    "market": "moneyline",
+    "odds": -211,
+    "dkClose": -249,
+    "pOurs": 0.7262,
+    "pMarket": 0.6583,
+    "hit": true,
+    "final": "HOU 124 – PHI 97"
+   },
+   {
+    "gameId": "401910181",
+    "team": "MIN",
+    "opponent": "MIL",
+    "side": "away",
+    "market": "moneyline",
+    "odds": -522,
+    "dkClose": -516,
+    "pOurs": 0.8297,
+    "pMarket": 0.7856,
+    "hit": true,
+    "final": "MIN 104 – MIL 96"
+   },
+   {
+    "gameId": "401910180",
+    "team": "MEM",
+    "opponent": "TOR",
+    "side": "home",
+    "market": "moneyline",
+    "odds": -260,
+    "dkClose": -230,
+    "pOurs": 0.774,
+    "pMarket": 0.6969,
+    "hit": true,
+    "final": "TOR 104 – MEM 141"
+   },
+   {
+    "gameId": "401910185",
+    "team": "DAL",
+    "opponent": "SAC",
+    "side": "away",
+    "market": "moneyline",
+    "odds": -310,
+    "dkClose": -279,
+    "pOurs": 0.7532,
+    "pMarket": 0.6758,
+    "hit": true,
+    "final": "DAL 117 – SAC 111"
+   }
+  ],
+  "result": {
+   "outcome": "win",
+   "legsHit": 4,
+   "settledAt": "2026-12-24T19:27:30.339Z"
+  }
+ },
+ {
+  "id": "season-2026-12-23-002",
+  "date": "2026-12-23",
+  "loggedAt": "2026-12-24T19:27:30.339Z",
+  "type": "parlay",
+  "stake": null,
+  "americanOdds": 156,
+  "oddsSource": "FanDuel prices the user took (reported 2026-12-24)",
+  "note": "Prop legs from the ball-knower session (it named both at 3+ threes; the user took 2+)",
+  "legs": [
+   {
+    "gameId": "401910178",
+    "label": "Markkanen 2+ threes",
+    "market": "knower",
+    "odds": -500,
+    "pOurs": null,
+    "pMarket": null,
+    "parts": [
+     {
+      "player": "4066336",
+      "name": "Lauri Markkanen",
+      "team": "UTAH",
+      "stat": "fg3m",
+      "min": 2,
+      "actual": 7,
+      "hit": true
+     }
+    ],
+    "hit": true,
+    "final": "UTAH 127 – NY 114"
+   },
+   {
+    "gameId": "401910182",
+    "team": "OKC",
+    "opponent": "NO",
+    "side": "away",
+    "market": "moneyline",
+    "odds": -142,
+    "dkClose": -136,
+    "pOurs": 0.5166,
+    "pMarket": 0.4912,
+    "hit": true,
+    "final": "OKC 108 – NO 98"
+   },
+   {
+    "gameId": "401910180",
+    "label": "Quickley 2+ threes",
+    "market": "knower",
+    "odds": -400,
+    "pOurs": null,
+    "pMarket": null,
+    "parts": [
+     {
+      "player": "4395724",
+      "name": "Immanuel Quickley",
+      "team": "TOR",
+      "stat": "fg3m",
+      "min": 2,
+      "actual": 2,
+      "hit": true
+     }
+    ],
+    "hit": true,
+    "final": "TOR 104 – MEM 141"
+   }
+  ],
+  "result": {
+   "outcome": "win",
+   "legsHit": 3,
+   "settledAt": "2026-12-24T19:27:30.339Z"
+  }
+ },
+ {
+  "id": "season-2026-12-23-003",
+  "date": "2026-12-23",
+  "loggedAt": "2026-12-24T19:27:30.339Z",
+  "type": "parlay",
+  "stake": null,
+  "americanOdds": 494,
+  "oddsSource": "FanDuel prices the user took, un-boosted from the boosted values shown (reported 2026-12-24)",
+  "boost": "30% profit boost (FanDuel); odds above are un-boosted",
+  "note": "User reported boosted values ORL -149, OKC -128, MIN -406, MEM -224, DAL -262; originals worked out from the boost",
+  "legs": [
+   {
+    "gameId": "401910173",
+    "team": "ORL",
+    "opponent": "CHA",
+    "side": "home",
+    "market": "moneyline",
+    "odds": -167,
+    "dkClose": -166,
+    "pOurs": 0.7054,
+    "pMarket": 0.5813,
+    "hit": false,
+    "final": "CHA 129 – ORL 114"
+   },
+   {
+    "gameId": "401910182",
+    "team": "OKC",
+    "opponent": "NO",
+    "side": "away",
+    "market": "moneyline",
+    "odds": -142,
+    "dkClose": -136,
+    "pOurs": 0.5166,
+    "pMarket": 0.4912,
+    "hit": true,
+    "final": "OKC 108 – NO 98"
+   },
+   {
+    "gameId": "401910181",
+    "team": "MIN",
+    "opponent": "MIL",
+    "side": "away",
+    "market": "moneyline",
+    "odds": -521,
+    "dkClose": -516,
+    "pOurs": 0.8297,
+    "pMarket": 0.7856,
+    "hit": true,
+    "final": "MIN 104 – MIL 96"
+   },
+   {
+    "gameId": "401910180",
+    "team": "MEM",
+    "opponent": "TOR",
+    "side": "home",
+    "market": "moneyline",
+    "odds": -261,
+    "dkClose": -230,
+    "pOurs": 0.774,
+    "pMarket": 0.6969,
+    "hit": true,
+    "final": "TOR 104 – MEM 141"
+   },
+   {
+    "gameId": "401910185",
+    "team": "DAL",
+    "opponent": "SAC",
+    "side": "away",
+    "market": "moneyline",
+    "odds": -311,
+    "dkClose": -279,
+    "pOurs": 0.7532,
+    "pMarket": 0.6758,
+    "hit": true,
+    "final": "DAL 117 – SAC 111"
+   }
+  ],
+  "result": {
+   "outcome": "loss",
+   "legsHit": 4,
+   "settledAt": "2026-12-24T19:27:30.339Z"
+  }
  }
 ];
