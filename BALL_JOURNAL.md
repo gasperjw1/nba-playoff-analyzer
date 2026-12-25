@@ -10,7 +10,7 @@ From 12-01 there is no parlay. Each call stands on its own as a straight bet; th
 ones I would actually put money on, in order, and those are graded won-lost beside the call record.
 The three parlays (11-27 to 11-30) stay in the record as they were.
 
-Record: live 32-21 (game 8-4, player 24-17) through 12-22, 1 void; 12-23 column pending (9 calls, 4 straights); no live column 12-18, 12-20, 12-21 (all three backfilled blind on 12-22); straight bets (from 12-01) 6-7 with 1 void; prop parlays 0-3, retired 12-01. Retro (blind backfill, training only): 11-28 5-6 with 1 void; 12-01 4-3, straights 2-1; 12-03 to 12-21 (17 nights, written 12-16 and 12-22) 43-30 with 2 voids (game 14-12, player 29-18), straights 23-16. See "Two weeks of backfill" after the 12-16 column.
+Record: live 38-24 (game 12-4, player 26-20) through 12-23, 1 void; 12-25 column pending (4 calls, 4 straights); no live column 12-18, 12-20, 12-21 (backfilled blind 12-22); straight bets (from 12-01) 8-9 with 1 void; prop parlays 0-3, retired 12-01. Retro (blind backfill, training only): 11-28 5-6 with 1 void; 12-01 4-3, straights 2-1; 12-03 to 12-21 (17 nights) 43-30 with 2 voids (game 14-12, player 29-18), straights 23-16. See "Two weeks of backfill" after the 12-16 column.
 
 ---
 
@@ -2025,4 +2025,89 @@ Live column against the book's real lines. Rules 1-7 as written; the pre-registe
 
 **Straight bets, in order:** da Silva 3+ made threes (book line 2.5; FanDuel -132, DraftKings -163); Quickley 3+ made threes (book line 2.5; FanDuel -120, DraftKings -123); Markkanen 3+ made threes (book line 2.5; FanDuel -166, DraftKings -164); Bane 4+ made threes (book line 3.5; FanDuel +100, DraftKings -106). Da Silva, Quickley and Markkanen clear the attempts rule at the book's 2.5 line, in that order of price (FanDuel -132, -120, -166). Bane 4+ is fourth, at even money on a 3.5 line. The four schedule leans (Hawks, Cavaliers, Grizzlies, Clippers) are game calls; Alexander-Walker 4+ is a call.
 
+**User bets (logged by the daily session).** Three FanDuel parlays: HOU/MIN/MEM/DAL moneylines (won); Markkanen 2+ threes + OKC moneyline + Quickley 2+ threes (won: Markkanen 7-12, Quickley 2-5 over 1.5 and under the column's 2.5, Thunder by 10); ORL/OKC/MIN/MEM/DAL moneylines (lost on Orlando). The props parlay took the column's two threes calls one make lower than the column wrote them.
+
 **Passes.** Pistons at Hawks: Robinson threes (3-5, 5-8, 5-8: five attempts on Friday fail the rule, as they did Tuesday when he hit.) Pistons at Hawks: Daniels rebounds (9, 6, 6 against 8.5.) Pistons at Hawks: Okongwu rebounds (8, 10, 10 against 7.5: 1.8 above.) Cavaliers at Wizards: Davis rebounds (19, 9, 16 clears the average by 4.2, but the spread is 8.5 and he is day-to-day. The spread rule is under review; it is still the rule.) Cavaliers at Wizards: Mitchell threes (Attempts 7, 10, 9: the 7 fails.) Cavaliers at Wizards: Merrill threes (8-13 on Monday after 2-4 and 2-2: attempts fail.) Raptors at Grizzlies: Coward threes (Attempts 5, 14, 7 and day-to-day.) Raptors at Grizzlies: Murray-Boyles rebounds (7, 11, 8 against 6.5: 2.2 above.) Warriors at Clippers: Bassey rebounds (4, 13, 13 and no line posted.) Warriors at Clippers: Podziemski threes (Attempts 7, 9, 9: the 7 fails.) Warriors at Clippers: Curry threes (Day-to-day; line 4.5.) Hornets at Magic: Side (Neither team played Tuesday; Diabate out for Charlotte is the only news and the line has moved a point on it.) Hornets at Magic: Allen threes (5-11, 0-7, 5-8: the 7 fails.) Hornets at Magic: Reid rebounds (8, 16, 8 against 8.5: 2.2 above.) Jazz at Knicks: Side (Neither team played Tuesday; Brunson day-to-day and the line has already moved two points on it.) Jazz at Knicks: Towns rebounds (19, 15, 11 against a 13.5 line: 1.5 above. The book moved the line to him.) Jazz at Knicks: Brunson threes (Day-to-day; attempts 4, 7, sat.) Thunder at Pelicans: Side (Oklahoma City on the second night says New Orleans, and the line moved four points to Oklahoma City. Pass by rule.) Thunder at Pelicans: McCain threes (4-10, 5-8, 2-8 clears the attempts rule and no line is posted.) Thunder at Pelicans: Hartenstein rebounds (12, 16, 5 against 11.5: average 11.) Mavericks at Kings: Side (Dallas on the second night says Sacramento, and the line moved two points to Dallas. Pass by rule.) Mavericks at Kings: Johnson rebounds (13, 9, 9 against 6.5 is 3.8 above, and the spread is now 7.5. The spread rule is under review; it is still the rule.) Mavericks at Kings: Sabonis rebounds (9, 15, 19 against 11.5: 2.8 above and day-to-day.) Bulls at Heat: Everything (Neither team played Tuesday. Powell's attempts 8, 4, 7; Thompson's 8, 6, 8 at a 3.5 line; Giannis 10, 9, 14 against 12.5.) Rockets at 76ers: Everything (Neither team played Tuesday; Embiid and LeBron out is a week old. VanVleet's attempts 6, 7, 15; Maxey's 5, 8, 7; Sengun 10, 5, 6 rebounds against 9.5.) Pacers at Suns: Everything (Neither team played Tuesday; Zubac and Bridges day-to-day. Zubac 9, 13, 10 against 10.5; Booker's attempts 9, 4, 10.) Nuggets at Lakers: Everything (Neither team played Tuesday. Kessler 20, 13, 8 against 11.5 is 2.2 above; Jokic 8, 4, 4; Reaves's attempts 10, 5, 10; Doncic's line is 4.5.) Blazers at Celtics: Everything (No Boston side; 10.5 bars player calls; Camara's attempts fell to 7.) Spurs at Nets: Everything (11.5 bars player calls; Champagnie's makes fall 4, 4, 2 anyway.) Wolves at Bucks: Everything (11.5 bars player calls; Ball's line is 3.5.)
+
+### Grading (DraftKings close from the ESPN odds feed)
+
+| # | Call | What happened | Grade |
+|---|---|---|---|
+| 1 | Hawks -2.5 | Atlanta by 27 | HIT |
+| 2 | Alexander-Walker 4+ threes (call) | 1-6 from three | MISS |
+| 3 | Cavaliers -8.5 (closed -10.5) | Cleveland by 13; covered 8.5 and the 10.5 close | HIT |
+| 4 | Grizzlies -6.5 (closed -5.5) | Memphis by 37 | HIT |
+| 5 | Quickley 3+ threes (bet) | 2-5 from three in 21 minutes of a 37-point loss | MISS |
+| 6 | Clippers +4.5 (closed +5.5) | Clippers outright by 5 | HIT |
+| 7 | da Silva 3+ threes (bet) | 2-4 from three in 39 minutes; four attempts | MISS |
+| 8 | Bane 4+ threes (bet) | 4-11 from three, 28 points | HIT |
+| 9 | Markkanen 3+ threes (bet) | 7-12 from three, 30 points | HIT |
+| – | Pistons at Hawks: Robinson threes (passed) | not pulled | – |
+| – | Pistons at Hawks: Daniels rebounds (passed) | not pulled | – |
+| – | Pistons at Hawks: Okongwu rebounds (passed) | not pulled | – |
+| – | Cavaliers at Wizards: Davis rebounds (passed) | not pulled; Davis was day-to-day | – |
+| – | Cavaliers at Wizards: Mitchell threes (passed) | not pulled | – |
+| – | Cavaliers at Wizards: Merrill threes (passed) | not pulled | – |
+| – | Raptors at Grizzlies: Coward threes (passed) | not pulled | – |
+| – | Raptors at Grizzlies: Murray-Boyles rebounds (passed) | not pulled | – |
+| – | Warriors at Clippers: Bassey rebounds (passed) | 5 in 16 minutes; no line was posted | – |
+| – | Warriors at Clippers: Podziemski threes (passed) | 5-10; attempts 7, 9, 9 failed the rule and he hit | – |
+| – | Warriors at Clippers: Curry threes (passed) | 5-17 | – |
+| – | Hornets at Magic: Side (passed) | Charlotte outright by 15, a sixth straight win | – |
+| – | Hornets at Magic: Allen threes (passed) | not pulled | – |
+| – | Hornets at Magic: Reid rebounds (passed) | not pulled | – |
+| – | Jazz at Knicks: Side (passed) | Utah outright as an 8.5-point dog | – |
+| – | Jazz at Knicks: Towns rebounds (passed) | 15 against 13.5; the book's move to 13.5 was right to pass on | – |
+| – | Jazz at Knicks: Brunson threes (passed) | 2-6 | – |
+| – | Thunder at Pelicans: Side (passed) | Thunder by 10 on the second night; the four-point move was right and the pass on it was right | – |
+| – | Thunder at Pelicans: McCain threes (passed) | 4-10 with no line posted | – |
+| – | Thunder at Pelicans: Hartenstein rebounds (passed) | 11 | – |
+| – | Mavericks at Kings: Side (passed) | Dallas by 6 on the second night, no cover at 7.5; the moved-line pass cost nothing | – |
+| – | Mavericks at Kings: Johnson rebounds (passed) | 5 against 6.5; the spread rule passed a loser | – |
+| – | Mavericks at Kings: Sabonis rebounds (passed) | not pulled | – |
+| – | Bulls at Heat: Everything (passed) | Chicago outright by 33 as an 8.5-point dog | – |
+| – | Rockets at 76ers: Everything (passed) | Houston by 27 | – |
+| – | Pacers at Suns: Everything (passed) | Indiana outright by 29 | – |
+| – | Nuggets at Lakers: Everything (passed) | Denver outright by 22; Murray 8-12; Kessler 4 in 25 minutes | – |
+| – | Blazers at Celtics: Everything (passed) | Boston by 3 in overtime, no cover | – |
+| – | Spurs at Nets: Everything (passed) | Spurs by 4, no cover | – |
+| – | Wolves at Bucks: Everything (passed) | Wolves by 8, no cover | – |
+
+Night 6-3 (game 4-0, player 2-3). Straights 2-2. Live record 38-24, straights 8-9 with 1 void. Game calls 12-4 live.
+
+### Review
+
+The four schedule leans went 4-0 and three of them by double digits (Atlanta 27, Memphis 37, Cleveland 13), with the Clippers winning outright as the dog. That is the rested-against-second-night read at its best, and it was written at numbers the market then moved toward on two of the four. Live game calls are 12-4. It stays a lean until it beats the close over a real sample, but it is the only side read this track has, and it is working.
+
+The threes split 2-2 and both misses were minutes, not shooting: Quickley played 21 minutes in a 37-point loss (2-5), da Silva got four attempts in 39 minutes as Charlotte ran Orlando off the floor. Bane 4-11 at 3.5 and Markkanen 7-12 hit. The family is 28-13 at the 2.5 line, 1-2 at 3.5.
+
+The user took Markkanen and Quickley at 2+ in a FanDuel parlay with the Thunder moneyline and won; Quickley's 2-5 lost my 3+ and won their 2+. Lower lines at shorter prices on the column's threes have now beaten the column's own line twice (Camara 2+, Quickley 2+). That is a real pattern worth a pre-registered test: 2+ at the book's price against 3+ at the book's price, over the next thirty threes calls.
+
+Five outright dogs (Charlotte, Utah, Chicago by 33, Indiana by 29, Denver by 22) and none of them were readable from the schedule; three were against teams that had just played Monday, which is not a read either.
+
+---
+
+## 2026-12-25 — Christmas column: five games
+
+Live column against the book's real lines, written before the noon tip. Rules 1-7 as written. Nobody played Thursday, so there are no schedule reads; every side is a pass, three of them because the line has already moved on the news (Spurs at Knicks six points to San Antonio, Thunder at Wolves eight points to Minnesota, Nuggets at Warriors two to Denver) and the other two because Boston is never a side and the Lakers without Doncic still have Reaves.
+
+### What I read
+
+- Spurs at Knicks (SA -4.5, opened NY -1.5; 211.5). Towns 15, 19, 15 rebounds against a 12.5 line: 3.8 above, last game above. Bridges 4-10, 2-8, 7-14 clears the attempts rule but his line is 1.5, which is not the bet the rule was built on. Wembanyama 13, 12, 16 against 12.5 is 1.2 above; Champagnie's attempts fell to 5.
+- Thunder at Wolves (MIN -4.5, opened OKC -3.5; 223.5). Jalen Williams, Wallace, Mitchell and Jaylin Williams out for Oklahoma City, and an eight-point swing says the market expects more. McCain 4-10, 2-8, 4-10 from three at a 2.5 line and plus money. Hartenstein 16, 12, 11 against 11.5 is 1.5 above; Gobert 14, 10, 18 is 2.5 above.
+- Nuggets at Warriors (DEN -4.5, opened -2.5; 236.5). Curry day-to-day after 5-17; Green back Wednesday. Podziemski 3-9, 7-9, 5-10 from three, nine or more attempts each night. Murray 8-12 Wednesday but 5 attempts Monday; Jokic 4, 8, 6 rebounds against 10.5.
+- Heat at Celtics (BOS -6.5; 226.5). Robinson 7, 11, 11 rebounds against DraftKings' 6.5 (FanDuel 7.5): 3.2 above the lower line in 24-minute stints. Tatum's makes fall 7, 4, 2; George's attempts 7, 11, 12; Thompson's 8, 6, 10.
+- 76ers at Lakers (LAL -1.5; 219.5). Doncic out, Embiid out, LeBron day-to-day in his return to Los Angeles. Nothing clears a rule: Maxey 0-5 and seven attempts, Reaves 0-5, Kessler 8, 20, 4.
+
+### Calls (DraftKings sides at 11:40 ET (ESPN odds feed); player lines FanDuel and DraftKings at 11:45 ET (The Odds API); morning injury report)
+
+| # | Game | Call | Conf. | Why |
+|---|---|---|---|---|
+| 1 | Spurs at Knicks (SA -4.5 (opened NY -1.5), total 211.5) | Towns 13+ rebounds (book line 12.5; DraftKings -107, FanDuel -118) | like | 15, 19, 15 his last three, average 3.8 above the line, last game above it, spread 4.5. Clears the rebound rule at a fair price against a Spurs front of Wembanyama and Kornet. |
+| 2 | Thunder at Wolves (MIN -4.5 (opened OKC -3.5), total 223.5) | McCain 3+ made threes (book line 2.5; FanDuel +104, DraftKings -106) | like | 4-10, 2-8, 4-10: eight or more attempts each night as a starter with Jalen Williams, Wallace and Mitchell out, makes noisy, not falling. Clears the attempts rule at plus money. |
+| 3 | Nuggets at Warriors (DEN -4.5 (opened -2.5), total 236.5) | Podziemski 3+ made threes (book line 2.5; FanDuel -114, DraftKings -105) | like | 3-9, 7-9, 5-10: nine or more attempts each night as a starter, makes 3, 7, 5. Clears the attempts rule; if Curry sits the attempts go up, not down. |
+| 4 | Heat at Celtics (BOS -6.5 (opened -5.5), total 226.5) | Robinson 7+ rebounds (DraftKings line 6.5, -145; FanDuel 7.5, +104) | lean | 7, 11, 11 his last three in 24 to 26 minutes off the bench: average 9.7, 3.2 above DraftKings' line, last game above it, spread 6.5. Clears the rule at DraftKings' number and misses FanDuel's by 0.8. The -145 is the Collins shape; listed last for that reason. |
+
+**Straight bets, in order:** Towns 13+ rebounds (book line 12.5; DraftKings -107, FanDuel -118); McCain 3+ made threes (book line 2.5; FanDuel +104, DraftKings -106); Podziemski 3+ made threes (book line 2.5; FanDuel -114, DraftKings -105); Robinson 7+ rebounds (DraftKings line 6.5, -145; FanDuel 7.5, +104). Towns 13+ rebounds (DraftKings -107) first: 3.8 above the line in a 4.5-point game. McCain 3+ (FanDuel +104) and Podziemski 3+ (FanDuel -114) on the attempts rule. Robinson 7+ (DraftKings -145) last, a bench rebound bet at a steep price that the rule allows and the queued price cap would not.
+
+**Passes.** Spurs at Knicks: Side (Six-point move to San Antonio since the open on no schedule read. Pass by rule.) Spurs at Knicks: Bridges threes (4-10, 2-8, 7-14 clears the attempts rule and the book's line is 1.5.) Spurs at Knicks: Wembanyama rebounds (13, 12, 16 against 12.5: 1.2 above.) Thunder at Wolves: Side (Eight-point swing to Minnesota since the open. Pass by rule; whatever the market knows, I do not.) Thunder at Wolves: Hartenstein rebounds (16, 12, 11 against 11.5: 1.5 above.) Thunder at Wolves: Gobert rebounds (14, 10, 18 against 11.5: 2.5 above.) Thunder at Wolves: Ball threes (Attempts 9, 10, 5 and the line is 3.5.) Nuggets at Warriors: Side (Two points to Denver since the open with Curry day-to-day; no schedule read. Pass.) Nuggets at Warriors: Murray threes (Attempts 7, 5, 12: the 5 fails.) Nuggets at Warriors: Curry threes (Day-to-day; line 4.5; two games in the last three.) Nuggets at Warriors: Jokic rebounds (4, 8, 6 against 10.5.) Heat at Celtics: Side (No Boston side.) Heat at Celtics: Tatum threes (7-11, 4-10, 2-10: makes falling, and the line is 3.5.) Heat at Celtics: George threes (Attempts 7, 11, 12: the 7 fails.) Heat at Celtics: Thompson threes (Attempts 8, 6, 10 and the line is 3.5.) Heat at Celtics: Giannis rebounds (10, 9, 9 against 12.5.) 76ers at Lakers: Side (Doncic out is the read and the line has not moved on it since the open, which means it was in the number already; Reaves is a second creator, so the lone-engine fade does not apply. LeBron's status at tip is the other half.) 76ers at Lakers: Maxey threes (1-7, 0-5 and seven attempts.) 76ers at Lakers: Kessler rebounds (8, 20, 4 against 11.5.) 76ers at Lakers: Reaves threes (Attempts 10, 5, 3.)
