@@ -2,17 +2,6412 @@
 // Source: https://nb-ai.josh2899.chatgpt.site/saved.json (+ /api/rankings). Do not hand-edit; re-run the script.
 const SEASON_SLATE_SNAPSHOT = {
  "source": "nb.ai",
- "date": "2026-12-24",
- "fetchedAt": "2026-12-24T14:02:34.343999+00:00",
+ "date": "2026-12-25",
+ "fetchedAt": "2026-12-25T16:00:14.506358+00:00",
  "modelVersion": "0.6",
  "league": {
   "ortg": 114.5,
   "pace": 99,
   "derived": false,
-  "teams": 0
+  "teams": 10
  },
- "teams": {},
- "games": [],
+ "teams": {
+  "BOS": {
+   "abbr": "BOS",
+   "name": "Celtics",
+   "city": "Boston",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+   "prior": {
+    "ortg": 115.06892314380941,
+    "drtg": 106.4095997004564,
+    "pace": 98.39040075797263,
+    "games": 82
+   },
+   "current": {
+    "ppg": 112.96774193548387,
+    "papg": 103.83870967741936,
+    "games": 31
+   },
+   "rest": {
+    "restDays": 1,
+    "backToBack": false,
+    "threeInFour": false,
+    "schedulePoints": 0
+   },
+   "players": [
+    {
+     "id": "4433188",
+     "name": "Devin Carter",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.42,
+     "starter": false,
+     "depthRank": 4,
+     "avg": {
+      "min": 6.5,
+      "pts": 0,
+      "reb": 2,
+      "ast": 1,
+      "tpm": 0,
+      "stl": 0.25,
+      "blk": 0,
+      "to": 1,
+      "fgm": 0,
+      "fga": 1.25,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0.75
+     },
+     "seasonGames": 4,
+     "games": 42,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "5142621",
+     "name": "Chris Cenac Jr.",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.18,
+     "starter": false,
+     "depthRank": 4,
+     "avg": {
+      "min": 8,
+      "pts": 2.6,
+      "reb": 2.6,
+      "ast": 0.4,
+      "tpm": 0.2,
+      "stl": 0.2,
+      "blk": 0.1,
+      "to": 0.7,
+      "fgm": 1.1,
+      "fga": 2.6,
+      "ftm": 0.2,
+      "fta": 0.4,
+      "tpa": 1.1
+     },
+     "seasonGames": 10,
+     "games": 10,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "3195",
+     "name": "Mike Conley",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.97,
+     "starter": false,
+     "depthRank": 3,
+     "avg": {
+      "min": 11.833333333333334,
+      "pts": 5.75,
+      "reb": 1.4166666666666667,
+      "ast": 2.6666666666666665,
+      "tpm": 1.3333333333333333,
+      "stl": 0.9166666666666666,
+      "blk": 0.08333333333333333,
+      "to": 0.6666666666666666,
+      "fgm": 1.8333333333333333,
+      "fga": 3.25,
+      "ftm": 0.75,
+      "fta": 0.75,
+      "tpa": 2.0833333333333335
+     },
+     "seasonGames": 12,
+     "games": 66,
+     "h2h": null,
+     "recent": {
+      "lastPts": 12,
+      "lastMin": 0
+     }
+    },
+    {
+     "id": "4277951",
+     "name": "Luka Garza",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.85,
+     "starter": false,
+     "depthRank": 3,
+     "avg": {
+      "min": 13.407407407407407,
+      "pts": 5.777777777777778,
+      "reb": 2.6666666666666665,
+      "ast": 1.2962962962962963,
+      "tpm": 0.9259259259259259,
+      "stl": 0.25925925925925924,
+      "blk": 0.4074074074074074,
+      "to": 0.48148148148148145,
+      "fgm": 2.037037037037037,
+      "fga": 4.407407407407407,
+      "ftm": 0.7777777777777778,
+      "fta": 1.2962962962962963,
+      "tpa": 2.3703703703703702
+     },
+     "seasonGames": 27,
+     "games": 96,
+     "h2h": {
+      "pts": 6.7,
+      "reb": 2.8,
+      "ast": 0.5,
+      "n": 6
+     },
+     "recent": {
+      "lastPts": 6,
+      "lastMin": 0
+     }
+    },
+    {
+     "id": "4251",
+     "name": "Paul George",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 38.39,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 30.8,
+      "pts": 19.12,
+      "reb": 4.88,
+      "ast": 3.72,
+      "tpm": 3.16,
+      "stl": 1.88,
+      "blk": 0.24,
+      "to": 2.6,
+      "fgm": 6.92,
+      "fga": 15.56,
+      "ftm": 2.12,
+      "fta": 2.56,
+      "tpa": 7.96
+     },
+     "seasonGames": 25,
+     "games": 62,
+     "h2h": {
+      "pts": 20.6,
+      "reb": 5.7,
+      "ast": 3.7,
+      "n": 35
+     },
+     "recent": {
+      "lastPts": 21,
+      "lastMin": 43
+     }
+    },
+    {
+     "id": "5175647",
+     "name": "Hugo Gonzalez",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 7.72,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 14.366666666666667,
+      "pts": 4.1,
+      "reb": 2.8333333333333335,
+      "ast": 0.7333333333333333,
+      "tpm": 0.5666666666666667,
+      "stl": 0.4666666666666667,
+      "blk": 0.36666666666666664,
+      "to": 0.7333333333333333,
+      "fgm": 1.4666666666666666,
+      "fga": 3.6333333333333333,
+      "ftm": 0.6,
+      "fta": 0.9333333333333333,
+      "tpa": 2.1
+     },
+     "seasonGames": 30,
+     "games": 103,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 4
+     }
+    },
+    {
+     "id": "4397251",
+     "name": "Ron Harper Jr.",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.25,
+     "starter": false,
+     "depthRank": 6,
+     "avg": {
+      "min": 9.222222222222221,
+      "pts": 3.2222222222222223,
+      "reb": 0.6666666666666666,
+      "ast": 0.3888888888888889,
+      "tpm": 0.7222222222222222,
+      "stl": 0.3333333333333333,
+      "blk": 0.05555555555555555,
+      "to": 0.2777777777777778,
+      "fgm": 1.2222222222222223,
+      "fga": 2.6666666666666665,
+      "ftm": 0.05555555555555555,
+      "fta": 0.16666666666666666,
+      "tpa": 2
+     },
+     "seasonGames": 18,
+     "games": 46,
+     "h2h": null,
+     "recent": {
+      "lastPts": 6,
+      "lastMin": 0
+     }
+    },
+    {
+     "id": "4065804",
+     "name": "Sam Hauser",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 17.35,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 20.806451612903224,
+      "pts": 7.903225806451613,
+      "reb": 2.806451612903226,
+      "ast": 1.3548387096774193,
+      "tpm": 2.161290322580645,
+      "stl": 0.5806451612903226,
+      "blk": 0.16129032258064516,
+      "to": 0.22580645161290322,
+      "fgm": 2.774193548387097,
+      "fga": 6.354838709677419,
+      "ftm": 0.1935483870967742,
+      "fta": 0.22580645161290322,
+      "tpa": 5.193548387096774
+     },
+     "seasonGames": 31,
+     "games": 109,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 16
+     }
+    },
+    {
+     "id": "5106283",
+     "name": "Dillon Mitchell",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.09,
+     "starter": false,
+     "depthRank": 8,
+     "avg": {
+      "min": 4,
+      "pts": 1,
+      "reb": 0,
+      "ast": 0.5,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "fgm": 0.5,
+      "fga": 0.5,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0
+     },
+     "seasonGames": 2,
+     "games": 2,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "4066354",
+     "name": "Payton Pritchard",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 29.13,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 28.5,
+      "pts": 13.392857142857142,
+      "reb": 2.7857142857142856,
+      "ast": 4.107142857142857,
+      "tpm": 2.1785714285714284,
+      "stl": 0.7142857142857143,
+      "blk": 0.14285714285714285,
+      "to": 1.3928571428571428,
+      "fgm": 4.857142857142857,
+      "fga": 12.035714285714286,
+      "ftm": 1.5,
+      "fta": 1.8571428571428572,
+      "tpa": 6.5
+     },
+     "seasonGames": 28,
+     "games": 107,
+     "h2h": {
+      "pts": 8.4,
+      "reb": 3.2,
+      "ast": 2.7,
+      "n": 18
+     },
+     "recent": {
+      "lastPts": 11,
+      "lastMin": 30
+     }
+    },
+    {
+     "id": "4397424",
+     "name": "Neemias Queta",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 27,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 23.5,
+      "pts": 10.821428571428571,
+      "reb": 7.535714285714286,
+      "ast": 2.2142857142857144,
+      "tpm": 0.42857142857142855,
+      "stl": 0.39285714285714285,
+      "blk": 1.0357142857142858,
+      "to": 1.8928571428571428,
+      "fgm": 4.285714285714286,
+      "fga": 7.214285714285714,
+      "ftm": 1.8214285714285714,
+      "fta": 2.9285714285714284,
+      "tpa": 0.6071428571428571
+     },
+     "seasonGames": 28,
+     "games": 104,
+     "h2h": null,
+     "recent": {
+      "lastPts": 17,
+      "lastMin": 27
+     }
+    },
+    {
+     "id": "4351852",
+     "name": "Mitchell Robinson",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 22.26,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 19.5,
+      "pts": 5.5,
+      "reb": 6.458333333333333,
+      "ast": 0.7916666666666666,
+      "tpm": 0,
+      "stl": 0.75,
+      "blk": 1.125,
+      "to": 0.8333333333333334,
+      "fgm": 2.1666666666666665,
+      "fga": 3.125,
+      "ftm": 1.1666666666666667,
+      "fta": 2.4583333333333335,
+      "tpa": 0
+     },
+     "seasonGames": 24,
+     "games": 85,
+     "h2h": null,
+     "recent": {
+      "lastPts": 4,
+      "lastMin": 24
+     }
+    },
+    {
+     "id": "4593841",
+     "name": "Baylor Scheierman",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 25.03,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 20.133333333333333,
+      "pts": 7.1,
+      "reb": 4.533333333333333,
+      "ast": 1.6,
+      "tpm": 1.5,
+      "stl": 0.8666666666666667,
+      "blk": 0.06666666666666667,
+      "to": 1.0666666666666667,
+      "fgm": 2.4,
+      "fga": 5.533333333333333,
+      "ftm": 0.8,
+      "fta": 0.8,
+      "tpa": 3.533333333333333
+     },
+     "seasonGames": 30,
+     "games": 107,
+     "h2h": null,
+     "recent": {
+      "lastPts": 6,
+      "lastMin": 28
+     }
+    },
+    {
+     "id": "4065648",
+     "name": "Jayson Tatum",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 38.26,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 35.42857142857143,
+      "pts": 27.178571428571427,
+      "reb": 7.535714285714286,
+      "ast": 6.785714285714286,
+      "tpm": 3,
+      "stl": 1,
+      "blk": 0.6071428571428571,
+      "to": 3.5357142857142856,
+      "fgm": 8.75,
+      "fga": 20.75,
+      "ftm": 6.678571428571429,
+      "fta": 8.035714285714286,
+      "tpa": 8.75
+     },
+     "seasonGames": 28,
+     "games": 44,
+     "h2h": {
+      "pts": 23,
+      "reb": 7.7,
+      "ast": 4.2,
+      "n": 27
+     },
+     "recent": {
+      "lastPts": 26,
+      "lastMin": 41
+     }
+    },
+    {
+     "id": "4683689",
+     "name": "Jordan Walsh",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 24,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 15.172413793103448,
+      "pts": 5.517241379310345,
+      "reb": 2.9655172413793105,
+      "ast": 0.5172413793103449,
+      "tpm": 0.9310344827586207,
+      "stl": 0.5517241379310345,
+      "blk": 0.13793103448275862,
+      "to": 0.41379310344827586,
+      "fgm": 2.103448275862069,
+      "fga": 4.344827586206897,
+      "ftm": 0.3793103448275862,
+      "fta": 0.4827586206896552,
+      "tpa": 2.6206896551724137
+     },
+     "seasonGames": 29,
+     "games": 97,
+     "h2h": null,
+     "recent": {
+      "lastPts": 7,
+      "lastMin": 15
+     }
+    },
+    {
+     "id": "3078576",
+     "name": "Derrick White",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 36.35,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 30.82758620689655,
+      "pts": 13.827586206896552,
+      "reb": 3.4827586206896552,
+      "ast": 5.103448275862069,
+      "tpm": 2.103448275862069,
+      "stl": 1.2413793103448276,
+      "blk": 0.6206896551724138,
+      "to": 1.5172413793103448,
+      "fgm": 4.896551724137931,
+      "fga": 11.862068965517242,
+      "ftm": 1.9310344827586208,
+      "fta": 2.103448275862069,
+      "tpa": 6.137931034482759
+     },
+     "seasonGames": 29,
+     "games": 106,
+     "h2h": null,
+     "recent": {
+      "lastPts": 15,
+      "lastMin": 38
+     }
+    },
+    {
+     "id": "4702745",
+     "name": "Amari Williams",
+     "pos": "F",
+     "status": "Out",
+     "injury": "See official report for full injury details",
+     "availability": 0,
+     "projMin": 0.16,
+     "starter": false,
+     "depthRank": 5,
+     "avg": {
+      "min": 3,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 1,
+      "fgm": 0,
+      "fga": 0,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0
+     },
+     "seasonGames": 1,
+     "games": 22,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": null
+     }
+    }
+   ]
+  },
+  "DEN": {
+   "abbr": "DEN",
+   "name": "Nuggets",
+   "city": "Denver",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+   "prior": {
+    "ortg": 116.3593918705352,
+    "drtg": 113.63688575741885,
+    "pace": 101.37901857672955,
+    "games": 82
+   },
+   "current": {
+    "ppg": 116.10714285714286,
+    "papg": 114.85714285714286,
+    "games": 28
+   },
+   "rest": {
+    "restDays": 1,
+    "backToBack": false,
+    "threeInFour": false,
+    "schedulePoints": 0
+   },
+   "players": [
+    {
+     "id": "4277848",
+     "name": "Marvin Bagley III",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 14.74,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 12.928571428571429,
+      "pts": 6.178571428571429,
+      "reb": 3.5357142857142856,
+      "ast": 0.5,
+      "tpm": 0.2857142857142857,
+      "stl": 0.2857142857142857,
+      "blk": 0.42857142857142855,
+      "to": 0.32142857142857145,
+      "fgm": 2.4642857142857144,
+      "fga": 4.535714285714286,
+      "ftm": 0.9642857142857143,
+      "fta": 1.3928571428571428,
+      "tpa": 0.8214285714285714
+     },
+     "seasonGames": 28,
+     "games": 88,
+     "h2h": {
+      "pts": 11.5,
+      "reb": 5.7,
+      "ast": 0.9,
+      "n": 11
+     },
+     "recent": {
+      "lastPts": 2,
+      "lastMin": 14
+     }
+    },
+    {
+     "id": "4431767",
+     "name": "Christian Braun",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 24,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 31.925925925925927,
+      "pts": 12.296296296296296,
+      "reb": 4.37037037037037,
+      "ast": 2.5555555555555554,
+      "tpm": 1.5185185185185186,
+      "stl": 1.5555555555555556,
+      "blk": 0.2962962962962963,
+      "to": 1.2962962962962963,
+      "fgm": 4.703703703703703,
+      "fga": 9.37037037037037,
+      "ftm": 1.3703703703703705,
+      "fta": 1.7037037037037037,
+      "tpa": 4.185185185185185
+     },
+     "seasonGames": 27,
+     "games": 71,
+     "h2h": {
+      "pts": 8.5,
+      "reb": 4,
+      "ast": 2.1,
+      "n": 15
+     },
+     "recent": {
+      "lastPts": 9,
+      "lastMin": 18
+     }
+    },
+    {
+     "id": "4698719",
+     "name": "Trevon Brazile",
+     "pos": "F",
+     "status": "Out",
+     "injury": "Injury/Illness - Right Thumb Sprain",
+     "availability": 0,
+     "projMin": 0.94,
+     "starter": false,
+     "depthRank": 3,
+     "avg": {
+      "min": 18,
+      "pts": 6.12,
+      "reb": 4.56,
+      "ast": 0.28,
+      "tpm": 0.72,
+      "stl": 0.44,
+      "blk": 0.64,
+      "to": 0.48,
+      "fgm": 2.4,
+      "fga": 4.12,
+      "ftm": 0.6,
+      "fta": 1.04,
+      "tpa": 1.84
+     },
+     "seasonGames": 25,
+     "games": 25,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "3978",
+     "name": "DeMar DeRozan",
+     "pos": "G",
+     "status": "Out",
+     "injury": "Personal Reasons",
+     "availability": 0,
+     "projMin": 6.8,
+     "starter": false,
+     "depthRank": 5,
+     "avg": {
+      "min": 20.692307692307693,
+      "pts": 9.76923076923077,
+      "reb": 2.3076923076923075,
+      "ast": 2.1538461538461537,
+      "tpm": 0.15384615384615385,
+      "stl": 0.6538461538461539,
+      "blk": 0.15384615384615385,
+      "to": 0.9615384615384616,
+      "fgm": 3.076923076923077,
+      "fga": 7.5,
+      "ftm": 3.4615384615384617,
+      "fta": 4,
+      "tpa": 1.0384615384615385
+     },
+     "seasonGames": 26,
+     "games": 103,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 6
+     }
+    },
+    {
+     "id": "4065813",
+     "name": "Alpha Diallo",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 4.34,
+     "starter": false,
+     "depthRank": 5,
+     "avg": {
+      "min": 6.818181818181818,
+      "pts": 1.6363636363636365,
+      "reb": 1,
+      "ast": 0.45454545454545453,
+      "tpm": 0.18181818181818182,
+      "stl": 0.18181818181818182,
+      "blk": 0.2727272727272727,
+      "to": 0.45454545454545453,
+      "fgm": 0.7272727272727273,
+      "fga": 2,
+      "ftm": 0,
+      "fta": 0.2727272727272727,
+      "tpa": 1
+     },
+     "seasonGames": 11,
+     "games": 11,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "2991139",
+     "name": "Kris Dunn",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 20.36,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 23.285714285714285,
+      "pts": 6.178571428571429,
+      "reb": 3.642857142857143,
+      "ast": 3.7857142857142856,
+      "tpm": 0.6785714285714286,
+      "stl": 1.8928571428571428,
+      "blk": 0.42857142857142855,
+      "to": 1.4285714285714286,
+      "fgm": 2.357142857142857,
+      "fga": 5.25,
+      "ftm": 0.7857142857142857,
+      "fta": 0.9642857142857143,
+      "tpa": 2.2142857142857144
+     },
+     "seasonGames": 28,
+     "games": 110,
+     "h2h": {
+      "pts": 7.4,
+      "reb": 3.1,
+      "ast": 2.9,
+      "n": 21
+     },
+     "recent": {
+      "lastPts": 11,
+      "lastMin": 20
+     }
+    },
+    {
+     "id": "4066648",
+     "name": "Rui Hachimura",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 30,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 29.52,
+      "pts": 14.08,
+      "reb": 6.12,
+      "ast": 1.52,
+      "tpm": 2.28,
+      "stl": 0.84,
+      "blk": 0.24,
+      "to": 1.2,
+      "fgm": 5.2,
+      "fga": 11.6,
+      "ftm": 1.4,
+      "fta": 2,
+      "tpa": 5.52
+     },
+     "seasonGames": 25,
+     "games": 93,
+     "h2h": {
+      "pts": 14.4,
+      "reb": 4.7,
+      "ast": 1.4,
+      "n": 21
+     },
+     "recent": {
+      "lastPts": 12,
+      "lastMin": 30
+     }
+    },
+    {
+     "id": "4433607",
+     "name": "DaRon Holmes II",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 3.32,
+     "starter": false,
+     "depthRank": 4,
+     "avg": {
+      "min": 3,
+      "pts": 0.7142857142857143,
+      "reb": 0.42857142857142855,
+      "ast": 0.2857142857142857,
+      "tpm": 0.14285714285714285,
+      "stl": 0.2857142857142857,
+      "blk": 0,
+      "to": 0.14285714285714285,
+      "fgm": 0.2857142857142857,
+      "fga": 1.2857142857142858,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 1
+     },
+     "seasonGames": 7,
+     "games": 32,
+     "h2h": null,
+     "recent": {
+      "lastPts": 2,
+      "lastMin": 4
+     }
+    },
+    {
+     "id": "4565698",
+     "name": "Bryce Hopkins",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.3,
+     "starter": false,
+     "depthRank": 6,
+     "avg": {
+      "min": 13.444444444444445,
+      "pts": 4.444444444444445,
+      "reb": 2,
+      "ast": 0.3333333333333333,
+      "tpm": 0.2222222222222222,
+      "stl": 0.2222222222222222,
+      "blk": 0,
+      "to": 0.6666666666666666,
+      "fgm": 1.6666666666666667,
+      "fga": 3.2222222222222223,
+      "ftm": 0.8888888888888888,
+      "fta": 1.2222222222222223,
+      "tpa": 0.6666666666666666
+     },
+     "seasonGames": 9,
+     "games": 9,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "3138196",
+     "name": "Cameron Johnson",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 24,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 27.52,
+      "pts": 12.08,
+      "reb": 3.44,
+      "ast": 2.36,
+      "tpm": 1.96,
+      "stl": 1.28,
+      "blk": 0.16,
+      "to": 1.12,
+      "fgm": 4.36,
+      "fga": 9.64,
+      "ftm": 1.4,
+      "fta": 1.72,
+      "tpa": 5.52
+     },
+     "seasonGames": 25,
+     "games": 79,
+     "h2h": {
+      "pts": 10.1,
+      "reb": 3.3,
+      "ast": 2.3,
+      "n": 18
+     },
+     "recent": {
+      "lastPts": 11,
+      "lastMin": 20
+     }
+    },
+    {
+     "id": "3112335",
+     "name": "Nikola Jokic",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 31.28,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 35.92857142857143,
+      "pts": 23.285714285714285,
+      "reb": 9.964285714285714,
+      "ast": 8.892857142857142,
+      "tpm": 1.3214285714285714,
+      "stl": 1.5,
+      "blk": 0.75,
+      "to": 3.642857142857143,
+      "fgm": 8.892857142857142,
+      "fga": 16.821428571428573,
+      "ftm": 4.178571428571429,
+      "fta": 4.857142857142857,
+      "tpa": 3.9642857142857144
+     },
+     "seasonGames": 28,
+     "games": 94,
+     "h2h": {
+      "pts": 21.2,
+      "reb": 10.8,
+      "ast": 7.4,
+      "n": 38
+     },
+     "recent": {
+      "lastPts": 14,
+      "lastMin": 30
+     }
+    },
+    {
+     "id": "4592427",
+     "name": "Spencer Jones",
+     "pos": "F",
+     "status": "Out",
+     "injury": "Injury/Illness - Left Thumb Sprain",
+     "availability": 0,
+     "projMin": 10.01,
+     "starter": false,
+     "depthRank": 4,
+     "avg": {
+      "min": 16.615384615384617,
+      "pts": 3.3846153846153846,
+      "reb": 2,
+      "ast": 0.6153846153846154,
+      "tpm": 0.6923076923076923,
+      "stl": 0.15384615384615385,
+      "blk": 0.46153846153846156,
+      "to": 0.6153846153846154,
+      "fgm": 1.2307692307692308,
+      "fga": 2.6923076923076925,
+      "ftm": 0.23076923076923078,
+      "fta": 0.3076923076923077,
+      "tpa": 1.7692307692307692
+     },
+     "seasonGames": 13,
+     "games": 76,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 12
+     }
+    },
+    {
+     "id": "3135046",
+     "name": "Tyus Jones",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 2.97,
+     "starter": false,
+     "depthRank": 4,
+     "avg": {
+      "min": 9.333333333333334,
+      "pts": 1.7619047619047619,
+      "reb": 0.6666666666666666,
+      "ast": 1.6666666666666667,
+      "tpm": 0.19047619047619047,
+      "stl": 0.3333333333333333,
+      "blk": 0.14285714285714285,
+      "to": 0.5238095238095238,
+      "fgm": 0.6190476190476191,
+      "fga": 2.0476190476190474,
+      "ftm": 0.3333333333333333,
+      "fta": 0.38095238095238093,
+      "tpa": 0.9047619047619048
+     },
+     "seasonGames": 21,
+     "games": 88,
+     "h2h": null,
+     "recent": {
+      "lastPts": 1,
+      "lastMin": 3
+     }
+    },
+    {
+     "id": "3936099",
+     "name": "Derrick Jones Jr.",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 22.51,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 27.037037037037038,
+      "pts": 10.851851851851851,
+      "reb": 4.592592592592593,
+      "ast": 1.0740740740740742,
+      "tpm": 1.4814814814814814,
+      "stl": 1.0740740740740742,
+      "blk": 0.8518518518518519,
+      "to": 1.0740740740740742,
+      "fgm": 3.962962962962963,
+      "fga": 7.2592592592592595,
+      "ftm": 1.4444444444444444,
+      "fta": 2.2962962962962963,
+      "tpa": 3.3703703703703702
+     },
+     "seasonGames": 27,
+     "games": 77,
+     "h2h": {
+      "pts": 7.4,
+      "reb": 4,
+      "ast": 0.8,
+      "n": 22
+     },
+     "recent": {
+      "lastPts": 12,
+      "lastMin": 23
+     }
+    },
+    {
+     "id": "3936299",
+     "name": "Jamal Murray",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 31.28,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 35.666666666666664,
+      "pts": 26.11111111111111,
+      "reb": 4.518518518518518,
+      "ast": 5.555555555555555,
+      "tpm": 3.2222222222222223,
+      "stl": 1.2962962962962963,
+      "blk": 0.9629629629629629,
+      "to": 2.4444444444444446,
+      "fgm": 8.74074074074074,
+      "fga": 17.25925925925926,
+      "ftm": 5.407407407407407,
+      "fta": 6,
+      "tpa": 7.2592592592592595
+     },
+     "seasonGames": 27,
+     "games": 104,
+     "h2h": null,
+     "recent": {
+      "lastPts": 39,
+      "lastMin": 30
+     }
+    },
+    {
+     "id": "4433629",
+     "name": "Ryan Nembhard",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 5.12,
+     "starter": false,
+     "depthRank": 99,
+     "avg": {
+      "min": 11.642857142857142,
+      "pts": 3.5714285714285716,
+      "reb": 1,
+      "ast": 2.4285714285714284,
+      "tpm": 0.2857142857142857,
+      "stl": 0.5,
+      "blk": 0.07142857142857142,
+      "to": 0.9285714285714286,
+      "fgm": 1.3571428571428572,
+      "fga": 3.7857142857142856,
+      "ftm": 0.5714285714285714,
+      "fta": 0.7142857142857143,
+      "tpa": 1.3571428571428572
+     },
+     "seasonGames": 14,
+     "games": 74,
+     "h2h": null,
+     "recent": {
+      "lastPts": 1,
+      "lastMin": 5
+     }
+    },
+    {
+     "id": "4432181",
+     "name": "Julian Strawther",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 18.3,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 17.916666666666668,
+      "pts": 10.5,
+      "reb": 3.1666666666666665,
+      "ast": 2,
+      "tpm": 1.5833333333333333,
+      "stl": 0.5833333333333334,
+      "blk": 0,
+      "to": 1.1666666666666667,
+      "fgm": 3.8333333333333335,
+      "fga": 8.25,
+      "ftm": 1.25,
+      "fta": 1.5,
+      "tpa": 4.583333333333333
+     },
+     "seasonGames": 12,
+     "games": 69,
+     "h2h": null,
+     "recent": {
+      "lastPts": 15,
+      "lastMin": 21
+     }
+    },
+    {
+     "id": "5105592",
+     "name": "Cam Whitmore",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.38,
+     "starter": false,
+     "depthRank": 7,
+     "avg": {
+      "min": 8,
+      "pts": 6,
+      "reb": 1.3333333333333333,
+      "ast": 0.3333333333333333,
+      "tpm": 0.3333333333333333,
+      "stl": 0.3333333333333333,
+      "blk": 0,
+      "to": 0.6666666666666666,
+      "fgm": 2,
+      "fga": 3.3333333333333335,
+      "ftm": 1.6666666666666667,
+      "fta": 2.3333333333333335,
+      "tpa": 1.3333333333333333
+     },
+     "seasonGames": 3,
+     "games": 24,
+     "h2h": {
+      "pts": 6.2,
+      "reb": 1.4,
+      "ast": 0.6,
+      "n": 5
+     },
+     "recent": {
+      "lastPts": 10,
+      "lastMin": null
+     }
+    }
+   ]
+  },
+  "GS": {
+   "abbr": "GS",
+   "name": "Warriors",
+   "city": "Golden State",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+   "prior": {
+    "ortg": 112.21495450177714,
+    "drtg": 112.71877490725146,
+    "pace": 101.20991919728301,
+    "games": 82
+   },
+   "current": {
+    "ppg": 113.23333333333333,
+    "papg": 113.73333333333333,
+    "games": 30
+   },
+   "rest": {
+    "restDays": 1,
+    "backToBack": false,
+    "threeInFour": true,
+    "schedulePoints": -0.5
+   },
+   "players": [
+    {
+     "id": "4397886",
+     "name": "Charles Bassey",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 17,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 18.571428571428573,
+      "pts": 9.678571428571429,
+      "reb": 6.892857142857143,
+      "ast": 1.1785714285714286,
+      "tpm": 0,
+      "stl": 0.42857142857142855,
+      "blk": 0.8214285714285714,
+      "to": 1.2857142857142858,
+      "fgm": 4.107142857142857,
+      "fga": 6.357142857142857,
+      "ftm": 1.4642857142857142,
+      "fta": 2,
+      "tpa": 0.10714285714285714
+     },
+     "seasonGames": 28,
+     "games": 41,
+     "h2h": null,
+     "recent": {
+      "lastPts": 12,
+      "lastMin": 16
+     }
+    },
+    {
+     "id": "6430",
+     "name": "Jimmy Butler III",
+     "pos": "F",
+     "status": "Out",
+     "injury": "See official report for full injury details",
+     "availability": 0,
+     "projMin": 0.6,
+     "starter": false,
+     "depthRank": 7,
+     "avg": {
+      "min": 0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "fgm": 0,
+      "fga": 0,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0
+     },
+     "seasonGames": 0,
+     "games": 38,
+     "h2h": {
+      "pts": 19.6,
+      "reb": 4.8,
+      "ast": 4.6,
+      "n": 28
+     },
+     "recent": null
+    },
+    {
+     "id": "4433149",
+     "name": "LJ Cryer",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.36,
+     "starter": false,
+     "depthRank": 6,
+     "avg": {
+      "min": 11.352941176470589,
+      "pts": 6.588235294117647,
+      "reb": 0.7058823529411765,
+      "ast": 1.4705882352941178,
+      "tpm": 1.588235294117647,
+      "stl": 0.058823529411764705,
+      "blk": 0,
+      "to": 0.29411764705882354,
+      "fgm": 2.235294117647059,
+      "fga": 5.588235294117647,
+      "ftm": 0.5294117647058824,
+      "fta": 0.5882352941176471,
+      "tpa": 4
+     },
+     "seasonGames": 17,
+     "games": 35,
+     "h2h": null,
+     "recent": {
+      "lastPts": 5,
+      "lastMin": 0
+     }
+    },
+    {
+     "id": "3975",
+     "name": "Stephen Curry",
+     "pos": "G",
+     "status": "Questionable",
+     "injury": "See official report for full injury details",
+     "availability": 0.5,
+     "projMin": 31.19,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 28.352941176470587,
+      "pts": 29.058823529411764,
+      "reb": 3.9411764705882355,
+      "ast": 4.0588235294117645,
+      "tpm": 4.823529411764706,
+      "stl": 0.8235294117647058,
+      "blk": 0.23529411764705882,
+      "to": 1.8823529411764706,
+      "fgm": 8.529411764705882,
+      "fga": 16.764705882352942,
+      "ftm": 7.176470588235294,
+      "fta": 7.411764705882353,
+      "tpa": 10.352941176470589
+     },
+     "seasonGames": 17,
+     "games": 60,
+     "h2h": null,
+     "recent": {
+      "lastPts": 32,
+      "lastMin": 31
+     }
+    },
+    {
+     "id": "6589",
+     "name": "Draymond Green",
+     "pos": "F",
+     "status": "Probable",
+     "injury": "See official report for full injury details",
+     "availability": 0.9,
+     "projMin": 31,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 26.227272727272727,
+      "pts": 4.136363636363637,
+      "reb": 4.636363636363637,
+      "ast": 6.045454545454546,
+      "tpm": 0.5909090909090909,
+      "stl": 0.8636363636363636,
+      "blk": 0.6363636363636364,
+      "to": 2.6818181818181817,
+      "fgm": 1.5454545454545454,
+      "fga": 4.045454545454546,
+      "ftm": 0.45454545454545453,
+      "fta": 0.8181818181818182,
+      "tpa": 2.0454545454545454
+     },
+     "seasonGames": 22,
+     "games": 90,
+     "h2h": null,
+     "recent": {
+      "lastPts": 4,
+      "lastMin": 31
+     }
+    },
+    {
+     "id": "3213",
+     "name": "Al Horford",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 12.84,
+     "starter": false,
+     "depthRank": 3,
+     "avg": {
+      "min": 16.384615384615383,
+      "pts": 4.038461538461538,
+      "reb": 3.6153846153846154,
+      "ast": 1.8461538461538463,
+      "tpm": 0.9230769230769231,
+      "stl": 0.2692307692307692,
+      "blk": 0.9230769230769231,
+      "to": 0.5,
+      "fgm": 1.5384615384615385,
+      "fga": 4.6923076923076925,
+      "ftm": 0.038461538461538464,
+      "fta": 0.07692307692307693,
+      "tpa": 3.230769230769231
+     },
+     "seasonGames": 26,
+     "games": 71,
+     "h2h": {
+      "pts": 13.3,
+      "reb": 7.2,
+      "ast": 3.1,
+      "n": 35
+     },
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 13
+     }
+    },
+    {
+     "id": "4703396",
+     "name": "Graham Ike",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.2,
+     "starter": false,
+     "depthRank": 4,
+     "avg": {
+      "min": 8.882352941176471,
+      "pts": 3.7058823529411766,
+      "reb": 2.0588235294117645,
+      "ast": 1.1764705882352942,
+      "tpm": 0.29411764705882354,
+      "stl": 0.4117647058823529,
+      "blk": 0.35294117647058826,
+      "to": 0.5294117647058824,
+      "fgm": 1.2941176470588236,
+      "fga": 2.8823529411764706,
+      "ftm": 0.8235294117647058,
+      "fta": 1.0588235294117647,
+      "tpa": 0.7058823529411765
+     },
+     "seasonGames": 17,
+     "games": 17,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "5175737",
+     "name": "Yaxel Lendeborg",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 33.53,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 31.966666666666665,
+      "pts": 18.3,
+      "reb": 7.2,
+      "ast": 4.233333333333333,
+      "tpm": 1.7,
+      "stl": 0.9,
+      "blk": 0.7666666666666667,
+      "to": 2.8666666666666667,
+      "fgm": 6.6,
+      "fga": 14.566666666666666,
+      "ftm": 3.4,
+      "fta": 4.566666666666666,
+      "tpa": 5.1
+     },
+     "seasonGames": 30,
+     "games": 30,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "4897449",
+     "name": "Malevy Leons",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.25,
+     "starter": false,
+     "depthRank": 6,
+     "avg": {
+      "min": 6.428571428571429,
+      "pts": 1.3571428571428572,
+      "reb": 1.2857142857142858,
+      "ast": 0.2857142857142857,
+      "tpm": 0.14285714285714285,
+      "stl": 0.2857142857142857,
+      "blk": 0.42857142857142855,
+      "to": 0.07142857142857142,
+      "fgm": 0.42857142857142855,
+      "fga": 1.4285714285714286,
+      "ftm": 0.35714285714285715,
+      "fta": 0.42857142857142855,
+      "tpa": 0.42857142857142855
+     },
+     "seasonGames": 14,
+     "games": 39,
+     "h2h": null,
+     "recent": {
+      "lastPts": 2,
+      "lastMin": 0
+     }
+    },
+    {
+     "id": "4066436",
+     "name": "De'Anthony Melton",
+     "pos": "G",
+     "status": "Out",
+     "injury": "Injury/Illness - Left Knee Injury",
+     "availability": 0,
+     "projMin": 11.73,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 23.25,
+      "pts": 10,
+      "reb": 3.75,
+      "ast": 3.1666666666666665,
+      "tpm": 2.25,
+      "stl": 1.5416666666666667,
+      "blk": 0.5833333333333334,
+      "to": 1.875,
+      "fgm": 3.2083333333333335,
+      "fga": 8.291666666666666,
+      "ftm": 1.3333333333333333,
+      "fta": 1.5833333333333333,
+      "tpa": 5.541666666666667
+     },
+     "seasonGames": 24,
+     "games": 73,
+     "h2h": {
+      "pts": 10.3,
+      "reb": 4.1,
+      "ast": 3.3,
+      "n": 16
+     },
+     "recent": {
+      "lastPts": 19,
+      "lastMin": 0
+     }
+    },
+    {
+     "id": "4432171",
+     "name": "Moses Moody",
+     "pos": "G",
+     "status": "Out",
+     "injury": "See official report for full injury details",
+     "availability": 0,
+     "projMin": 0.58,
+     "starter": false,
+     "depthRank": 6,
+     "avg": {
+      "min": 0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "fgm": 0,
+      "fga": 0,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0
+     },
+     "seasonGames": 0,
+     "games": 60,
+     "h2h": {
+      "pts": 8.6,
+      "reb": 2.3,
+      "ast": 1.2,
+      "n": 12
+     },
+     "recent": null
+    },
+    {
+     "id": "2990969",
+     "name": "Georges Niang",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 15.84,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 17.866666666666667,
+      "pts": 6.266666666666667,
+      "reb": 2.533333333333333,
+      "ast": 1.4666666666666666,
+      "tpm": 1.1,
+      "stl": 0.4,
+      "blk": 0.13333333333333333,
+      "to": 1.1,
+      "fgm": 2.4,
+      "fga": 6.466666666666667,
+      "ftm": 0.36666666666666664,
+      "fta": 0.5333333333333333,
+      "tpa": 4
+     },
+     "seasonGames": 30,
+     "games": 30,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "3134903",
+     "name": "Gary Payton II",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 11.9,
+     "starter": false,
+     "depthRank": 3,
+     "avg": {
+      "min": 14.518518518518519,
+      "pts": 5.222222222222222,
+      "reb": 2.4814814814814814,
+      "ast": 1.037037037037037,
+      "tpm": 0.4074074074074074,
+      "stl": 0.8148148148148148,
+      "blk": 0.1111111111111111,
+      "to": 0.8518518518518519,
+      "fgm": 2.2962962962962963,
+      "fga": 4.7407407407407405,
+      "ftm": 0.2222222222222222,
+      "fta": 0.2222222222222222,
+      "tpa": 1.8518518518518519
+     },
+     "seasonGames": 27,
+     "games": 100,
+     "h2h": {
+      "pts": 6,
+      "reb": 3,
+      "ast": 0.9,
+      "n": 17
+     },
+     "recent": {
+      "lastPts": 4,
+      "lastMin": 13
+     }
+    },
+    {
+     "id": "4709138",
+     "name": "Brandin Podziemski",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 34.83,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 33.285714285714285,
+      "pts": 17.285714285714285,
+      "reb": 4.857142857142857,
+      "ast": 4,
+      "tpm": 2.9285714285714284,
+      "stl": 1,
+      "blk": 0.32142857142857145,
+      "to": 1.8571428571428572,
+      "fgm": 5.964285714285714,
+      "fga": 12.214285714285714,
+      "ftm": 2.4285714285714284,
+      "fta": 3.4285714285714284,
+      "tpa": 7
+     },
+     "seasonGames": 28,
+     "games": 110,
+     "h2h": {
+      "pts": 14.5,
+      "reb": 5.9,
+      "ast": 4.5,
+      "n": 12
+     },
+     "recent": {
+      "lastPts": 24,
+      "lastMin": 37
+     }
+    },
+    {
+     "id": "3102531",
+     "name": "Kristaps Porzingis",
+     "pos": "C",
+     "status": "Out",
+     "injury": "Not With Team",
+     "availability": 0,
+     "projMin": 0.54,
+     "starter": false,
+     "depthRank": 5,
+     "avg": {
+      "min": 0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "fgm": 0,
+      "fga": 0,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0
+     },
+     "seasonGames": 0,
+     "games": 32,
+     "h2h": {
+      "pts": 21.4,
+      "reb": 7.5,
+      "ast": 1.9,
+      "n": 17
+     },
+     "recent": null
+    },
+    {
+     "id": "4897262",
+     "name": "Will Richard",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 13.46,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 18.037037037037038,
+      "pts": 6,
+      "reb": 2.2962962962962963,
+      "ast": 1.037037037037037,
+      "tpm": 0.9259259259259259,
+      "stl": 0.7037037037037037,
+      "blk": 0.2222222222222222,
+      "to": 0.7037037037037037,
+      "fgm": 2.185185185185185,
+      "fga": 4.62962962962963,
+      "ftm": 0.7037037037037037,
+      "fta": 0.8518518518518519,
+      "tpa": 2.5555555555555554
+     },
+     "seasonGames": 27,
+     "games": 96,
+     "h2h": {
+      "pts": 6.2,
+      "reb": 2.8,
+      "ast": 1.6,
+      "n": 5
+     },
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 11
+     }
+    },
+    {
+     "id": "4997536",
+     "name": "Gui Santos",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 24.33,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 20.814814814814813,
+      "pts": 8.37037037037037,
+      "reb": 3.5925925925925926,
+      "ast": 2.111111111111111,
+      "tpm": 0.9259259259259259,
+      "stl": 0.5925925925925926,
+      "blk": 0.3333333333333333,
+      "to": 1.1851851851851851,
+      "fgm": 2.7777777777777777,
+      "fga": 6.074074074074074,
+      "ftm": 1.8888888888888888,
+      "fta": 2.5555555555555554,
+      "tpa": 2.740740740740741
+     },
+     "seasonGames": 27,
+     "games": 95,
+     "h2h": {
+      "pts": 8,
+      "reb": 4.3,
+      "ast": 2.7,
+      "n": 7
+     },
+     "recent": {
+      "lastPts": 2,
+      "lastMin": 23
+     }
+    },
+    {
+     "id": "4397040",
+     "name": "Brandon Williams",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 16.77,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 15.956521739130435,
+      "pts": 10.956521739130435,
+      "reb": 1.9565217391304348,
+      "ast": 2.0869565217391304,
+      "tpm": 0.7391304347826086,
+      "stl": 0.782608695652174,
+      "blk": 0.34782608695652173,
+      "to": 1.3043478260869565,
+      "fgm": 3.5652173913043477,
+      "fga": 8.391304347826088,
+      "ftm": 3.0869565217391304,
+      "fta": 3.6956521739130435,
+      "tpa": 2.739130434782609
+     },
+     "seasonGames": 23,
+     "games": 89,
+     "h2h": null,
+     "recent": {
+      "lastPts": 17,
+      "lastMin": 16
+     }
+    }
+   ]
+  },
+  "LAL": {
+   "abbr": "LAL",
+   "name": "Lakers",
+   "city": "Los Angeles",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+   "prior": {
+    "ortg": 115.62983790533559,
+    "drtg": 112.12829030452583,
+    "pace": 100.78746533856604,
+    "games": 82
+   },
+   "current": {
+    "ppg": 117.13333333333334,
+    "papg": 112.4,
+    "games": 30
+   },
+   "rest": {
+    "restDays": 1,
+    "backToBack": false,
+    "threeInFour": false,
+    "schedulePoints": 0
+   },
+   "players": [
+    {
+     "id": "5113969",
+     "name": "Cameron Carr",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 9.4,
+     "starter": false,
+     "depthRank": 5,
+     "avg": {
+      "min": 6.7,
+      "pts": 3.5,
+      "reb": 1,
+      "ast": 0.2,
+      "tpm": 0.7,
+      "stl": 0.1,
+      "blk": 0,
+      "to": 0.4,
+      "fgm": 1.3,
+      "fga": 3.4,
+      "ftm": 0.2,
+      "fta": 0.2,
+      "tpa": 2.5
+     },
+     "seasonGames": 10,
+     "games": 10,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "5105817",
+     "name": "Carson Cooper",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.2,
+     "starter": false,
+     "depthRank": 5,
+     "avg": {
+      "min": 9,
+      "pts": 2.5,
+      "reb": 2.75,
+      "ast": 1.75,
+      "tpm": 0,
+      "stl": 0.25,
+      "blk": 0,
+      "to": 0.5,
+      "fgm": 0.5,
+      "fga": 1,
+      "ftm": 1.5,
+      "fta": 2.5,
+      "tpa": 0
+     },
+     "seasonGames": 4,
+     "games": 4,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "3945274",
+     "name": "Luka Doncic",
+     "pos": "G",
+     "status": "Out",
+     "injury": "See official report for full injury details",
+     "availability": 0,
+     "projMin": 27.94,
+     "starter": false,
+     "depthRank": 1,
+     "avg": {
+      "min": 35.88,
+      "pts": 36,
+      "reb": 6.48,
+      "ast": 7.8,
+      "tpm": 4.76,
+      "stl": 1.72,
+      "blk": 0.52,
+      "to": 4.88,
+      "fgm": 11.56,
+      "fga": 25.28,
+      "ftm": 8.12,
+      "fta": 9.52,
+      "tpa": 13.2
+     },
+     "seasonGames": 25,
+     "games": 90,
+     "h2h": {
+      "pts": 24.8,
+      "reb": 8,
+      "ast": 7.9,
+      "n": 12
+     },
+     "recent": {
+      "lastPts": 24,
+      "lastMin": 24
+     }
+    },
+    {
+     "id": "4397014",
+     "name": "Quentin Grimes",
+     "pos": "G",
+     "status": "Available",
+     "injury": "Injury/Illness - Right Finger Splint",
+     "availability": 1,
+     "projMin": 24,
+     "starter": true,
+     "depthRank": 2,
+     "avg": {
+      "min": 29,
+      "pts": 12.392857142857142,
+      "reb": 3.0714285714285716,
+      "ast": 2.9642857142857144,
+      "tpm": 1.8571428571428572,
+      "stl": 0.6785714285714286,
+      "blk": 0.25,
+      "to": 1.75,
+      "fgm": 3.8214285714285716,
+      "fga": 8.321428571428571,
+      "ftm": 2.892857142857143,
+      "fta": 3.6785714285714284,
+      "tpa": 4.571428571428571
+     },
+     "seasonGames": 28,
+     "games": 103,
+     "h2h": {
+      "pts": 10,
+      "reb": 3.6,
+      "ast": 2.2,
+      "n": 5
+     },
+     "recent": {
+      "lastPts": 4,
+      "lastMin": 22
+     }
+    },
+    {
+     "id": "4868423",
+     "name": "Jaden Hardy",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 4.87,
+     "starter": false,
+     "depthRank": 7,
+     "avg": {
+      "min": 3.5555555555555554,
+      "pts": 1.8888888888888888,
+      "reb": 0.4444444444444444,
+      "ast": 0.6666666666666666,
+      "tpm": 0.4444444444444444,
+      "stl": 0.2222222222222222,
+      "blk": 0,
+      "to": 0.1111111111111111,
+      "fgm": 0.4444444444444444,
+      "fga": 2,
+      "ftm": 0.5555555555555556,
+      "fta": 0.6666666666666666,
+      "tpa": 1.6666666666666667
+     },
+     "seasonGames": 9,
+     "games": 66,
+     "h2h": null,
+     "recent": {
+      "lastPts": 6,
+      "lastMin": 6
+     }
+    },
+    {
+     "id": "4683774",
+     "name": "Bronny James",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 6.67,
+     "starter": false,
+     "depthRank": 4,
+     "avg": {
+      "min": 3.375,
+      "pts": 1,
+      "reb": 0,
+      "ast": 0,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0.125,
+      "to": 0.25,
+      "fgm": 0.25,
+      "fga": 0.5,
+      "ftm": 0.5,
+      "fta": 0.5,
+      "tpa": 0.25
+     },
+     "seasonGames": 8,
+     "games": 50,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 9
+     }
+    },
+    {
+     "id": "4433599",
+     "name": "Arthur Kaluma",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.38,
+     "starter": false,
+     "depthRank": 7,
+     "avg": {
+      "min": 0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "fgm": 0,
+      "fga": 0,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0
+     },
+     "seasonGames": 0,
+     "games": 0,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "4433136",
+     "name": "Walker Kessler",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 34,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 31.82758620689655,
+      "pts": 12.448275862068966,
+      "reb": 11.172413793103448,
+      "ast": 2,
+      "tpm": 0.034482758620689655,
+      "stl": 0.9655172413793104,
+      "blk": 2.2413793103448274,
+      "to": 1.6206896551724137,
+      "fgm": 5.241379310344827,
+      "fga": 7.793103448275862,
+      "ftm": 1.9310344827586208,
+      "fta": 3.5517241379310347,
+      "tpa": 0.06896551724137931
+     },
+     "seasonGames": 29,
+     "games": 34,
+     "h2h": null,
+     "recent": {
+      "lastPts": 5,
+      "lastMin": 25
+     }
+    },
+    {
+     "id": "4592691",
+     "name": "Jake LaRavia",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 33,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 26.482758620689655,
+      "pts": 6.931034482758621,
+      "reb": 4.310344827586207,
+      "ast": 1.9310344827586208,
+      "tpm": 1.0344827586206897,
+      "stl": 1.2413793103448276,
+      "blk": 0.5172413793103449,
+      "to": 0.9310344827586207,
+      "fgm": 2.586206896551724,
+      "fga": 5.586206896551724,
+      "ftm": 0.7241379310344828,
+      "fta": 1.206896551724138,
+      "tpa": 2.5172413793103448
+     },
+     "seasonGames": 29,
+     "games": 111,
+     "h2h": {
+      "pts": 11.2,
+      "reb": 4.4,
+      "ast": 1.6,
+      "n": 5
+     },
+     "recent": {
+      "lastPts": 4,
+      "lastMin": 18
+     }
+    },
+    {
+     "id": "3155535",
+     "name": "Kevon Looney",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 6.51,
+     "starter": false,
+     "depthRank": 4,
+     "avg": {
+      "min": 8.285714285714286,
+      "pts": 2,
+      "reb": 3,
+      "ast": 0.14285714285714285,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "fgm": 0.7142857142857143,
+      "fga": 1.4285714285714286,
+      "ftm": 0.5714285714285714,
+      "fta": 0.5714285714285714,
+      "tpa": 0
+     },
+     "seasonGames": 7,
+     "games": 28,
+     "h2h": {
+      "pts": 6.4,
+      "reb": 6.1,
+      "ast": 2.1,
+      "n": 14
+     },
+     "recent": {
+      "lastPts": 2,
+      "lastMin": 7
+     }
+    },
+    {
+     "id": "4278580",
+     "name": "Sandro Mamukelashvili",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 16.39,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 20.166666666666668,
+      "pts": 8,
+      "reb": 3.966666666666667,
+      "ast": 1.4,
+      "tpm": 1.1333333333333333,
+      "stl": 0.6666666666666666,
+      "blk": 0.5,
+      "to": 0.7666666666666667,
+      "fgm": 2.9,
+      "fga": 6.866666666666666,
+      "ftm": 1.0666666666666667,
+      "fta": 1.3333333333333333,
+      "tpa": 3.4
+     },
+     "seasonGames": 30,
+     "games": 110,
+     "h2h": {
+      "pts": 4.7,
+      "reb": 2.9,
+      "ast": 1.7,
+      "n": 7
+     },
+     "recent": {
+      "lastPts": 7,
+      "lastMin": 16
+     }
+    },
+    {
+     "id": "4702972",
+     "name": "Chris Manon",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.12,
+     "starter": false,
+     "depthRank": 8,
+     "avg": {
+      "min": 3.5,
+      "pts": 1,
+      "reb": 0.5,
+      "ast": 0,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "fgm": 0.5,
+      "fga": 1.5,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0.5
+     },
+     "seasonGames": 2,
+     "games": 11,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "5114350",
+     "name": "AK Okereke",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.19,
+     "starter": false,
+     "depthRank": 99,
+     "avg": {
+      "min": 0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "fgm": 0,
+      "fga": 0,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0
+     },
+     "seasonGames": 0,
+     "games": 0,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "4066457",
+     "name": "Austin Reaves",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 34,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 35.875,
+      "pts": 25.125,
+      "reb": 4,
+      "ast": 5.166666666666667,
+      "tpm": 2.4583333333333335,
+      "stl": 1,
+      "blk": 0.25,
+      "to": 3.2083333333333335,
+      "fgm": 8.291666666666666,
+      "fga": 17.5,
+      "ftm": 6.083333333333333,
+      "fta": 6.833333333333333,
+      "tpa": 6.708333333333333
+     },
+     "seasonGames": 24,
+     "games": 75,
+     "h2h": null,
+     "recent": {
+      "lastPts": 18,
+      "lastMin": 27
+     }
+    },
+    {
+     "id": "4277811",
+     "name": "Collin Sexton",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 15.03,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 17.24137931034483,
+      "pts": 10.068965517241379,
+      "reb": 1.793103448275862,
+      "ast": 2.206896551724138,
+      "tpm": 0.9655172413793104,
+      "stl": 0.5517241379310345,
+      "blk": 0.2413793103448276,
+      "to": 1.4827586206896552,
+      "fgm": 3.6551724137931036,
+      "fga": 8.10344827586207,
+      "ftm": 1.793103448275862,
+      "fta": 2.413793103448276,
+      "tpa": 3.413793103448276
+     },
+     "seasonGames": 29,
+     "games": 97,
+     "h2h": null,
+     "recent": {
+      "lastPts": 10,
+      "lastMin": 13
+     }
+    },
+    {
+     "id": "5060631",
+     "name": "Adou Thiero",
+     "pos": "F",
+     "status": "Available",
+     "injury": "Injury/Illness - Face Mask",
+     "availability": 1,
+     "projMin": 14.87,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 9.307692307692308,
+      "pts": 2.5384615384615383,
+      "reb": 1.7692307692307692,
+      "ast": 0.6923076923076923,
+      "tpm": 0,
+      "stl": 0.6153846153846154,
+      "blk": 0.6153846153846154,
+      "to": 0.3076923076923077,
+      "fgm": 0.8461538461538461,
+      "fga": 2.076923076923077,
+      "ftm": 0.8461538461538461,
+      "fta": 1.2307692307692308,
+      "tpa": 0.3076923076923077
+     },
+     "seasonGames": 13,
+     "games": 38,
+     "h2h": null,
+     "recent": {
+      "lastPts": 3,
+      "lastMin": 16
+     }
+    },
+    {
+     "id": "3907498",
+     "name": "Matisse Thybulle",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 24,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 23.20689655172414,
+      "pts": 6.379310344827586,
+      "reb": 2.4482758620689653,
+      "ast": 1.0344827586206897,
+      "tpm": 1.3448275862068966,
+      "stl": 2.2413793103448274,
+      "blk": 0.7931034482758621,
+      "to": 1,
+      "fgm": 2.2758620689655173,
+      "fga": 5.206896551724138,
+      "ftm": 0.4827586206896552,
+      "fta": 0.5517241379310345,
+      "tpa": 3.8275862068965516
+     },
+     "seasonGames": 29,
+     "games": 59,
+     "h2h": {
+      "pts": 3.8,
+      "reb": 1.5,
+      "ast": 0.8,
+      "n": 4
+     },
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 16
+     }
+    },
+    {
+     "id": "4278077",
+     "name": "Jarred Vanderbilt",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 10.01,
+     "starter": false,
+     "depthRank": 3,
+     "avg": {
+      "min": 10.590909090909092,
+      "pts": 1.4090909090909092,
+      "reb": 3.5454545454545454,
+      "ast": 0.9090909090909091,
+      "tpm": 0,
+      "stl": 0.7272727272727273,
+      "blk": 0.2727272727272727,
+      "to": 0.45454545454545453,
+      "fgm": 0.6818181818181818,
+      "fga": 0.9545454545454546,
+      "ftm": 0.045454545454545456,
+      "fta": 0.4090909090909091,
+      "tpa": 0
+     },
+     "seasonGames": 22,
+     "games": 87,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 11
+     }
+    },
+    {
+     "id": "4433137",
+     "name": "Ziaire Williams",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 19.55,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 22.11111111111111,
+      "pts": 8.74074074074074,
+      "reb": 2.6666666666666665,
+      "ast": 1.4074074074074074,
+      "tpm": 1.6666666666666667,
+      "stl": 0.9629629629629629,
+      "blk": 0.18518518518518517,
+      "to": 0.6666666666666666,
+      "fgm": 3.111111111111111,
+      "fga": 5.888888888888889,
+      "ftm": 0.8518518518518519,
+      "fta": 1.0740740740740742,
+      "tpa": 3.740740740740741
+     },
+     "seasonGames": 27,
+     "games": 83,
+     "h2h": {
+      "pts": 9.7,
+      "reb": 3.6,
+      "ast": 1.1,
+      "n": 9
+     },
+     "recent": {
+      "lastPts": 16,
+      "lastMin": 18
+     }
+    }
+   ]
+  },
+  "MIA": {
+   "abbr": "MIA",
+   "name": "Heat",
+   "city": "Miami",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+   "prior": {
+    "ortg": 114.07561099893502,
+    "drtg": 112.14827426634733,
+    "pace": 104.54339052618867,
+    "games": 82
+   },
+   "current": {
+    "ppg": 118.5,
+    "papg": 116.76666666666667,
+    "games": 30
+   },
+   "rest": {
+    "restDays": 1,
+    "backToBack": false,
+    "threeInFour": false,
+    "schedulePoints": 0
+   },
+   "players": [
+    {
+     "id": "4066261",
+     "name": "Bam Adebayo",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 34,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 33.266666666666666,
+      "pts": 19.533333333333335,
+      "reb": 8.6,
+      "ast": 3.433333333333333,
+      "tpm": 1,
+      "stl": 1.6666666666666667,
+      "blk": 0.6666666666666666,
+      "to": 1.5666666666666667,
+      "fgm": 6.633333333333334,
+      "fga": 12.833333333333334,
+      "ftm": 5.266666666666667,
+      "fta": 7.1,
+      "tpa": 3.3333333333333335
+     },
+     "seasonGames": 30,
+     "games": 103,
+     "h2h": {
+      "pts": 17.5,
+      "reb": 8.3,
+      "ast": 3.5,
+      "n": 30
+     },
+     "recent": {
+      "lastPts": 4,
+      "lastMin": 28
+     }
+    },
+    {
+     "id": "3032977",
+     "name": "Giannis Antetokounmpo",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 29,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 31.964285714285715,
+      "pts": 27.428571428571427,
+      "reb": 12.607142857142858,
+      "ast": 5.25,
+      "tpm": 0.5714285714285714,
+      "stl": 1.0357142857142858,
+      "blk": 1.3571428571428572,
+      "to": 3.107142857142857,
+      "fgm": 10.607142857142858,
+      "fga": 17.642857142857142,
+      "ftm": 5.642857142857143,
+      "fta": 9.178571428571429,
+      "tpa": 2.0357142857142856
+     },
+     "seasonGames": 28,
+     "games": 64,
+     "h2h": {
+      "pts": 23.1,
+      "reb": 9.2,
+      "ast": 4.3,
+      "n": 39
+     },
+     "recent": {
+      "lastPts": 28,
+      "lastMin": 25
+     }
+    },
+    {
+     "id": "5107157",
+     "name": "Ryan Conwell",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 14.62,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 19.75,
+      "pts": 8.285714285714286,
+      "reb": 1.75,
+      "ast": 1.4642857142857142,
+      "tpm": 1.8928571428571428,
+      "stl": 0.7857142857142857,
+      "blk": 0.14285714285714285,
+      "to": 1,
+      "fgm": 2.5714285714285716,
+      "fga": 6.535714285714286,
+      "ftm": 1.25,
+      "fta": 1.5,
+      "tpa": 4.928571428571429
+     },
+     "seasonGames": 28,
+     "games": 28,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "4837356",
+     "name": "Tre Donaldson",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.04,
+     "starter": false,
+     "depthRank": 4,
+     "avg": {
+      "min": 1.75,
+      "pts": 0.5,
+      "reb": 0,
+      "ast": 0,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0.5,
+      "fgm": 0,
+      "fga": 1.25,
+      "ftm": 0.5,
+      "fta": 0.5,
+      "tpa": 0.75
+     },
+     "seasonGames": 4,
+     "games": 4,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "3899664",
+     "name": "Simone Fontecchio",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 5.84,
+     "starter": false,
+     "depthRank": 5,
+     "avg": {
+      "min": 8.866666666666667,
+      "pts": 3.7333333333333334,
+      "reb": 1.6,
+      "ast": 0.5333333333333333,
+      "tpm": 0.7333333333333333,
+      "stl": 0.06666666666666667,
+      "blk": 0.26666666666666666,
+      "to": 0.4666666666666667,
+      "fgm": 1.3333333333333333,
+      "fga": 3.066666666666667,
+      "ftm": 0.3333333333333333,
+      "fta": 0.4666666666666667,
+      "tpa": 2.2
+     },
+     "seasonGames": 15,
+     "games": 85,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 7
+     }
+    },
+    {
+     "id": "4431772",
+     "name": "Myron Gardner",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 12.52,
+     "starter": false,
+     "depthRank": 3,
+     "avg": {
+      "min": 10.952380952380953,
+      "pts": 3.1904761904761907,
+      "reb": 2.142857142857143,
+      "ast": 0.7142857142857143,
+      "tpm": 0.5238095238095238,
+      "stl": 0.19047619047619047,
+      "blk": 0.3333333333333333,
+      "to": 0.7142857142857143,
+      "fgm": 1.1428571428571428,
+      "fga": 2.4285714285714284,
+      "ftm": 0.38095238095238093,
+      "fta": 0.5238095238095238,
+      "tpa": 1.619047619047619
+     },
+     "seasonGames": 21,
+     "games": 65,
+     "h2h": {
+      "pts": 2.5,
+      "reb": 1.5,
+      "ast": 0.5,
+      "n": 2
+     },
+     "recent": {
+      "lastPts": 5,
+      "lastMin": 16
+     }
+    },
+    {
+     "id": "4700818",
+     "name": "Vladislav Goldin",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.06,
+     "starter": false,
+     "depthRank": 5,
+     "avg": {
+      "min": 0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "fgm": 0,
+      "fga": 0,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0
+     },
+     "seasonGames": 0,
+     "games": 9,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "2528210",
+     "name": "Tim Hardaway Jr.",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 9.8,
+     "starter": false,
+     "depthRank": 6,
+     "avg": {
+      "min": 14.0625,
+      "pts": 5.25,
+      "reb": 1.5625,
+      "ast": 0.75,
+      "tpm": 0.9375,
+      "stl": 0.25,
+      "blk": 0.25,
+      "to": 0.5,
+      "fgm": 1.625,
+      "fga": 5.625,
+      "ftm": 1.0625,
+      "fta": 1.4375,
+      "tpa": 3.875
+     },
+     "seasonGames": 16,
+     "games": 96,
+     "h2h": {
+      "pts": 11.6,
+      "reb": 2.7,
+      "ast": 1.6,
+      "n": 33
+     },
+     "recent": {
+      "lastPts": 13,
+      "lastMin": 10
+     }
+    },
+    {
+     "id": "4431786",
+     "name": "Keshad Johnson",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.2,
+     "starter": false,
+     "depthRank": 7,
+     "avg": {
+      "min": 3.3333333333333335,
+      "pts": 0,
+      "reb": 1.3333333333333333,
+      "ast": 0,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0.3333333333333333,
+      "fgm": 0,
+      "fga": 0.3333333333333333,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0.3333333333333333
+     },
+     "seasonGames": 3,
+     "games": 35,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "4997528",
+     "name": "Nikola Jovic",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 17.46,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 15.047619047619047,
+      "pts": 5.714285714285714,
+      "reb": 2.7142857142857144,
+      "ast": 2.1904761904761907,
+      "tpm": 1.1428571428571428,
+      "stl": 0.23809523809523808,
+      "blk": 0.42857142857142855,
+      "to": 0.9047619047619048,
+      "fgm": 1.8571428571428572,
+      "fga": 4.095238095238095,
+      "ftm": 0.8571428571428571,
+      "fta": 1.2857142857142858,
+      "tpa": 2.6666666666666665
+     },
+     "seasonGames": 21,
+     "games": 67,
+     "h2h": null,
+     "recent": {
+      "lastPts": 4,
+      "lastMin": 17
+     }
+    },
+    {
+     "id": "4601025",
+     "name": "Pelle Larsson",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 30,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 27.96153846153846,
+      "pts": 11.153846153846153,
+      "reb": 3.230769230769231,
+      "ast": 3.076923076923077,
+      "tpm": 1.2307692307692308,
+      "stl": 1,
+      "blk": 0.11538461538461539,
+      "to": 1.8846153846153846,
+      "fgm": 3.6538461538461537,
+      "fga": 7.153846153846154,
+      "ftm": 2.6153846153846154,
+      "fta": 3,
+      "tpa": 3.1153846153846154
+     },
+     "seasonGames": 26,
+     "games": 96,
+     "h2h": {
+      "pts": 7.3,
+      "reb": 3,
+      "ast": 2.3,
+      "n": 7
+     },
+     "recent": {
+      "lastPts": 11,
+      "lastMin": 24
+     }
+    },
+    {
+     "id": "4278053",
+     "name": "Davion Mitchell",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 32,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 35.13793103448276,
+      "pts": 15.310344827586206,
+      "reb": 2.5517241379310347,
+      "ast": 8.89655172413793,
+      "tpm": 1.9655172413793103,
+      "stl": 1.1379310344827587,
+      "blk": 0.4827586206896552,
+      "to": 2.7586206896551726,
+      "fgm": 5.724137931034483,
+      "fga": 11.551724137931034,
+      "ftm": 1.896551724137931,
+      "fta": 2.6206896551724137,
+      "tpa": 5
+     },
+     "seasonGames": 29,
+     "games": 99,
+     "h2h": null,
+     "recent": {
+      "lastPts": 12,
+      "lastMin": 32
+     }
+    },
+    {
+     "id": "3064482",
+     "name": "Bobby Portis",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 17.3,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 18.3,
+      "pts": 7.133333333333334,
+      "reb": 5.433333333333334,
+      "ast": 1.1,
+      "tpm": 1.3,
+      "stl": 0.6666666666666666,
+      "blk": 0.43333333333333335,
+      "to": 0.7666666666666667,
+      "fgm": 2.6666666666666665,
+      "fga": 7.133333333333334,
+      "ftm": 0.5,
+      "fta": 0.6666666666666666,
+      "tpa": 4.033333333333333
+     },
+     "seasonGames": 30,
+     "games": 97,
+     "h2h": {
+      "pts": 12.6,
+      "reb": 8.1,
+      "ast": 1,
+      "n": 32
+     },
+     "recent": {
+      "lastPts": 2,
+      "lastMin": 16
+     }
+    },
+    {
+     "id": "4278076",
+     "name": "Nick Richards",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 5.65,
+     "starter": false,
+     "depthRank": 4,
+     "avg": {
+      "min": 3,
+      "pts": 1.7272727272727273,
+      "reb": 0.8181818181818182,
+      "ast": 0.18181818181818182,
+      "tpm": 0.09090909090909091,
+      "stl": 0.09090909090909091,
+      "blk": 0.18181818181818182,
+      "to": 0.45454545454545453,
+      "fgm": 0.6363636363636364,
+      "fga": 1.0909090909090908,
+      "ftm": 0.36363636363636365,
+      "fta": 0.36363636363636365,
+      "tpa": 0.18181818181818182
+     },
+     "seasonGames": 11,
+     "games": 58,
+     "h2h": null,
+     "recent": {
+      "lastPts": 2,
+      "lastMin": 7
+     }
+    },
+    {
+     "id": "4066993",
+     "name": "Dru Smith",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 9.85,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 10.642857142857142,
+      "pts": 2,
+      "reb": 1.1428571428571428,
+      "ast": 1.7857142857142858,
+      "tpm": 0.2857142857142857,
+      "stl": 0.8571428571428571,
+      "blk": 0.07142857142857142,
+      "to": 0.8571428571428571,
+      "fgm": 0.5714285714285714,
+      "fga": 2.0714285714285716,
+      "ftm": 0.5714285714285714,
+      "fta": 0.7142857142857143,
+      "tpa": 1.0714285714285714
+     },
+     "seasonGames": 14,
+     "games": 84,
+     "h2h": {
+      "pts": 4.3,
+      "reb": 2.2,
+      "ast": 2,
+      "n": 6
+     },
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 7
+     }
+    },
+    {
+     "id": "6475",
+     "name": "Klay Thompson",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 27,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 24.82758620689655,
+      "pts": 14.241379310344827,
+      "reb": 2,
+      "ast": 2.1379310344827585,
+      "tpm": 3.586206896551724,
+      "stl": 0.5172413793103449,
+      "blk": 0.7931034482758621,
+      "to": 0.7931034482758621,
+      "fgm": 4.758620689655173,
+      "fga": 11.413793103448276,
+      "ftm": 1.1379310344827587,
+      "fta": 1.3103448275862069,
+      "tpa": 8.931034482758621
+     },
+     "seasonGames": 29,
+     "games": 98,
+     "h2h": {
+      "pts": 18.6,
+      "reb": 3.4,
+      "ast": 2.1,
+      "n": 22
+     },
+     "recent": {
+      "lastPts": 14,
+      "lastMin": 23
+     }
+    },
+    {
+     "id": "3059319",
+     "name": "Andrew Wiggins",
+     "pos": "F",
+     "status": "Available",
+     "injury": "Injury/Illness - Low Back Spasms",
+     "availability": 1,
+     "projMin": 16.6,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 23.535714285714285,
+      "pts": 8.285714285714286,
+      "reb": 2.607142857142857,
+      "ast": 1.4642857142857142,
+      "tpm": 1.1785714285714286,
+      "stl": 0.6785714285714286,
+      "blk": 0.6428571428571429,
+      "to": 0.7142857142857143,
+      "fgm": 2.75,
+      "fga": 6.857142857142857,
+      "ftm": 1.6071428571428572,
+      "fta": 1.7857142857142858,
+      "tpa": 3.75
+     },
+     "seasonGames": 28,
+     "games": 96,
+     "h2h": {
+      "pts": 16.6,
+      "reb": 3.9,
+      "ast": 2.2,
+      "n": 22
+     },
+     "recent": {
+      "lastPts": 7,
+      "lastMin": 14
+     }
+    }
+   ]
+  },
+  "MIN": {
+   "abbr": "MIN",
+   "name": "Timberwolves",
+   "city": "Minnesota",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+   "prior": {
+    "ortg": 113.63268073571888,
+    "drtg": 108.15453320189738,
+    "pace": 102.34068078253793,
+    "games": 82
+   },
+   "current": {
+    "ppg": 115.54838709677419,
+    "papg": 108.45161290322581,
+    "games": 31
+   },
+   "rest": {
+    "restDays": 1,
+    "backToBack": false,
+    "threeInFour": false,
+    "schedulePoints": 0
+   },
+   "players": [
+    {
+     "id": "4432816",
+     "name": "LaMelo Ball",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 32,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 29.541666666666668,
+      "pts": 19.083333333333332,
+      "reb": 4.333333333333333,
+      "ast": 6.5,
+      "tpm": 3.5,
+      "stl": 1.375,
+      "blk": 0.16666666666666666,
+      "to": 3.2083333333333335,
+      "fgm": 7,
+      "fga": 16.541666666666668,
+      "ftm": 1.5833333333333333,
+      "fta": 2,
+      "tpa": 9.416666666666666
+     },
+     "seasonGames": 24,
+     "games": 96,
+     "h2h": {
+      "pts": 17.7,
+      "reb": 6.3,
+      "ast": 5.8,
+      "n": 6
+     },
+     "recent": {
+      "lastPts": 11,
+      "lastMin": 31
+     }
+    },
+    {
+     "id": "5279133",
+     "name": "Joan Beringer",
+     "pos": "F",
+     "status": "Out",
+     "injury": "Injury/Illness - Left Knee Sprain",
+     "availability": 0,
+     "projMin": 1.8,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 17.56,
+      "pts": 5.28,
+      "reb": 6.24,
+      "ast": 0.6,
+      "tpm": 0,
+      "stl": 0.56,
+      "blk": 1.44,
+      "to": 0.68,
+      "fgm": 1.92,
+      "fga": 3.04,
+      "ftm": 1.44,
+      "fta": 2.16,
+      "tpa": 0
+     },
+     "seasonGames": 25,
+     "games": 65,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "4433569",
+     "name": "Johni Broome",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.11,
+     "starter": false,
+     "depthRank": 4,
+     "avg": {
+      "min": 5.857142857142857,
+      "pts": 1.2857142857142858,
+      "reb": 2,
+      "ast": 0,
+      "tpm": 0,
+      "stl": 0.14285714285714285,
+      "blk": 0,
+      "to": 0.5714285714285714,
+      "fgm": 0.5714285714285714,
+      "fga": 1.2857142857142858,
+      "ftm": 0.14285714285714285,
+      "fta": 0.2857142857142857,
+      "tpa": 0.2857142857142857
+     },
+     "seasonGames": 7,
+     "games": 18,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "4432247",
+     "name": "Jaylen Clark",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 11.59,
+     "starter": false,
+     "depthRank": 5,
+     "avg": {
+      "min": 13.875,
+      "pts": 4.25,
+      "reb": 2.125,
+      "ast": 0.875,
+      "tpm": 0.625,
+      "stl": 0.8125,
+      "blk": 0.125,
+      "to": 0.4375,
+      "fgm": 1.4375,
+      "fga": 3.6875,
+      "ftm": 0.75,
+      "fta": 1.25,
+      "tpa": 2.125
+     },
+     "seasonGames": 16,
+     "games": 84,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 14
+     }
+    },
+    {
+     "id": "3934673",
+     "name": "Donte DiVincenzo",
+     "pos": "G",
+     "status": "Questionable",
+     "injury": "See official report for full injury details",
+     "availability": 0.5,
+     "projMin": 15,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "fgm": 0,
+      "fga": 0,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0
+     },
+     "seasonGames": 0,
+     "games": 82,
+     "h2h": {
+      "pts": 11.6,
+      "reb": 4.8,
+      "ast": 3.1,
+      "n": 16
+     },
+     "recent": null
+    },
+    {
+     "id": "4397002",
+     "name": "Ayo Dosunmu",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 34,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 33.16129032258065,
+      "pts": 17.967741935483872,
+      "reb": 4.129032258064516,
+      "ast": 3.6129032258064515,
+      "tpm": 2.064516129032258,
+      "stl": 1.2580645161290323,
+      "blk": 0.3870967741935484,
+      "to": 2.129032258064516,
+      "fgm": 7.064516129032258,
+      "fga": 13.96774193548387,
+      "ftm": 1.7741935483870968,
+      "fta": 2.064516129032258,
+      "tpa": 5
+     },
+     "seasonGames": 31,
+     "games": 100,
+     "h2h": null,
+     "recent": {
+      "lastPts": 14,
+      "lastMin": 36
+     }
+    },
+    {
+     "id": "4594268",
+     "name": "Anthony Edwards",
+     "pos": "G",
+     "status": "Out",
+     "injury": "See official report for full injury details",
+     "availability": 0,
+     "projMin": 0.6,
+     "starter": false,
+     "depthRank": 9,
+     "avg": {
+      "min": 33.75,
+      "pts": 33.25,
+      "reb": 4.75,
+      "ast": 3.5,
+      "tpm": 4.5,
+      "stl": 2,
+      "blk": 0.75,
+      "to": 3.5,
+      "fgm": 12.5,
+      "fga": 26,
+      "ftm": 3.75,
+      "fta": 5,
+      "tpa": 11.25
+     },
+     "seasonGames": 4,
+     "games": 68,
+     "h2h": {
+      "pts": 21.6,
+      "reb": 6.6,
+      "ast": 4.7,
+      "n": 22
+     },
+     "recent": {
+      "lastPts": 47,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "5061585",
+     "name": "Isaiah Evans",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.07,
+     "starter": false,
+     "depthRank": 7,
+     "avg": {
+      "min": 3.111111111111111,
+      "pts": 0.4444444444444444,
+      "reb": 0.2222222222222222,
+      "ast": 0.2222222222222222,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0.1111111111111111,
+      "fgm": 0.2222222222222222,
+      "fga": 1.3333333333333333,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0.8888888888888888
+     },
+     "seasonGames": 9,
+     "games": 9,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "3032976",
+     "name": "Rudy Gobert",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 37.99,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 30.79310344827586,
+      "pts": 9.448275862068966,
+      "reb": 10.448275862068966,
+      "ast": 2.206896551724138,
+      "tpm": 0,
+      "stl": 0.5862068965517241,
+      "blk": 1.0689655172413792,
+      "to": 1.103448275862069,
+      "fgm": 3.5172413793103448,
+      "fga": 6.586206896551724,
+      "ftm": 2.413793103448276,
+      "fta": 5.551724137931035,
+      "tpa": 0.13793103448275862
+     },
+     "seasonGames": 29,
+     "games": 105,
+     "h2h": null,
+     "recent": {
+      "lastPts": 23,
+      "lastMin": 40
+     }
+    },
+    {
+     "id": "4592492",
+     "name": "Bones Hyland",
+     "pos": "G",
+     "status": "Out",
+     "injury": "Injury/Illness - Right Ankle Sprain",
+     "availability": 0,
+     "projMin": 18.46,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 18,
+      "pts": 12.862068965517242,
+      "reb": 2.206896551724138,
+      "ast": 3.413793103448276,
+      "tpm": 2.6551724137931036,
+      "stl": 0.896551724137931,
+      "blk": 0.27586206896551724,
+      "to": 1.4137931034482758,
+      "fgm": 4.379310344827586,
+      "fga": 9.620689655172415,
+      "ftm": 1.4482758620689655,
+      "fta": 1.8275862068965518,
+      "tpa": 6.206896551724138
+     },
+     "seasonGames": 29,
+     "games": 99,
+     "h2h": null,
+     "recent": {
+      "lastPts": 16,
+      "lastMin": 19
+     }
+    },
+    {
+     "id": "4433247",
+     "name": "Jonathan Kuminga",
+     "pos": "F",
+     "status": "Questionable",
+     "injury": "See official report for full injury details",
+     "availability": 0.5,
+     "projMin": 34.67,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 32.1,
+      "pts": 14.433333333333334,
+      "reb": 5.6,
+      "ast": 2.566666666666667,
+      "tpm": 1.6666666666666667,
+      "stl": 0.9333333333333333,
+      "blk": 0.6,
+      "to": 1.9,
+      "fgm": 5.166666666666667,
+      "fga": 11.366666666666667,
+      "ftm": 2.433333333333333,
+      "fta": 3.8666666666666667,
+      "tpa": 4.2
+     },
+     "seasonGames": 30,
+     "games": 66,
+     "h2h": {
+      "pts": 13.6,
+      "reb": 4.6,
+      "ast": 1.8,
+      "n": 15
+     },
+     "recent": {
+      "lastPts": 23,
+      "lastMin": 37
+     }
+    },
+    {
+     "id": "3136196",
+     "name": "Trey Lyles",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 19.45,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 20.677419354838708,
+      "pts": 7.451612903225806,
+      "reb": 4.709677419354839,
+      "ast": 1.1935483870967742,
+      "tpm": 1.3225806451612903,
+      "stl": 0.41935483870967744,
+      "blk": 0.3548387096774194,
+      "to": 0.7419354838709677,
+      "fgm": 2.5806451612903225,
+      "fga": 5.580645161290323,
+      "ftm": 0.967741935483871,
+      "fta": 1.4516129032258065,
+      "tpa": 3.5483870967741935
+     },
+     "seasonGames": 31,
+     "games": 31,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "4431671",
+     "name": "Jaden McDaniels",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 35.08,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 34.266666666666666,
+      "pts": 17.033333333333335,
+      "reb": 6.533333333333333,
+      "ast": 3.7666666666666666,
+      "tpm": 1.5,
+      "stl": 1.4,
+      "blk": 0.9,
+      "to": 2.3333333333333335,
+      "fgm": 6.933333333333334,
+      "fga": 13.266666666666667,
+      "ftm": 1.6666666666666667,
+      "fta": 2,
+      "tpa": 4.2
+     },
+     "seasonGames": 30,
+     "games": 103,
+     "h2h": {
+      "pts": 12.9,
+      "reb": 4.4,
+      "ast": 1.8,
+      "n": 23
+     },
+     "recent": {
+      "lastPts": 9,
+      "lastMin": 36
+     }
+    },
+    {
+     "id": "4592979",
+     "name": "Zyon Pullin",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 5.39,
+     "starter": false,
+     "depthRank": 3,
+     "avg": {
+      "min": 11.0625,
+      "pts": 5.0625,
+      "reb": 1.375,
+      "ast": 1.6875,
+      "tpm": 0.125,
+      "stl": 0.375,
+      "blk": 0.0625,
+      "to": 0.3125,
+      "fgm": 1.6875,
+      "fga": 2.875,
+      "ftm": 1.5625,
+      "fta": 2.0625,
+      "tpa": 0.375
+     },
+     "seasonGames": 16,
+     "games": 21,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 5
+     }
+    },
+    {
+     "id": "4432847",
+     "name": "Terrence Shannon Jr.",
+     "pos": "G",
+     "status": "Out",
+     "injury": "Injury/Illness - Left Wrist Contusion",
+     "availability": 0,
+     "projMin": 1.8,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 24.695652173913043,
+      "pts": 13.73913043478261,
+      "reb": 2.9565217391304346,
+      "ast": 2.9565217391304346,
+      "tpm": 1.5217391304347827,
+      "stl": 0.5217391304347826,
+      "blk": 0.043478260869565216,
+      "to": 1.7391304347826086,
+      "fgm": 4.434782608695652,
+      "fga": 9.217391304347826,
+      "ftm": 3.347826086956522,
+      "fta": 4.3478260869565215,
+      "tpa": 3.6956521739130435
+     },
+     "seasonGames": 23,
+     "games": 66,
+     "h2h": {
+      "pts": 9.7,
+      "reb": 3,
+      "ast": 1.3,
+      "n": 7
+     },
+     "recent": {
+      "lastPts": 16,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "4895758",
+     "name": "Cody Williams",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.55,
+     "starter": false,
+     "depthRank": 6,
+     "avg": {
+      "min": 5.214285714285714,
+      "pts": 0.14285714285714285,
+      "reb": 0.42857142857142855,
+      "ast": 0.07142857142857142,
+      "tpm": 0,
+      "stl": 0.14285714285714285,
+      "blk": 0.14285714285714285,
+      "to": 0.2857142857142857,
+      "fgm": 0.07142857142857142,
+      "fga": 0.7857142857142857,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0.42857142857142855
+     },
+     "seasonGames": 14,
+     "games": 81,
+     "h2h": {
+      "pts": 4,
+      "reb": 2.8,
+      "ast": 1.4,
+      "n": 5
+     },
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 0
+     }
+    },
+    {
+     "id": "5157587",
+     "name": "Rocco Zikarsky",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 2.52,
+     "starter": false,
+     "depthRank": 5,
+     "avg": {
+      "min": 2.5,
+      "pts": 0,
+      "reb": 0.5,
+      "ast": 0,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0.5,
+      "fgm": 0,
+      "fga": 0,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0
+     },
+     "seasonGames": 2,
+     "games": 7,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 3
+     }
+    }
+   ]
+  },
+  "NY": {
+   "abbr": "NY",
+   "name": "Knicks",
+   "city": "New York",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+   "prior": {
+    "ortg": 113.68953984681094,
+    "drtg": 109.83463254546177,
+    "pace": 98.52687293101886,
+    "games": 83
+   },
+   "current": {
+    "ppg": 109.2,
+    "papg": 107.26666666666667,
+    "games": 30
+   },
+   "rest": {
+    "restDays": 1,
+    "backToBack": false,
+    "threeInFour": false,
+    "schedulePoints": 0
+   },
+   "players": [
+    {
+     "id": "4683730",
+     "name": "Jaden Akins",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.09,
+     "starter": false,
+     "depthRank": 6,
+     "avg": {
+      "min": 4,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "fgm": 0,
+      "fga": 0.5,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0.5
+     },
+     "seasonGames": 2,
+     "games": 2,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "4277869",
+     "name": "Jose Alvarado",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 17.11,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 12.318181818181818,
+      "pts": 4.545454545454546,
+      "reb": 1.0909090909090908,
+      "ast": 1.7272727272727273,
+      "tpm": 1,
+      "stl": 0.3181818181818182,
+      "blk": 0.22727272727272727,
+      "to": 0.8636363636363636,
+      "fgm": 1.6818181818181819,
+      "fga": 3.6363636363636362,
+      "ftm": 0.18181818181818182,
+      "fta": 0.22727272727272727,
+      "tpa": 2.3636363636363638
+     },
+     "seasonGames": 22,
+     "games": 91,
+     "h2h": null,
+     "recent": {
+      "lastPts": 6,
+      "lastMin": 16
+     }
+    },
+    {
+     "id": "3934719",
+     "name": "OG Anunoby",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 33,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 33.458333333333336,
+      "pts": 16.083333333333332,
+      "reb": 5.541666666666667,
+      "ast": 2.2083333333333335,
+      "tpm": 2.2083333333333335,
+      "stl": 1.1666666666666667,
+      "blk": 0.7916666666666666,
+      "to": 1.7083333333333333,
+      "fgm": 4.916666666666667,
+      "fga": 12.125,
+      "ftm": 4.041666666666667,
+      "fta": 4.708333333333333,
+      "tpa": 6.5
+     },
+     "seasonGames": 24,
+     "games": 92,
+     "h2h": {
+      "pts": 10.8,
+      "reb": 4.4,
+      "ast": 1.7,
+      "n": 15
+     },
+     "recent": {
+      "lastPts": 12,
+      "lastMin": 31
+     }
+    },
+    {
+     "id": "3147657",
+     "name": "Mikal Bridges",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 38.05,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 30.233333333333334,
+      "pts": 11.766666666666667,
+      "reb": 3.6666666666666665,
+      "ast": 2.933333333333333,
+      "tpm": 1.8,
+      "stl": 1.1,
+      "blk": 0.5666666666666667,
+      "to": 1.2333333333333334,
+      "fgm": 4.8,
+      "fga": 10.6,
+      "ftm": 0.36666666666666664,
+      "fta": 0.5333333333333333,
+      "tpa": 5.233333333333333
+     },
+     "seasonGames": 30,
+     "games": 112,
+     "h2h": {
+      "pts": 14,
+      "reb": 4.6,
+      "ast": 2.6,
+      "n": 22
+     },
+     "recent": {
+      "lastPts": 27,
+      "lastMin": 40
+     }
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 37.23,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 35.310344827586206,
+      "pts": 25.482758620689655,
+      "reb": 2.8275862068965516,
+      "ast": 6.068965517241379,
+      "tpm": 2.413793103448276,
+      "stl": 0.7931034482758621,
+      "blk": 0.27586206896551724,
+      "to": 2.2413793103448274,
+      "fgm": 9,
+      "fga": 21,
+      "ftm": 5.068965517241379,
+      "fta": 6.275862068965517,
+      "tpa": 6.827586206896552
+     },
+     "seasonGames": 29,
+     "games": 107,
+     "h2h": null,
+     "recent": {
+      "lastPts": 29,
+      "lastMin": 38
+     }
+    },
+    {
+     "id": "2528426",
+     "name": "Jordan Clarkson",
+     "pos": "G",
+     "status": "Available",
+     "injury": "Injury/Illness - Right Plantar Fasciitis",
+     "availability": 1,
+     "projMin": 0.4,
+     "starter": false,
+     "depthRank": 4,
+     "avg": {
+      "min": 9.615384615384615,
+      "pts": 4.923076923076923,
+      "reb": 1.5384615384615385,
+      "ast": 0.38461538461538464,
+      "tpm": 0.46153846153846156,
+      "stl": 0.23076923076923078,
+      "blk": 0.15384615384615385,
+      "to": 0.3076923076923077,
+      "fgm": 2.076923076923077,
+      "fga": 4.230769230769231,
+      "ftm": 0.3076923076923077,
+      "fta": 0.38461538461538464,
+      "tpa": 1.0769230769230769
+     },
+     "seasonGames": 13,
+     "games": 86,
+     "h2h": {
+      "pts": 16.7,
+      "reb": 3.7,
+      "ast": 3.1,
+      "n": 31
+     },
+     "recent": {
+      "lastPts": 5,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "5211983",
+     "name": "Pacome Dadiet",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 12.68,
+     "starter": false,
+     "depthRank": 4,
+     "avg": {
+      "min": 9.666666666666666,
+      "pts": 3.6666666666666665,
+      "reb": 0.8,
+      "ast": 0.6666666666666666,
+      "tpm": 0.6,
+      "stl": 0.3333333333333333,
+      "blk": 0.13333333333333333,
+      "to": 0.2,
+      "fgm": 1.4,
+      "fga": 3.4,
+      "ftm": 0.26666666666666666,
+      "fta": 0.3333333333333333,
+      "tpa": 1.8666666666666667
+     },
+     "seasonGames": 15,
+     "games": 43,
+     "h2h": null,
+     "recent": {
+      "lastPts": 2,
+      "lastMin": 17
+     }
+    },
+    {
+     "id": "5289900",
+     "name": "Mohamed Diawara",
+     "pos": "F",
+     "status": "Out",
+     "injury": "Injury/Illness - Left Calf Strain",
+     "availability": 0,
+     "projMin": 1.8,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 11.125,
+      "pts": 3.125,
+      "reb": 1.9375,
+      "ast": 1.125,
+      "tpm": 0.6875,
+      "stl": 0.125,
+      "blk": 0.3125,
+      "to": 0.4375,
+      "fgm": 1.125,
+      "fga": 3.0625,
+      "ftm": 0.1875,
+      "fta": 0.25,
+      "tpa": 2.375
+     },
+     "seasonGames": 16,
+     "games": 84,
+     "h2h": {
+      "pts": 10,
+      "reb": 2.5,
+      "ast": 0.5,
+      "n": 2
+     },
+     "recent": {
+      "lastPts": 0,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "6585",
+     "name": "Andre Drummond",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 4.17,
+     "starter": false,
+     "depthRank": 3,
+     "avg": {
+      "min": 12.863636363636363,
+      "pts": 3.409090909090909,
+      "reb": 6.590909090909091,
+      "ast": 0.8181818181818182,
+      "tpm": 0.09090909090909091,
+      "stl": 0.2727272727272727,
+      "blk": 0.6818181818181818,
+      "to": 0.8636363636363636,
+      "fgm": 1.4545454545454546,
+      "fga": 3.4545454545454546,
+      "ftm": 0.4090909090909091,
+      "fta": 0.6363636363636364,
+      "tpa": 0.22727272727272727
+     },
+     "seasonGames": 22,
+     "games": 85,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 2
+     }
+    },
+    {
+     "id": "3062679",
+     "name": "Josh Hart",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 37.84,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 31.84,
+      "pts": 8.2,
+      "reb": 6.52,
+      "ast": 4.8,
+      "tpm": 1.48,
+      "stl": 1.32,
+      "blk": 0.24,
+      "to": 1.52,
+      "fgm": 3.04,
+      "fga": 7.92,
+      "ftm": 0.64,
+      "fta": 1,
+      "tpa": 4.68
+     },
+     "seasonGames": 25,
+     "games": 92,
+     "h2h": {
+      "pts": 8,
+      "reb": 7.2,
+      "ast": 2.7,
+      "n": 19
+     },
+     "recent": {
+      "lastPts": 11,
+      "lastMin": 41
+     }
+    },
+    {
+     "id": "4897943",
+     "name": "Dalton Knecht",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.23,
+     "starter": false,
+     "depthRank": 6,
+     "avg": {
+      "min": 9.444444444444445,
+      "pts": 2.888888888888889,
+      "reb": 1.5555555555555556,
+      "ast": 0.2222222222222222,
+      "tpm": 0.6666666666666666,
+      "stl": 0,
+      "blk": 0.2222222222222222,
+      "to": 0.4444444444444444,
+      "fgm": 1.1111111111111112,
+      "fga": 2.888888888888889,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 1.8888888888888888
+     },
+     "seasonGames": 9,
+     "games": 63,
+     "h2h": {
+      "pts": 8.6,
+      "reb": 3.3,
+      "ast": 0.9,
+      "n": 8
+     },
+     "recent": {
+      "lastPts": 3,
+      "lastMin": 0
+     }
+    },
+    {
+     "id": "4433225",
+     "name": "Tyler Kolek",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 9.99,
+     "starter": false,
+     "depthRank": 3,
+     "avg": {
+      "min": 12.72,
+      "pts": 4.08,
+      "reb": 1.68,
+      "ast": 3.52,
+      "tpm": 0.56,
+      "stl": 0.4,
+      "blk": 0.08,
+      "to": 0.64,
+      "fgm": 1.52,
+      "fga": 3.84,
+      "ftm": 0.48,
+      "fta": 0.48,
+      "tpa": 1.92
+     },
+     "seasonGames": 25,
+     "games": 86,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 10
+     }
+    },
+    {
+     "id": "4431823",
+     "name": "Miles McBride",
+     "pos": "G",
+     "status": "Out",
+     "injury": "Injury/Illness - Left Athletic Pubalgia",
+     "availability": 0,
+     "projMin": 13.43,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 18,
+      "pts": 6.666666666666667,
+      "reb": 1.7619047619047619,
+      "ast": 1,
+      "tpm": 1.7619047619047619,
+      "stl": 0.6666666666666666,
+      "blk": 0.2857142857142857,
+      "to": 0.2857142857142857,
+      "fgm": 2.2857142857142856,
+      "fga": 5.809523809523809,
+      "ftm": 0.3333333333333333,
+      "fta": 0.42857142857142855,
+      "tpa": 4.666666666666667
+     },
+     "seasonGames": 21,
+     "games": 62,
+     "h2h": null,
+     "recent": {
+      "lastPts": 5,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "4838721",
+     "name": "Tyler Nickel",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.1,
+     "starter": false,
+     "depthRank": 7,
+     "avg": {
+      "min": 4.25,
+      "pts": 1.25,
+      "reb": 0,
+      "ast": 0,
+      "tpm": 0.25,
+      "stl": 0,
+      "blk": 0,
+      "to": 0.25,
+      "fgm": 0.5,
+      "fga": 1.25,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 1
+     },
+     "seasonGames": 4,
+     "games": 4,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "3914044",
+     "name": "Landry Shamet",
+     "pos": "G",
+     "status": "Out",
+     "injury": "Injury/Illness - Right Calf Strain",
+     "availability": 0,
+     "projMin": 11.73,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 28.444444444444443,
+      "pts": 11.592592592592593,
+      "reb": 2.3703703703703702,
+      "ast": 1.8888888888888888,
+      "tpm": 2.5555555555555554,
+      "stl": 0.6296296296296297,
+      "blk": 0.14814814814814814,
+      "to": 0.9259259259259259,
+      "fgm": 3.8518518518518516,
+      "fga": 8.037037037037036,
+      "ftm": 1.3333333333333333,
+      "fta": 1.6666666666666667,
+      "tpa": 5.666666666666667
+     },
+     "seasonGames": 27,
+     "games": 78,
+     "h2h": null,
+     "recent": {
+      "lastPts": 17,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "3136195",
+     "name": "Karl-Anthony Towns",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 36.01,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 33.035714285714285,
+      "pts": 21.357142857142858,
+      "reb": 13.464285714285714,
+      "ast": 4.071428571428571,
+      "tpm": 1.75,
+      "stl": 0.8214285714285714,
+      "blk": 0.8571428571428571,
+      "to": 2.857142857142857,
+      "fgm": 7.642857142857143,
+      "fga": 13.75,
+      "ftm": 4.321428571428571,
+      "fta": 5.464285714285714,
+      "tpa": 4.607142857142857
+     },
+     "seasonGames": 28,
+     "games": 106,
+     "h2h": {
+      "pts": 21.9,
+      "reb": 11,
+      "ast": 3,
+      "n": 31
+     },
+     "recent": {
+      "lastPts": 22,
+      "lastMin": 38
+     }
+    },
+    {
+     "id": "4432808",
+     "name": "James Wiseman",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 9.64,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 10.105263157894736,
+      "pts": 3.4210526315789473,
+      "reb": 3.789473684210526,
+      "ast": 0.3157894736842105,
+      "tpm": 0,
+      "stl": 0.21052631578947367,
+      "blk": 0.6842105263157895,
+      "to": 0.9473684210526315,
+      "fgm": 1.4210526315789473,
+      "fga": 2.3684210526315788,
+      "ftm": 0.5789473684210527,
+      "fta": 1.105263157894737,
+      "tpa": 0
+     },
+     "seasonGames": 19,
+     "games": 23,
+     "h2h": {
+      "pts": 11.5,
+      "reb": 7,
+      "ast": 2.5,
+      "n": 4
+     },
+     "recent": {
+      "lastPts": 5,
+      "lastMin": 8
+     }
+    }
+   ]
+  },
+  "PHI": {
+   "abbr": "PHI",
+   "name": "76ers",
+   "city": "Philadelphia",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+   "prior": {
+    "ortg": 111.56083710215924,
+    "drtg": 113.03662873131539,
+    "pace": 100.83605182400001,
+    "games": 82
+   },
+   "current": {
+    "ppg": 110.26666666666667,
+    "papg": 112.36666666666666,
+    "games": 30
+   },
+   "rest": {
+    "restDays": 1,
+    "backToBack": false,
+    "threeInFour": false,
+    "schedulePoints": 0
+   },
+   "players": [
+    {
+     "id": "4870562",
+     "name": "Dominick Barlow",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 14.83,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 17.666666666666668,
+      "pts": 8.083333333333334,
+      "reb": 4.333333333333333,
+      "ast": 0.5,
+      "tpm": 0.16666666666666666,
+      "stl": 0.9166666666666666,
+      "blk": 1,
+      "to": 0.6666666666666666,
+      "fgm": 3.8333333333333335,
+      "fga": 5.833333333333333,
+      "ftm": 0.25,
+      "fta": 0.5833333333333334,
+      "tpa": 0.5
+     },
+     "seasonGames": 12,
+     "games": 83,
+     "h2h": null,
+     "recent": {
+      "lastPts": 4,
+      "lastMin": 13
+     }
+    },
+    {
+     "id": "5105637",
+     "name": "Adem Bona",
+     "pos": "C",
+     "status": "Probable",
+     "injury": "See official report for full injury details",
+     "availability": 0.9,
+     "projMin": 24,
+     "starter": true,
+     "depthRank": 2,
+     "avg": {
+      "min": 14.545454545454545,
+      "pts": 3.0454545454545454,
+      "reb": 4.2727272727272725,
+      "ast": 0.6363636363636364,
+      "tpm": 0,
+      "stl": 0.36363636363636365,
+      "blk": 0.9545454545454546,
+      "to": 0.45454545454545453,
+      "fgm": 1.3636363636363635,
+      "fga": 2.727272727272727,
+      "ftm": 0.3181818181818182,
+      "fta": 0.5454545454545454,
+      "tpa": 0.18181818181818182
+     },
+     "seasonGames": 22,
+     "games": 93,
+     "h2h": null,
+     "recent": {
+      "lastPts": 8,
+      "lastMin": 19
+     }
+    },
+    {
+     "id": "3917376",
+     "name": "Jaylen Brown",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 31.15,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 32.63157894736842,
+      "pts": 20.68421052631579,
+      "reb": 5.631578947368421,
+      "ast": 3.4210526315789473,
+      "tpm": 1.631578947368421,
+      "stl": 1.2105263157894737,
+      "blk": 0.47368421052631576,
+      "to": 2.1578947368421053,
+      "fgm": 7.631578947368421,
+      "fga": 16.105263157894736,
+      "ftm": 3.789473684210526,
+      "fta": 5.421052631578948,
+      "tpa": 4.631578947368421
+     },
+     "seasonGames": 19,
+     "games": 93,
+     "h2h": {
+      "pts": 21.1,
+      "reb": 6.7,
+      "ast": 3.3,
+      "n": 18
+     },
+     "recent": {
+      "lastPts": 20,
+      "lastMin": 31
+     }
+    },
+    {
+     "id": "2581018",
+     "name": "Kentavious Caldwell-Pope",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 19.48,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 23.766666666666666,
+      "pts": 5.9,
+      "reb": 2.533333333333333,
+      "ast": 1.5,
+      "tpm": 1.3333333333333333,
+      "stl": 0.9,
+      "blk": 0.3,
+      "to": 0.5333333333333333,
+      "fgm": 2.066666666666667,
+      "fga": 4.8,
+      "ftm": 0.43333333333333335,
+      "fta": 0.5,
+      "tpa": 3.1
+     },
+     "seasonGames": 30,
+     "games": 81,
+     "h2h": {
+      "pts": 11.8,
+      "reb": 3.4,
+      "ast": 1.9,
+      "n": 18
+     },
+     "recent": {
+      "lastPts": 5,
+      "lastMin": 20
+     }
+    },
+    {
+     "id": "5124612",
+     "name": "VJ Edgecombe",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 34,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 34.206896551724135,
+      "pts": 13.03448275862069,
+      "reb": 5.586206896551724,
+      "ast": 4.517241379310345,
+      "tpm": 1.5517241379310345,
+      "stl": 1.6896551724137931,
+      "blk": 0.41379310344827586,
+      "to": 1.4827586206896552,
+      "fgm": 5.068965517241379,
+      "fga": 11.620689655172415,
+      "ftm": 1.3448275862068966,
+      "fta": 1.7241379310344827,
+      "tpa": 4.620689655172414
+     },
+     "seasonGames": 29,
+     "games": 104,
+     "h2h": {
+      "pts": 17,
+      "reb": 7.5,
+      "ast": 2.5,
+      "n": 2
+     },
+     "recent": {
+      "lastPts": 7,
+      "lastMin": 29
+     }
+    },
+    {
+     "id": "4711297",
+     "name": "Justin Edwards",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 6.53,
+     "starter": false,
+     "depthRank": 5,
+     "avg": {
+      "min": 7.6,
+      "pts": 3,
+      "reb": 1.0666666666666667,
+      "ast": 0.2,
+      "tpm": 0.6,
+      "stl": 0.26666666666666666,
+      "blk": 0.06666666666666667,
+      "to": 0.3333333333333333,
+      "fgm": 1.1333333333333333,
+      "fga": 2.466666666666667,
+      "ftm": 0.13333333333333333,
+      "fta": 0.26666666666666666,
+      "tpa": 1.6
+     },
+     "seasonGames": 15,
+     "games": 78,
+     "h2h": {
+      "pts": 4.5,
+      "reb": 2.5,
+      "ast": 1.5,
+      "n": 2
+     },
+     "recent": {
+      "lastPts": 5,
+      "lastMin": 7
+     }
+    },
+    {
+     "id": "3059318",
+     "name": "Joel Embiid",
+     "pos": "C",
+     "status": "Out",
+     "injury": "See official report for full injury details",
+     "availability": 0,
+     "projMin": 18.9,
+     "starter": false,
+     "depthRank": 1,
+     "avg": {
+      "min": 31.80952380952381,
+      "pts": 20.095238095238095,
+      "reb": 8.80952380952381,
+      "ast": 4.333333333333333,
+      "tpm": 0.47619047619047616,
+      "stl": 1.0952380952380953,
+      "blk": 1.0476190476190477,
+      "to": 2.761904761904762,
+      "fgm": 6.190476190476191,
+      "fga": 15.047619047619047,
+      "ftm": 7.238095238095238,
+      "fta": 8.19047619047619,
+      "tpa": 2.857142857142857
+     },
+     "seasonGames": 21,
+     "games": 59,
+     "h2h": {
+      "pts": 30.5,
+      "reb": 9.5,
+      "ast": 5.2,
+      "n": 13
+     },
+     "recent": {
+      "lastPts": 30,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "3904625",
+     "name": "Tacko Fall",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 6,
+     "starter": false,
+     "depthRank": 5,
+     "avg": {
+      "min": 6.636363636363637,
+      "pts": 2,
+      "reb": 1.7272727272727273,
+      "ast": 0.09090909090909091,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0.8181818181818182,
+      "to": 0.6363636363636364,
+      "fgm": 0.9090909090909091,
+      "fga": 1.0909090909090908,
+      "ftm": 0.18181818181818182,
+      "fta": 0.36363636363636365,
+      "tpa": 0
+     },
+     "seasonGames": 11,
+     "games": 11,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "4871141",
+     "name": "Ariel Hukporti",
+     "pos": "C",
+     "status": "Out",
+     "injury": "See official report for full injury details",
+     "availability": 0,
+     "projMin": 0.21,
+     "starter": false,
+     "depthRank": 6,
+     "avg": {
+      "min": 0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "fgm": 0,
+      "fga": 0,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0
+     },
+     "seasonGames": 0,
+     "games": 54,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "1966",
+     "name": "LeBron James",
+     "pos": "F",
+     "status": "Probable",
+     "injury": "See official report for full injury details",
+     "availability": 0.9,
+     "projMin": 34,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 32.869565217391305,
+      "pts": 17.82608695652174,
+      "reb": 6.391304347826087,
+      "ast": 6.521739130434782,
+      "tpm": 1.826086956521739,
+      "stl": 1.0434782608695652,
+      "blk": 0.5652173913043478,
+      "to": 2.391304347826087,
+      "fgm": 6.739130434782608,
+      "fga": 13.173913043478262,
+      "ftm": 2.5217391304347827,
+      "fta": 3.4347826086956523,
+      "tpa": 4.434782608695652
+     },
+     "seasonGames": 23,
+     "games": 86,
+     "h2h": {
+      "pts": 27.6,
+      "reb": 7.8,
+      "ast": 7.3,
+      "n": 30
+     },
+     "recent": {
+      "lastPts": 21,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "4433144",
+     "name": "Caleb Love",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.47,
+     "starter": false,
+     "depthRank": 6,
+     "avg": {
+      "min": 6,
+      "pts": 1.3333333333333333,
+      "reb": 0.5,
+      "ast": 0.3333333333333333,
+      "tpm": 0.16666666666666666,
+      "stl": 0.16666666666666666,
+      "blk": 0,
+      "to": 0.5,
+      "fgm": 0.3333333333333333,
+      "fga": 2,
+      "ftm": 0.5,
+      "fta": 0.5,
+      "tpa": 1.6666666666666667
+     },
+     "seasonGames": 6,
+     "games": 55,
+     "h2h": null,
+     "recent": {
+      "lastPts": 3,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "4431678",
+     "name": "Tyrese Maxey",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 33,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 34.96551724137931,
+      "pts": 24.03448275862069,
+      "reb": 3.310344827586207,
+      "ast": 5.068965517241379,
+      "tpm": 2,
+      "stl": 1.1379310344827587,
+      "blk": 0.5517241379310345,
+      "to": 1.8275862068965518,
+      "fgm": 7.793103448275862,
+      "fga": 17.03448275862069,
+      "ftm": 6.448275862068965,
+      "fta": 7.275862068965517,
+      "tpa": 6.482758620689655
+     },
+     "seasonGames": 29,
+     "games": 102,
+     "h2h": null,
+     "recent": {
+      "lastPts": 17,
+      "lastMin": 31
+     }
+    },
+    {
+     "id": "4873090",
+     "name": "Labaron Philon Jr.",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 6.04,
+     "starter": false,
+     "depthRank": 5,
+     "avg": {
+      "min": 8.15,
+      "pts": 3.5,
+      "reb": 0.8,
+      "ast": 0.95,
+      "tpm": 0.3,
+      "stl": 0.2,
+      "blk": 0.15,
+      "to": 0.5,
+      "fgm": 1.4,
+      "fga": 3.25,
+      "ftm": 0.4,
+      "fta": 0.6,
+      "tpa": 1.1
+     },
+     "seasonGames": 20,
+     "games": 20,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "5099752",
+     "name": "Rayan Rupert",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 5.9,
+     "starter": false,
+     "depthRank": 6,
+     "avg": {
+      "min": 8.8,
+      "pts": 2.8,
+      "reb": 2.8,
+      "ast": 0.8,
+      "tpm": 0.2,
+      "stl": 0.6,
+      "blk": 0,
+      "to": 0.4,
+      "fgm": 1.2,
+      "fga": 2.8,
+      "ftm": 0.2,
+      "fta": 0.4,
+      "tpa": 1.6
+     },
+     "seasonGames": 5,
+     "games": 69,
+     "h2h": null,
+     "recent": {
+      "lastPts": 2,
+      "lastMin": 5
+     }
+    },
+    {
+     "id": "4351851",
+     "name": "Anfernee Simons",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 23.3,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 21.666666666666668,
+      "pts": 9.4,
+      "reb": 1.5333333333333334,
+      "ast": 1.1,
+      "tpm": 2.066666666666667,
+      "stl": 0.4666666666666667,
+      "blk": 0.06666666666666667,
+      "to": 0.4666666666666667,
+      "fgm": 3.3,
+      "fga": 8.066666666666666,
+      "ftm": 0.7333333333333333,
+      "fta": 0.8333333333333334,
+      "tpa": 5.533333333333333
+     },
+     "seasonGames": 30,
+     "games": 85,
+     "h2h": null,
+     "recent": {
+      "lastPts": 12,
+      "lastMin": 26
+     }
+    },
+    {
+     "id": "3912848",
+     "name": "Dean Wade",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 22.07,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 26,
+      "pts": 4.722222222222222,
+      "reb": 4.277777777777778,
+      "ast": 1.7777777777777777,
+      "tpm": 1.0555555555555556,
+      "stl": 1,
+      "blk": 0.5,
+      "to": 0.3333333333333333,
+      "fgm": 1.6111111111111112,
+      "fga": 3.7777777777777777,
+      "ftm": 0.4444444444444444,
+      "fta": 0.7222222222222222,
+      "tpa": 2.7222222222222223
+     },
+     "seasonGames": 18,
+     "games": 77,
+     "h2h": {
+      "pts": 4.3,
+      "reb": 4,
+      "ast": 1.6,
+      "n": 7
+     },
+     "recent": {
+      "lastPts": 6,
+      "lastMin": 23
+     }
+    },
+    {
+     "id": "4432446",
+     "name": "Jabari Walker",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 14.69,
+     "starter": false,
+     "depthRank": 4,
+     "avg": {
+      "min": 14.44,
+      "pts": 5.64,
+      "reb": 4,
+      "ast": 0.76,
+      "tpm": 0.52,
+      "stl": 0.36,
+      "blk": 0.04,
+      "to": 0.44,
+      "fgm": 2.12,
+      "fga": 4.32,
+      "ftm": 0.88,
+      "fta": 1.36,
+      "tpa": 1.72
+     },
+     "seasonGames": 25,
+     "games": 89,
+     "h2h": {
+      "pts": 6.9,
+      "reb": 4.1,
+      "ast": 0.6,
+      "n": 8
+     },
+     "recent": {
+      "lastPts": 9,
+      "lastMin": 20
+     }
+    }
+   ]
+  },
+  "SA": {
+   "abbr": "SA",
+   "name": "Spurs",
+   "city": "San Antonio",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+   "prior": {
+    "ortg": 115.08394496641957,
+    "drtg": 106.36491521359919,
+    "pace": 100.87191340548237,
+    "games": 83
+   },
+   "current": {
+    "ppg": 114.60606060606061,
+    "papg": 105.3030303030303,
+    "games": 33
+   },
+   "rest": {
+    "restDays": 1,
+    "backToBack": false,
+    "threeInFour": false,
+    "schedulePoints": 0
+   },
+   "players": [
+    {
+     "id": "6578",
+     "name": "Harrison Barnes",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 8.12,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 13.586206896551724,
+      "pts": 4.0344827586206895,
+      "reb": 1.206896551724138,
+      "ast": 0.7586206896551724,
+      "tpm": 0.7586206896551724,
+      "stl": 0.13793103448275862,
+      "blk": 0.06896551724137931,
+      "to": 0.20689655172413793,
+      "fgm": 1.2758620689655173,
+      "fga": 3.586206896551724,
+      "ftm": 0.7241379310344828,
+      "fta": 1.1379310344827587,
+      "tpa": 2.3448275862068964
+     },
+     "seasonGames": 29,
+     "games": 107,
+     "h2h": {
+      "pts": 13.3,
+      "reb": 4,
+      "ast": 1.9,
+      "n": 30
+     },
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 3
+     }
+    },
+    {
+     "id": "5105337",
+     "name": "Maliq Brown",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.03,
+     "starter": false,
+     "depthRank": 7,
+     "avg": {
+      "min": 1.3333333333333333,
+      "pts": 0,
+      "reb": 0.3333333333333333,
+      "ast": 0.3333333333333333,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "fgm": 0,
+      "fga": 0,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0
+     },
+     "seasonGames": 3,
+     "games": 3,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "5061568",
+     "name": "Carter Bryant",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 17.53,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 16.34375,
+      "pts": 4.8125,
+      "reb": 2.46875,
+      "ast": 0.90625,
+      "tpm": 1.09375,
+      "stl": 0.625,
+      "blk": 0.34375,
+      "to": 0.5,
+      "fgm": 1.6875,
+      "fga": 4.15625,
+      "ftm": 0.34375,
+      "fta": 0.5,
+      "tpa": 3.125
+     },
+     "seasonGames": 32,
+     "games": 103,
+     "h2h": null,
+     "recent": {
+      "lastPts": 8,
+      "lastMin": 17
+     }
+    },
+    {
+     "id": "4845367",
+     "name": "Stephon Castle",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 32.21,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 31.65625,
+      "pts": 17.75,
+      "reb": 5.125,
+      "ast": 6.84375,
+      "tpm": 2.4375,
+      "stl": 1.1875,
+      "blk": 0.4375,
+      "to": 2.625,
+      "fgm": 6.21875,
+      "fga": 14.40625,
+      "ftm": 2.875,
+      "fta": 3.875,
+      "tpa": 6.3125
+     },
+     "seasonGames": 32,
+     "games": 101,
+     "h2h": null,
+     "recent": {
+      "lastPts": 14,
+      "lastMin": 33
+     }
+    },
+    {
+     "id": "4592479",
+     "name": "Julian Champagnie",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 33,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 28.666666666666668,
+      "pts": 10.484848484848484,
+      "reb": 4.909090909090909,
+      "ast": 1.696969696969697,
+      "tpm": 2.5454545454545454,
+      "stl": 0.7575757575757576,
+      "blk": 0.5454545454545454,
+      "to": 0.7575757575757576,
+      "fgm": 3.484848484848485,
+      "fga": 8.454545454545455,
+      "ftm": 0.9696969696969697,
+      "fta": 1.2121212121212122,
+      "tpa": 6.96969696969697
+     },
+     "seasonGames": 33,
+     "games": 116,
+     "h2h": null,
+     "recent": {
+      "lastPts": 11,
+      "lastMin": 32
+     }
+    },
+    {
+     "id": "4066259",
+     "name": "De'Aaron Fox",
+     "pos": "G",
+     "status": "Out",
+     "injury": "Injury/Illness - Right Hamstring Strain",
+     "availability": 0,
+     "projMin": 0.6,
+     "starter": false,
+     "depthRank": 5,
+     "avg": {
+      "min": 29.26086956521739,
+      "pts": 12.304347826086957,
+      "reb": 4.086956521739131,
+      "ast": 5.739130434782608,
+      "tpm": 0.8695652173913043,
+      "stl": 0.8695652173913043,
+      "blk": 0.391304347826087,
+      "to": 2.4347826086956523,
+      "fgm": 4.130434782608695,
+      "fga": 9.08695652173913,
+      "ftm": 3.1739130434782608,
+      "fta": 3.8260869565217392,
+      "tpa": 3.217391304347826
+     },
+     "seasonGames": 23,
+     "games": 99,
+     "h2h": null,
+     "recent": {
+      "lastPts": 3,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "5107968",
+     "name": "Ja'Kobi Gillespie",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 10.57,
+     "starter": false,
+     "depthRank": 3,
+     "avg": {
+      "min": 9.166666666666666,
+      "pts": 2.6666666666666665,
+      "reb": 0.5,
+      "ast": 0.9166666666666666,
+      "tpm": 0.6666666666666666,
+      "stl": 0.5833333333333334,
+      "blk": 0.08333333333333333,
+      "to": 0.25,
+      "fgm": 0.9166666666666666,
+      "fga": 2.25,
+      "ftm": 0.16666666666666666,
+      "fta": 0.16666666666666666,
+      "tpa": 1.8333333333333333
+     },
+     "seasonGames": 12,
+     "games": 12,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "5037871",
+     "name": "Dylan Harper",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 34,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 30.653846153846153,
+      "pts": 19.03846153846154,
+      "reb": 4.961538461538462,
+      "ast": 4.576923076923077,
+      "tpm": 1.0384615384615385,
+      "stl": 0.7692307692307693,
+      "blk": 0.07692307692307693,
+      "to": 1.7692307692307692,
+      "fgm": 7.538461538461538,
+      "fga": 14.807692307692308,
+      "ftm": 2.923076923076923,
+      "fta": 3.4615384615384617,
+      "tpa": 3.6923076923076925
+     },
+     "seasonGames": 26,
+     "games": 96,
+     "h2h": {
+      "pts": 5,
+      "reb": 2.5,
+      "ast": 2,
+      "n": 2
+     },
+     "recent": {
+      "lastPts": 21,
+      "lastMin": 35
+     }
+    },
+    {
+     "id": "6440",
+     "name": "Tobias Harris",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 23.32,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 21.8,
+      "pts": 9.6,
+      "reb": 6.6,
+      "ast": 2,
+      "tpm": 1,
+      "stl": 1.4,
+      "blk": 0.2,
+      "to": 1.6,
+      "fgm": 3.8,
+      "fga": 8.4,
+      "ftm": 1,
+      "fta": 1.2,
+      "tpa": 2.4
+     },
+     "seasonGames": 5,
+     "games": 68,
+     "h2h": {
+      "pts": 15.2,
+      "reb": 5.8,
+      "ast": 2.4,
+      "n": 45
+     },
+     "recent": {
+      "lastPts": 5,
+      "lastMin": 23
+     }
+    },
+    {
+     "id": "4395723",
+     "name": "Keldon Johnson",
+     "pos": "F",
+     "status": "Out",
+     "injury": "Injury/Illness - Right Hamstring Strain",
+     "availability": 0,
+     "projMin": 0.52,
+     "starter": false,
+     "depthRank": 6,
+     "avg": {
+      "min": 23.28,
+      "pts": 8.32,
+      "reb": 5.16,
+      "ast": 2.2,
+      "tpm": 0.44,
+      "stl": 0.68,
+      "blk": 0.04,
+      "to": 1.12,
+      "fgm": 3,
+      "fga": 6.76,
+      "ftm": 1.88,
+      "fta": 2.44,
+      "tpa": 1.88
+     },
+     "seasonGames": 25,
+     "games": 108,
+     "h2h": {
+      "pts": 12.6,
+      "reb": 5,
+      "ast": 1.9,
+      "n": 11
+     },
+     "recent": {
+      "lastPts": 6,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "4713010",
+     "name": "David Jones Garcia",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.14,
+     "starter": false,
+     "depthRank": 4,
+     "avg": {
+      "min": 3.4,
+      "pts": 0.8,
+      "reb": 0.8,
+      "ast": 0.3,
+      "tpm": 0,
+      "stl": 0.2,
+      "blk": 0.1,
+      "to": 0.3,
+      "fgm": 0.3,
+      "fga": 1.4,
+      "ftm": 0.2,
+      "fta": 0.2,
+      "tpa": 0.5
+     },
+     "seasonGames": 10,
+     "games": 21,
+     "h2h": null,
+     "recent": {
+      "lastPts": 2,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "3064560",
+     "name": "Luke Kornet",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 8.57,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 14.586206896551724,
+      "pts": 3.586206896551724,
+      "reb": 3.586206896551724,
+      "ast": 1.1724137931034482,
+      "tpm": 0,
+      "stl": 0.13793103448275862,
+      "blk": 0.41379310344827586,
+      "to": 0.27586206896551724,
+      "fgm": 1.2758620689655173,
+      "fga": 2.3793103448275863,
+      "ftm": 1.0344827586206897,
+      "fta": 1.206896551724138,
+      "tpa": 0.034482758620689655
+     },
+     "seasonGames": 29,
+     "games": 98,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 4
+     }
+    },
+    {
+     "id": "3134916",
+     "name": "Jordan McLaughlin",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 6.53,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 10.76,
+      "pts": 2.52,
+      "reb": 1.68,
+      "ast": 1.4,
+      "tpm": 0.28,
+      "stl": 0.84,
+      "blk": 0.16,
+      "to": 0.52,
+      "fgm": 0.96,
+      "fga": 2.36,
+      "ftm": 0.32,
+      "fta": 0.4,
+      "tpa": 0.92
+     },
+     "seasonGames": 25,
+     "games": 69,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 4
+     }
+    },
+    {
+     "id": "5101845",
+     "name": "Jayden Quaintance",
+     "pos": "F",
+     "status": "Out",
+     "injury": "Injury/Illness - Right Knee Surgery",
+     "availability": 0,
+     "projMin": 0,
+     "starter": false,
+     "depthRank": 4,
+     "avg": {
+      "min": 0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "fgm": 0,
+      "fga": 0,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0
+     },
+     "seasonGames": 0,
+     "games": 0,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "5105809",
+     "name": "Tarris Reed Jr.",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 8.72,
+     "starter": false,
+     "depthRank": 3,
+     "avg": {
+      "min": 8.409090909090908,
+      "pts": 2.1818181818181817,
+      "reb": 3.3181818181818183,
+      "ast": 0.2727272727272727,
+      "tpm": 0,
+      "stl": 0.22727272727272727,
+      "blk": 0.36363636363636365,
+      "to": 0.7727272727272727,
+      "fgm": 0.8636363636363636,
+      "fga": 1.7272727272727273,
+      "ftm": 0.45454545454545453,
+      "fta": 0.6363636363636364,
+      "tpa": 0.045454545454545456
+     },
+     "seasonGames": 22,
+     "games": 22,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "4395630",
+     "name": "Devin Vassell",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 32,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 31.566666666666666,
+      "pts": 12.033333333333333,
+      "reb": 3.7666666666666666,
+      "ast": 2.966666666666667,
+      "tpm": 1.8333333333333333,
+      "stl": 1.6,
+      "blk": 0.5,
+      "to": 0.8333333333333334,
+      "fgm": 4.2,
+      "fga": 9.933333333333334,
+      "ftm": 1.8,
+      "fta": 2.1,
+      "tpa": 5.166666666666667
+     },
+     "seasonGames": 30,
+     "games": 98,
+     "h2h": {
+      "pts": 11.3,
+      "reb": 3.5,
+      "ast": 3.3,
+      "n": 6
+     },
+     "recent": {
+      "lastPts": 5,
+      "lastMin": 32
+     }
+    },
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 34,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 32.03333333333333,
+      "pts": 31.566666666666666,
+      "reb": 12.7,
+      "ast": 2.9,
+      "tpm": 2.1,
+      "stl": 1.3333333333333333,
+      "blk": 3.566666666666667,
+      "to": 2.2,
+      "fgm": 11.466666666666667,
+      "fga": 21.766666666666666,
+      "ftm": 6.533333333333333,
+      "fta": 8.266666666666667,
+      "tpa": 6.366666666666666
+     },
+     "seasonGames": 30,
+     "games": 97,
+     "h2h": {
+      "pts": 30.4,
+      "reb": 14.6,
+      "ast": 3.2,
+      "n": 5
+     },
+     "recent": {
+      "lastPts": 25,
+      "lastMin": 34
+     }
+    }
+   ]
+  },
+  "OKC": {
+   "abbr": "OKC",
+   "name": "Thunder",
+   "city": "Oklahoma City",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+   "prior": {
+    "ortg": 114.65292859184754,
+    "drtg": 108.92986120857594,
+    "pace": 100.80381563200001,
+    "games": 82
+   },
+   "current": {
+    "ppg": 113.23333333333333,
+    "papg": 110.83333333333333,
+    "games": 30
+   },
+   "rest": {
+    "restDays": 1,
+    "backToBack": false,
+    "threeInFour": true,
+    "schedulePoints": -0.5
+   },
+   "players": [
+    {
+     "id": "4684208",
+     "name": "Brooks Barnhizer",
+     "pos": "F",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 0.2,
+     "starter": false,
+     "depthRank": 6,
+     "avg": {
+      "min": 5.444444444444445,
+      "pts": 1.5,
+      "reb": 1.3888888888888888,
+      "ast": 0.5555555555555556,
+      "tpm": 0,
+      "stl": 0.2222222222222222,
+      "blk": 0.05555555555555555,
+      "to": 0.2777777777777778,
+      "fgm": 0.4444444444444444,
+      "fga": 0.8888888888888888,
+      "ftm": 0.6111111111111112,
+      "fta": 0.7777777777777778,
+      "tpa": 0.16666666666666666
+     },
+     "seasonGames": 18,
+     "games": 58,
+     "h2h": null,
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 0
+     }
+    },
+    {
+     "id": "2991350",
+     "name": "Alex Caruso",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 28,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 21.45,
+      "pts": 8.85,
+      "reb": 3.6,
+      "ast": 2.8,
+      "tpm": 1.55,
+      "stl": 1.2,
+      "blk": 0.6,
+      "to": 1.35,
+      "fgm": 2.85,
+      "fga": 6.05,
+      "ftm": 1.6,
+      "fta": 1.9,
+      "tpa": 3.7
+     },
+     "seasonGames": 20,
+     "games": 76,
+     "h2h": {
+      "pts": 7.8,
+      "reb": 3.5,
+      "ast": 2.2,
+      "n": 16
+     },
+     "recent": {
+      "lastPts": 4,
+      "lastMin": 0
+     }
+    },
+    {
+     "id": "4702384",
+     "name": "Nique Clifford",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 22.53,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 12.851851851851851,
+      "pts": 3.8518518518518516,
+      "reb": 2.074074074074074,
+      "ast": 0.6296296296296297,
+      "tpm": 0.3333333333333333,
+      "stl": 0.3333333333333333,
+      "blk": 0.07407407407407407,
+      "to": 0.37037037037037035,
+      "fgm": 1.5555555555555556,
+      "fga": 3.3703703703703702,
+      "ftm": 0.4074074074074074,
+      "fta": 0.5185185185185185,
+      "tpa": 1.1111111111111112
+     },
+     "seasonGames": 27,
+     "games": 102,
+     "h2h": {
+      "pts": 2.6,
+      "reb": 2.6,
+      "ast": 1.4,
+      "n": 5
+     },
+     "recent": {
+      "lastPts": 6,
+      "lastMin": 23
+     }
+    },
+    {
+     "id": "5105800",
+     "name": "Josh Dix",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 9.8,
+     "starter": false,
+     "depthRank": 5,
+     "avg": {
+      "min": 15.5,
+      "pts": 2.2857142857142856,
+      "reb": 1.7142857142857142,
+      "ast": 0.9285714285714286,
+      "tpm": 0.42857142857142855,
+      "stl": 0.2857142857142857,
+      "blk": 0.14285714285714285,
+      "to": 0.21428571428571427,
+      "fgm": 0.9285714285714286,
+      "fga": 3.2857142857142856,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 2.2142857142857144
+     },
+     "seasonGames": 14,
+     "games": 14,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "4278073",
+     "name": "Shai Gilgeous-Alexander",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 34.92,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 34.44827586206897,
+      "pts": 30.482758620689655,
+      "reb": 4.137931034482759,
+      "ast": 5.103448275862069,
+      "tpm": 2.1724137931034484,
+      "stl": 0.9655172413793104,
+      "blk": 0.9310344827586207,
+      "to": 2.0689655172413794,
+      "fgm": 10.724137931034482,
+      "fga": 23.413793103448278,
+      "ftm": 6.862068965517241,
+      "fta": 8,
+      "tpa": 6
+     },
+     "seasonGames": 29,
+     "games": 97,
+     "h2h": null,
+     "recent": {
+      "lastPts": 20,
+      "lastMin": 35
+     }
+    },
+    {
+     "id": "4222252",
+     "name": "Isaiah Hartenstein",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 32,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 27.25,
+      "pts": 8.571428571428571,
+      "reb": 11.107142857142858,
+      "ast": 3.5714285714285716,
+      "tpm": 0.14285714285714285,
+      "stl": 0.8928571428571429,
+      "blk": 0.5357142857142857,
+      "to": 1.8928571428571428,
+      "fgm": 3.7857142857142856,
+      "fga": 6.714285714285714,
+      "ftm": 0.8571428571428571,
+      "fta": 1.25,
+      "tpa": 0.35714285714285715
+     },
+     "seasonGames": 28,
+     "games": 75,
+     "h2h": null,
+     "recent": {
+      "lastPts": 13,
+      "lastMin": 32
+     }
+    },
+    {
+     "id": "4433255",
+     "name": "Chet Holmgren",
+     "pos": "C",
+     "status": "Out",
+     "injury": "See official report for full injury details",
+     "availability": 0,
+     "projMin": 0.6,
+     "starter": false,
+     "depthRank": 8,
+     "avg": {
+      "min": 30,
+      "pts": 12,
+      "reb": 9.333333333333334,
+      "ast": 1.3333333333333333,
+      "tpm": 0.6666666666666666,
+      "stl": 0.6666666666666666,
+      "blk": 3,
+      "to": 1.6666666666666667,
+      "fgm": 3.6666666666666665,
+      "fga": 9,
+      "ftm": 4,
+      "fta": 4,
+      "tpa": 2
+     },
+     "seasonGames": 3,
+     "games": 75,
+     "h2h": {
+      "pts": 14.7,
+      "reb": 6.8,
+      "ast": 2.4,
+      "n": 10
+     },
+     "recent": {
+      "lastPts": 10,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "5174983",
+     "name": "Aday Mara",
+     "pos": "C",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 28.46,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 24.28,
+      "pts": 11.72,
+      "reb": 7.68,
+      "ast": 2.28,
+      "tpm": 0.04,
+      "stl": 0.4,
+      "blk": 1.76,
+      "to": 1.72,
+      "fgm": 5.16,
+      "fga": 8.12,
+      "ftm": 1.36,
+      "fta": 2.6,
+      "tpa": 0.04
+     },
+     "seasonGames": 25,
+     "games": 25,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "4683778",
+     "name": "Jared McCain",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 32.33,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 28.866666666666667,
+      "pts": 15.5,
+      "reb": 2.966666666666667,
+      "ast": 1.7666666666666666,
+      "tpm": 2.466666666666667,
+      "stl": 0.8,
+      "blk": 0.2,
+      "to": 1.3333333333333333,
+      "fgm": 5.566666666666666,
+      "fga": 12.566666666666666,
+      "ftm": 1.9,
+      "fta": 2.3333333333333335,
+      "tpa": 7.066666666666666
+     },
+     "seasonGames": 30,
+     "games": 97,
+     "h2h": {
+      "pts": 12,
+      "reb": 0.5,
+      "ast": 0.5,
+      "n": 2
+     },
+     "recent": {
+      "lastPts": 22,
+      "lastMin": 34
+     }
+    },
+    {
+     "id": "4900671",
+     "name": "Ajay Mitchell",
+     "pos": "G",
+     "status": "Out",
+     "injury": "See official report for full injury details",
+     "availability": 0,
+     "projMin": 0.58,
+     "starter": false,
+     "depthRank": 6,
+     "avg": {
+      "min": 28.92,
+      "pts": 17.16,
+      "reb": 3.52,
+      "ast": 3.96,
+      "tpm": 1.04,
+      "stl": 1.04,
+      "blk": 0.32,
+      "to": 1.68,
+      "fgm": 6.76,
+      "fga": 13.8,
+      "ftm": 2.6,
+      "fta": 3.2,
+      "tpa": 3.08
+     },
+     "seasonGames": 25,
+     "games": 82,
+     "h2h": {
+      "pts": 13.2,
+      "reb": 3,
+      "ast": 2.2,
+      "n": 5
+     },
+     "recent": {
+      "lastPts": 12,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "4432185",
+     "name": "Micah Peavy",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 3.85,
+     "starter": false,
+     "depthRank": 4,
+     "avg": {
+      "min": 16.210526315789473,
+      "pts": 3,
+      "reb": 3.473684210526316,
+      "ast": 0.47368421052631576,
+      "tpm": 0.47368421052631576,
+      "stl": 0.5789473684210527,
+      "blk": 0.21052631578947367,
+      "to": 0.2631578947368421,
+      "fgm": 1.105263157894737,
+      "fga": 3.6315789473684212,
+      "ftm": 0.3157894736842105,
+      "fta": 0.5263157894736842,
+      "tpa": 1.736842105263158
+     },
+     "seasonGames": 19,
+     "games": 80,
+     "h2h": {
+      "pts": 6.2,
+      "reb": 3.2,
+      "ast": 1.2,
+      "n": 5
+     },
+     "recent": {
+      "lastPts": 0,
+      "lastMin": 4
+     }
+    },
+    {
+     "id": "5061603",
+     "name": "Thomas Sorber",
+     "pos": "C",
+     "status": "Out",
+     "injury": "Injury/Illness - Right Knee Surgery",
+     "availability": 0,
+     "projMin": 0,
+     "starter": false,
+     "depthRank": 5,
+     "avg": {
+      "min": 0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "tpm": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "fgm": 0,
+      "fga": 0,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 0
+     },
+     "seasonGames": 0,
+     "games": 0,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "5241364",
+     "name": "Bennett Stirtz",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 23.1,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 20.6,
+      "pts": 8.7,
+      "reb": 1.9333333333333333,
+      "ast": 1.7,
+      "tpm": 1.9333333333333333,
+      "stl": 0.7666666666666667,
+      "blk": 0.16666666666666666,
+      "to": 0.4666666666666667,
+      "fgm": 3.033333333333333,
+      "fga": 6.6,
+      "ftm": 0.7,
+      "fta": 0.8,
+      "tpa": 4.466666666666667
+     },
+     "seasonGames": 30,
+     "games": 30,
+     "h2h": null,
+     "recent": null
+    },
+    {
+     "id": "5159925",
+     "name": "Nikola Topic",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 13.74,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 12.8,
+      "pts": 4.3,
+      "reb": 1.8,
+      "ast": 1.6,
+      "tpm": 0.2,
+      "stl": 0.4,
+      "blk": 0,
+      "to": 1.6,
+      "fgm": 2,
+      "fga": 4.3,
+      "ftm": 0.1,
+      "fta": 0.3,
+      "tpa": 1
+     },
+     "seasonGames": 10,
+     "games": 20,
+     "h2h": null,
+     "recent": {
+      "lastPts": 2,
+      "lastMin": 13
+     }
+    },
+    {
+     "id": "4683692",
+     "name": "Cason Wallace",
+     "pos": "G",
+     "status": "Out",
+     "injury": "Injury/Illness - Left Shoulder Surgery",
+     "availability": 0,
+     "projMin": 0.6,
+     "starter": false,
+     "depthRank": 5,
+     "avg": {
+      "min": 16.333333333333332,
+      "pts": 6.333333333333333,
+      "reb": 2.6666666666666665,
+      "ast": 1.3333333333333333,
+      "tpm": 1,
+      "stl": 2.3333333333333335,
+      "blk": 0,
+      "to": 1,
+      "fgm": 2.6666666666666665,
+      "fga": 6.666666666666667,
+      "ftm": 0,
+      "fta": 0,
+      "tpa": 3.3333333333333335
+     },
+     "seasonGames": 3,
+     "games": 80,
+     "h2h": {
+      "pts": 6.3,
+      "reb": 2.5,
+      "ast": 2,
+      "n": 11
+     },
+     "recent": {
+      "lastPts": 4,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "4593803",
+     "name": "Jalen Williams",
+     "pos": "G",
+     "status": "Out",
+     "injury": "Injury/Illness - Left Ankle Surgery",
+     "availability": 0,
+     "projMin": 0.6,
+     "starter": false,
+     "depthRank": 8,
+     "avg": {
+      "min": 31.666666666666668,
+      "pts": 13.666666666666666,
+      "reb": 4.666666666666667,
+      "ast": 3.3333333333333335,
+      "tpm": 1,
+      "stl": 1.3333333333333333,
+      "blk": 0.6666666666666666,
+      "to": 1.3333333333333333,
+      "fgm": 5,
+      "fga": 13,
+      "ftm": 2.6666666666666665,
+      "fta": 3.3333333333333335,
+      "tpa": 3
+     },
+     "seasonGames": 3,
+     "games": 36,
+     "h2h": null,
+     "recent": {
+      "lastPts": 8,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "4432823",
+     "name": "Jaylin Williams",
+     "pos": "F",
+     "status": "Out",
+     "injury": "Injury/Illness - Illness",
+     "availability": 0,
+     "projMin": 10.04,
+     "starter": false,
+     "depthRank": 2,
+     "avg": {
+      "min": 17.25,
+      "pts": 2.75,
+      "reb": 4,
+      "ast": 1.4166666666666667,
+      "tpm": 0.6666666666666666,
+      "stl": 0.4166666666666667,
+      "blk": 0.16666666666666666,
+      "to": 0.8333333333333334,
+      "fgm": 0.75,
+      "fga": 3.9166666666666665,
+      "ftm": 0.5833333333333334,
+      "fta": 0.8333333333333334,
+      "tpa": 3.25
+     },
+     "seasonGames": 12,
+     "games": 77,
+     "h2h": {
+      "pts": 3.8,
+      "reb": 3.3,
+      "ast": 1.5,
+      "n": 11
+     },
+     "recent": {
+      "lastPts": 3,
+      "lastMin": null
+     }
+    },
+    {
+     "id": "3133626",
+     "name": "Kenrich Williams",
+     "pos": "G",
+     "status": "Available",
+     "injury": null,
+     "availability": 1,
+     "projMin": 30.53,
+     "starter": true,
+     "depthRank": 1,
+     "avg": {
+      "min": 23.266666666666666,
+      "pts": 8.9,
+      "reb": 4.1,
+      "ast": 1.6333333333333333,
+      "tpm": 1.6,
+      "stl": 0.7,
+      "blk": 0.3,
+      "to": 0.43333333333333335,
+      "fgm": 3.3333333333333335,
+      "fga": 7.166666666666667,
+      "ftm": 0.6333333333333333,
+      "fta": 1.0333333333333334,
+      "tpa": 3.8333333333333335
+     },
+     "seasonGames": 30,
+     "games": 86,
+     "h2h": {
+      "pts": 6.6,
+      "reb": 3.6,
+      "ast": 1,
+      "n": 22
+     },
+     "recent": {
+      "lastPts": 10,
+      "lastMin": 32
+     }
+    }
+   ]
+  }
+ },
+ "games": [
+  {
+   "id": "401909097",
+   "tip": "2026-12-25T17:00Z",
+   "venue": "Madison Square Garden",
+   "home": "NY",
+   "away": "SA",
+   "market": {
+    "mlHome": 170,
+    "mlAway": -204,
+    "spreadHome": 5.5,
+    "total": 213.5,
+    "book": "DraftKings"
+   },
+   "external": {
+    "nbai": {
+     "pHome": 0.4959
+    }
+   }
+  },
+  {
+   "id": "401909098",
+   "tip": "2026-12-25T19:30Z",
+   "venue": "TD Garden",
+   "home": "BOS",
+   "away": "MIA",
+   "market": {
+    "mlHome": -230,
+    "mlAway": 191,
+    "spreadHome": -6.5,
+    "total": 226.5,
+    "book": "DraftKings"
+   },
+   "external": {
+    "nbai": {
+     "pHome": 0.5509
+    }
+   }
+  },
+  {
+   "id": "401909099",
+   "tip": "2026-12-25T22:00Z",
+   "venue": "crypto.com Arena",
+   "home": "LAL",
+   "away": "PHI",
+   "market": {
+    "mlHome": -104,
+    "mlAway": -114,
+    "spreadHome": 1.5,
+    "total": 219.5,
+    "book": "DraftKings"
+   },
+   "external": {
+    "nbai": {
+     "pHome": 0.531
+    }
+   }
+  },
+  {
+   "id": "401909100",
+   "tip": "2026-12-26T01:00Z",
+   "venue": "Target Center",
+   "home": "MIN",
+   "away": "OKC",
+   "market": {
+    "mlHome": -204,
+    "mlAway": 170,
+    "spreadHome": -5.5,
+    "total": 223.5,
+    "book": "DraftKings"
+   },
+   "external": {
+    "nbai": {
+     "pHome": 0.549
+    }
+   }
+  },
+  {
+   "id": "401909101",
+   "tip": "2026-12-26T03:30Z",
+   "venue": "Chase Center",
+   "home": "GS",
+   "away": "DEN",
+   "market": {
+    "mlHome": 160,
+    "mlAway": -191,
+    "spreadHome": 4.5,
+    "total": 234.5,
+    "book": "DraftKings"
+   },
+   "external": {
+    "nbai": {
+     "pHome": 0.4573
+    }
+   }
+  }
+ ],
  "results": [
   {
    "id": "401909088",
