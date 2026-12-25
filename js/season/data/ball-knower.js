@@ -1404,7 +1404,7 @@ const BALL_KNOWER_COLUMNS = [
     ],
   },
   {
-    date: '2026-12-25', kind: 'live', title: 'Christmas column: five games', written: 'Fri 12-25, 11:55 ET',
+    date: '2026-12-25', kind: 'live', title: 'Christmas column: five games', written: 'Fri 12-25, 11:45 ET',
     pricesAt: 'DraftKings sides at 11:40 ET (ESPN odds feed); player lines FanDuel and DraftKings at 11:45 ET (The Odds API); morning injury report',
     read: [
       'Spurs at Knicks (SA -4.5, opened NY -1.5; 211.5). Towns 15, 19, 15 rebounds against a 12.5 line: 3.8 above, last game above. Bridges 4-10, 2-8, 7-14 clears the attempts rule but his line is 1.5, which is not the bet the rule was built on. Wembanyama 13, 12, 16 against 12.5 is 1.2 above; Champagnie\'s attempts fell to 5.',
