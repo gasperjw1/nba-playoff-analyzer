@@ -48,6 +48,9 @@ function loadCtx(withSnapshot, withUi) {
   load('js/season/pitch4.js');
   load('js/season/all25.js');
   load('js/season/choices.js');
+  load('js/season/data/night-ledger.js');
+  load('js/season/night.js');
+  load('js/season/pitch5.js');
   load('js/season/scoreboard.js');
   load('js/season/data/ball-knower.js');
   load('js/season/ball.js');
@@ -423,7 +426,7 @@ console.log('TEST 12: UI boots under a stub DOM');
   off.SEASON_SLATE_SNAPSHOT = { ...off.SEASON_SLATE_SNAPSHOT, games: [], teams: {} };
   off.seasonBoot();
   const tabs = [...vm.runInContext('SEASON_MAIN_TABS.concat(SEASON_TABS)', off)].map(([id]) => id).filter(id => id !== 'research');
-  assert(tabs.length === 12, `day off: checks all 12 tabs (found ${tabs.length})`);
+  assert(tabs.length === 13, `day off: checks all 13 tabs (found ${tabs.length})`);
   for (const t of tabs) {
     let err = null;
     try { off.seasonSetTab(t); } catch (e) { err = e; }
@@ -2191,6 +2194,79 @@ console.log('TEST 43: your choices vs the site (choices.js, spec choices-1)');
   const html = c._pgChoices(c.SEASON_LEDGER);
   assert(html.includes('What the site recommended') && html.includes('You turned down') && !/undefined|NaN/.test(html), 'Profit shows the three groups and what you did with the recommended picks');
   assert(c.seasonChoices(rows, [], [], pitch2, []).nights.length === 0, 'nothing reported, nothing shown');
+}
+
+console.log('TEST 44: night-before prices (night.js, spec night-1)');
+{
+  const c = loadCtx(false, true), S = c.SEASON_NIGHT_SPEC;
+  assert(S.version === 'night-1' && S.frozen === '2026-12-27' && S.window.from === 1200 && S.window.to === 600 && S.rules.map(r => `${r.id}:${r.gap}:${r.readAt}`).join() === 'fav2:0.02:150,upset8:0.08:50,road8:0.08:50', 'spec constants');
+  const T = c.seasonNightTarget;
+  assert(T('2026-12-28T01:00:00Z') === '2026-12-28' && T('2026-12-28T00:59:00Z') === null, '8:00 PM ET records tomorrow; 7:59 PM is outside');
+  assert(T('2026-12-28T14:59:00Z') === '2026-12-28' && T('2026-12-28T15:00:00Z') === null, '9:59 AM ET records today; 10:00 AM is outside');
+  assert(T('2027-01-01T03:00:00Z') === '2027-01-01' && T('2027-04-02T00:00:00Z') === '2027-04-02', 'the year turns over; daylight time moves the window');
+  near(c.nightFair(-110, -110), 0.5, 1e-9, 'even prices are 50%');
+  near(c.nightFair(-200, 170) + c.nightFair(170, -200), 1, 1e-9, 'both sides add to 1');
+  assert(c.nightFair(300, -400) < c.noVigHomeProb(300, -400) && c.nightFair(null, 100) === null, 'the power method trims the longshot; a missing price is no price');
+  const now = '2026-12-28T06:00:00Z', g = (id, tip) => ({ id, date: '2026-12-28', tip: tip || '2026-12-29T00:00Z', home: 'H' + id, away: 'A' + id });
+  const pc = (h, a) => ({ book: 'DraftKings', mlHome: h, mlAway: a, open: { mlHome: h, mlAway: a } }), E = (id, p, h, a, n, tip) => c.buildNightEntry(g(id, tip), { pHome: p, report: 'R', engine: 'e' }, pc(h, a), now, n || 5);
+  assert(E(1, 0.6, -150, 130).ours.pHome === 0.6 && E(1, 0.6, null, 130) === null && c.buildNightEntry(g(1), null, pc(-150, 130), now, 5) === null, 'a row needs both prices and our number');
+  const rows = [], M = c.mergeNightEntries;
+  assert(M(rows, [E(1, 0.6, -150, 130)], now).added === 1 && M(rows, [E(1, 0.9, -150, 130)], now).kept === 1 && rows[0].ours.pHome === 0.6, 'the first row stays');
+  assert(M(rows, [E(2, 0.6, -150, 130)], '2026-12-28T20:00:00Z').outside === 1 && M(rows, [E(3, 0.6, -150, 130, 5, '2026-12-28T05:00Z')], now).late === 1 && rows.length === 1, 'outside the window or tipped: not written');
+  // Rules: fair chance at −150/+130 is about 58% home.
+  const B = (p, h, a) => c.nightBets(E(9, p, h, a)).map(b => `${b.rule} ${b.side}`).join();
+  assert(B(0.62, -150, 130) === 'fav2 home' && B(0.59, -150, 130) === '', 'favourite: 2+ points higher only');
+  assert(B(0.45, -150, 130) === 'upset8 away,road8 away' && B(0.52, -150, 130) === '', 'road upset pick fits two rules; 8 points short fits none');
+  assert(B(0.30, 200, -240) === '' && B(0.52, 200, -240) === 'upset8 home' && B(0.45, 200, -240) === '', 'a home upset has to be our pick to win');
+  assert(B(0.15, 200, -240) === 'fav2 away,road8 away' && B(0.24, 400, -550) === '', 'road favourite 8+ higher fits both');
+  const led = [{ id: '1', result: { homeScore: 90, awayScore: 100 }, close: { mlHome: -130, mlAway: 110 } }];
+  assert(c.settleNightRows(rows, [led, null]) === 1 && rows[0].result.awayScore === 100 && rows[0].close.pHome < rows[0].market.pHome && c.settleNightRows(rows, [led]) === 0, 'settled once, from either file');
+  // Record: a home favourite that wins, one that loses, and an away upset that wins.
+  const done = (e, h, a) => ({ ...e, result: { homeScore: h, awayScore: a }, close: { mlHome: -170, mlAway: 145, pHome: c.nightFair(-170, 145) } });
+  const rec = c.seasonNightRecord([done(E(11, 0.65, -150, 130, 9), 100, 90), done(E(12, 0.65, -150, 130, 3), 90, 100), done(E(13, 0.45, -150, 130, 3), 90, 100), E(14, 0.65, -150, 130)]);
+  const [F, U, D] = rec.rules;
+  assert(rec.n === 3 && rec.open === 1 && rec.weight === null && rec.winners.ours === 2 && rec.winners.market === 1, 'games, open rows and winners');
+  near(F.profit, 25 / 1.5 - 25, 0.01, 'favourites: one win at −150, one loss'); near(U.profit, 32.5, 1e-9, 'upset pick won at +130');
+  assert(F.n === 2 && F.won === 1 && F.open === 1 && U.n === 1 && D.n === 1 && F.busy.n === 1 && F.quiet.n === 1 && F.move > 0 && U.move < 0, 'busy and quiet split; line movement is toward our side');
+  const late = { ...E(15, 0.65, -150, 130), recordedAt: '2026-12-28T20:00:00Z' }, bad = { ...E(16, 0.65, -150, 130), spec: 'x' };
+  assert(c.seasonNightRecord([late, bad]).open === 0, 'rows from outside the window or another spec are left out');
+  // The weight: results drawn from a mix of the price and our number come back near the mix.
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647, lg = p => Math.log(p / (1 - p)), many = [];
+  for (let i = 0; i < 6000; i++) { const h = -110 - Math.floor(rnd() * 200), e = E('m' + i, 0.2 + 0.7 * rnd(), h, Math.max(100, -h - 10 - Math.floor(rnd() * 5))), m = lg(e.market.pHome), q = 1 / (1 + Math.exp(-(m + 0.5 * (lg(e.ours.pHome) - m)))); many.push(done(e, rnd() < q ? 2 : 0, 1)); }
+  const w = c.seasonNightRecord(many).weight; assert(Math.abs(w.coef - 0.5) < 4 * w.se && w.se < 0.06, `planted weight 0.5 comes back (${w.coef} ± ${w.se})`);
+  const L = c.SEASON_NIGHT_LEDGER;
+  assert(new Set(L.map(r => r.id)).size === L.length && L.every(r => r.spec === 'night-1' && T(r.recordedAt) === r.date && new Date(r.recordedAt) < new Date(r.tip) && Math.abs(c.nightFair(r.market.mlHome, r.market.mlAway) - r.market.pHome) < 1e-4), 'every committed row is in the window, before tip, once');
+  c.SEASON_NIGHT_LEDGER = [];
+  assert(c.renderNightTab().includes('None yet') && c.renderNightTab().includes('Night-before prices'), 'the page opens with no rows');
+  c.SEASON_NIGHT_LEDGER = [done(E(13, 0.45, -150, 130, 3), 90, 100), E(14, 0.65, -150, 130)]; const html = c.renderNightTab();
+  assert(html.includes('Upset pick + Road team') && html.includes('+$32.50') && html.includes('Open') && !/undefined|NaN|null/.test(html), 'a bet on two rules shows once; open bets show');
+}
+
+console.log('TEST 45: night-before parlay (pitch5.js, spec pitch-5)');
+{
+  const c = loadCtx(false, true), S = c.SEASON_PITCH5_SPEC, P = c.pitch5Ticket;
+  assert(S.version === 'pitch-5' && S.firstNight === '2026-12-27' && S.legs === 2 && S.rule === 'fav2' && S.readAt === 50 && S.extendTo === 150, 'spec constants');
+  const d = '2026-12-28', at = '2026-12-28T06:00:00Z';
+  const E = (id, p, h, a, o) => ({ ...c.buildNightEntry({ id, date: d, tip: '2026-12-29T00:00Z', home: 'H' + id, away: 'A' + id }, { pHome: p }, { mlHome: h, mlAway: a, open: null }, at, 9), ...o });
+  // Three favourites qualify; the two likeliest are 1 (80%) and 3 (away, 72%). 4 is a favourite we rate lower, 5 an upset pick.
+  const rows = [E('1', 0.80, -250, 205), E('2', 0.66, -150, 130), E('3', 0.28, 170, -200), E('4', 0.60, -250, 205), E('5', 0.60, 130, -150)];
+  const t = P(rows, d, [{ id: '1', date: d, mlHome: -300, mlAway: 240 }, { id: '3', date: d, mlHome: 180, mlAway: -220 }]);
+  assert(t.status === 'pitched' && t.legs.map(l => l.team).join() === 'H1,A3', 'the two likeliest favourites rated 2+ higher');
+  assert(t.odds === c.parlayAmerican(1.4 * 1.5) && t.later === c.parlayAmerican((4 / 3) * (1 + 1 / 2.2)) && t.hit === null, 'priced at the night before; the midday price is only carried along');
+  near(t.pModel, 0.8 * 0.72, 1e-4, 'our chance is the product');
+  assert(P(rows, d, [{ id: '1', date: d, source: 'backfill', mlHome: -300, mlAway: 240 }]).later === null, 'a backfilled price is never a midday price');
+  assert(P(rows.concat(E('6', 0.95, -400, 310, { recordedAt: '2026-12-28T09:00:00Z' })), d).legs.map(l => l.team).join() === 'H1,A3', 'a row added by a later run cannot change the parlay');
+  assert(P(rows.slice(0, 1), d).status === 'none' && P(rows.slice(3), d).reason.startsWith('no favourite') && P([], d).reason.includes('no night-before'), 'fewer than two: no parlay, with the reason');
+  assert(P([E('1', 0.8, -250, 205, { recordedAt: '2026-12-28T18:00:00Z' }), E('2', 0.66, -150, 130, { recordedAt: '2026-12-28T18:00:00Z' })], d).status === 'none', 'rows from outside the window never make a parlay');
+  const fin = (id, h, a) => { rows.find(r => r.id === id).result = { homeScore: h, awayScore: a }; };
+  fin('1', 100, 90); assert(P(rows, d).hit === null, 'one leg won, one open: open');
+  fin('3', 90, 100); const s = c.seasonPitch5Summary(rows, [{ id: '1', date: d, mlHome: -300, mlAway: 240 }, { id: '3', date: d, mlHome: 180, mlAway: -220 }]);
+  assert(s.n === 1 && s.won === 1 && Math.abs(s.profit - 27.5) < 0.01 && s.compare.n === 1 && s.compare.later < s.compare.night && s.read === '1 of 50 graded parlays', 'a win pays 1.4 × 1.5 on $25; the midday price paid less');
+  fin('3', 100, 90); assert(c.seasonPitch5Summary(rows, []).profit === -25 && c.seasonPitch5Summary(rows, []).compare.n === 0, 'one leg lost: lost');
+  c.SEASON_NIGHT_LEDGER = rows; const html = c._pgParlay(d) + c.renderNightTab();
+  assert(html.includes('H1 to win') && html.includes('LOST') && html.includes('H1 + A3') && !/undefined|NaN|null/.test(html), 'the Today card and the record page show it');
+  c.SEASON_NIGHT_LEDGER = []; assert(c._pgParlay(d).includes('no night-before prices were saved'), 'no rows: the card says why');
+  c.seasonTodayIso = () => '2026-12-28'; c.SEASON_NIGHT_LEDGER = rows; assert(c._pgParlay('2026-12-27').includes('Parlay — ' + c.seasonFmtDay(d)), "today's parlay shows before today's slate is recorded");
 }
 
 console.log(`\n${passed} passed, ${failed} failed`);

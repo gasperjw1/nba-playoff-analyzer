@@ -21,13 +21,15 @@
 #
 # State lives in .season-daily-state (gitignored) so repeat runs in a
 # day are no-ops. Run by hand; commands are pinned at the top of
-# DAILY_UPDATE.md.
+# DAILY_UPDATE.md. auto-daily.sh runs this unattended, then tests, commits the data and pushes.
 #
 #   ./season-daily.sh            normal run
 #   ./season-daily.sh --force    ignore the once-per-day state
 #   ./season-daily.sh --hook     never exits non-zero (for any automation)
 #   ./season-daily.sh --status   show what has run today (and whether the morning rows were written), do nothing
 #   ./season-daily.sh --espn     use the ESPN fallback now (any hour) if NB.AI is stale or down
+#   ./season-daily.sh --night    only record the next day's night-before prices (night-1, NIGHT_SPEC.md):
+#                                after the last game ends, 8 PM to 10 AM ET; needs no API key
 # ============================================================
 set -u
 cd "$(dirname "$0")" || exit 1
@@ -37,13 +39,14 @@ RECORD_FROM_HOUR=11
 FALLBACK_FROM_HOUR=17
 MORNING_FROM_HOUR=11   # morning-1's window, 11:00 to 13:00 ET (js/season/morning.js)
 MORNING_TO_HOUR=13
-FORCE=0; HOOK=0; STATUS=0; ESPN=0
+FORCE=0; HOOK=0; STATUS=0; ESPN=0; NIGHT=0
 for a in "$@"; do
   case "$a" in
     --force) FORCE=1 ;;
     --hook) HOOK=1 ;;
     --status) STATUS=1 ;;
     --espn) ESPN=1 ;;
+    --night) NIGHT=1 ;;
   esac
 done
 
@@ -76,6 +79,14 @@ if ! command -v node >/dev/null 2>&1; then
   fail_exit
 fi
 
+# ── night-before prices (--night): nothing else runs ─────────
+if [ "$NIGHT" -eq 1 ]; then
+  if out=$(node record-night.js 2>&1); then rc=0; else rc=1; fi
+  printf '%s\n' "$out" | sed 's/^/[season-daily] /'
+  if printf '%s\n' "$out" | grep -q '(night-1): +[1-9]'; then log "new rows recorded — commit js/season/data/night-ledger.js"; fi
+  [ "$rc" -eq 0 ] && exit 0 || fail_exit
+fi
+
 # ── 1. settle yesterday's open rows ──────────────────────────
 if [ "$FORCE" -eq 1 ] || ! done_today settle; then
   if out=$(node fetch-slate.js --settle 2>&1); then
@@ -103,6 +114,13 @@ if bf=$(node backfill-day.js --write 2>&1); then
   printf '%s\n' "$bf" | grep -E '^(Backfill:|[0-9]{4}-[0-9]{2}-[0-9]{2}: |  [A-Z]{2,4} @ )' | sed 's/^/[season-daily]   /'
 else
   log "backfill FAILED: $(printf '%s\n' "$bf" | tail -2 | tr '\n' ' ')"
+fi
+
+# ── 1c. grade the night-before prices (after the backfill, which covers missed games) ──
+if nt=$(node record-night.js --settle 2>&1); then
+  printf '%s\n' "$nt" | grep '^Night ' | sed 's/^/[season-daily]   /'
+else
+  log "night-before settle FAILED: $(printf '%s\n' "$nt" | tail -1)"
 fi
 
 # ── 2. snapshot + record tonight's slate ─────────────────────

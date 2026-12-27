@@ -1,6 +1,16 @@
 # DAILY UPDATE — Morning Routine
 
-## 📌 2026-27 Regular Season — run these yourself
+## 📌 2026-27 Regular Season
+
+**The automatic run (from 2026-12-27).** A scheduled task in the Claude app runs `./auto-daily.sh` around 11 AM ET:
+`season-daily.sh`, both test suites, then a commit of the data files and a push to the live site. It needs the app
+open and the Mac awake. It pushes nothing if a test fails or someone's unpushed commits are waiting. The commands
+below still work by hand, and running them twice is safe.
+
+```bash
+./auto-daily.sh              # the whole 11 AM routine, published
+./auto-daily.sh --night      # the night-before prices and parlay (night-1, pitch-5), published: after the last game ends, before 10 AM ET
+```
 
 **Mornings first (from 2026-12-03).** On the same 134 live games, the market improved about four times
 more from the open to the close than our model did from the 9 AM report to tip. In the morning the model
