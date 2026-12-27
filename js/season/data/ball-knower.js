@@ -1442,7 +1442,7 @@ const BALL_KNOWER_COLUMNS = [
     notes: [],
     bets: ['k1', 'k2', 'k3', 'k4'],
     betsWhy: 'Towns 13+ rebounds (DraftKings -107) first: 3.8 above the line in a 4.5-point game. McCain 3+ (FanDuel +104) and Podziemski 3+ (FanDuel -114) on the attempts rule. Robinson 7+ (DraftKings -145) last, a bench rebound bet at a steep price that the rule allows and the queued price cap would not.',
-    userBets: [{ bet: 'FanDuel parlay: Spurs ML (-185) + Lakers ML (+104) + Celtics ML (-230), +351', taken: 'logged by the daily session on 12-26', result: 'lost on the Lakers (PHI 126-104); Spurs and Celtics legs won' }],
+    userBets: [{ bet: 'FanDuel parlay: Spurs ML (-185) + Lakers ML (+104) + Celtics ML (-230), +351', taken: 'logged by the daily session on 12-26', result: 'lost on the Lakers (PHI 126-104); Spurs and Celtics legs won' }, { bet: 'FanDuel 4-leg parlay, Bet Protect: Towns 10+ rebounds (-460), Robinson 4+ rebounds (-1200), McCain 2+ threes (-295), Podziemski 2+ threes (-350), +127', taken: 'all four of the column straights, each at a lower line than the column wrote (12.5, 6.5, 2.5, 2.5)', result: 'won: Towns 11, Robinson 6, McCain 5-9, Podziemski 3-7; the column itself went 2-2 on the same four players' }],
     review: [
       'Both threes calls hit and both rebound calls lost, which is the family split of the whole record: threes on the attempts rule are now 30-13 at the 2.5 line, rebounds about 9-12. Robinson\'s 14 minutes in a 46-point game is the blowout risk the spread bar is meant to catch and did not at 6.5; the queued change to a 9-point bar would not have caught it either. What would have is a minutes floor: a bench big in a game the market has at 6.5 or more needs the game close to play 24 minutes.',
       'Towns is the cleaner loss: rule satisfied, fair price, and the matchup (Wembanyama 13 boards, Hart 10) took them. One loss at -107 on a rule that is 3.8 above the line is noise; no change from it.',
@@ -1570,6 +1570,7 @@ const BALL_KNOWER_COLUMNS = [
         passes: [{ call: 'Murray threes', why: 'Attempts 5, 12, 14.', result: '' }, { call: 'Jokic rebounds', why: '8, 6, 14.', result: '' }, { call: 'Zubac rebounds', why: '9, 8, 14 against a line near 10.5, and the spread is over ten.', result: '' }] },
       { matchup: 'Wolves at Warriors', tip: '8:30 ET', line: 'MIN -1.5 (opened -2.5), total 230.5', close: '', score: '',
         calls: [
+          { id: 'm7', type: 'player', call: 'Gobert 12+ rebounds (book line 11.5; DraftKings +102, FanDuel -106)', conf: 'like', why: 'Added 15:00 ET. 14, 18, 13 his last three, average 3.5 above the 11.5 line, last game above it, spread 1.5. Clears the rebound rule at plus money; the 14:20 pass assumed a 12.5 line the book does not have.', result: '', outcome: 'pending' },
         ],
         passes: [{ call: 'Side', why: 'Both rested; Curry and Kuminga day-to-day. No read.', result: '' }, { call: 'Podziemski threes', why: 'Attempts 9, 10, 7.', result: '' }, { call: 'Gobert rebounds', why: '14, 18, 13 is 2.5 above 12.5.', result: '' }, { call: 'Ball threes', why: 'Attempts 10, 5, 8.', result: '' }] },
       { matchup: '76ers at Clippers', tip: '9:00 ET', line: 'PHI -9.5 (opened -8.5), total 220.5', close: '', score: '',
@@ -1583,8 +1584,8 @@ const BALL_KNOWER_COLUMNS = [
         ],
         passes: [{ call: 'Coward threes', why: 'Attempts 7, 8, 8.', result: '' }, { call: 'Spencer threes', why: 'Attempts 8, 8, 7.', result: '' }, { call: 'Kessler rebounds', why: '20, 4, 15.', result: '' }] },
     ],
-    notes: [],
-    bets: [],
+    notes: [{ at: 'Sun 12-27, 15:00 ET', text: 'Pulled the player lines after all. Gobert is 11.5, not the 12.5 the column assumed, so 14, 18, 13 clears the rebound rule; added as m7 and the straight. The other near-misses stay passes: McCain and Bane are both at 3.5 (a 4+ bet, not the rule), Markkanen fails on attempts, Towns is 2.5 above 12.5 at a 10.5 spread.' }],
+    bets: ['m7'],
     betsWhy: 'No straight bets tonight: no player call clears a rule at a bettable spread, and sides are leans, never bets. Six schedule leans, graded against the close.',
     userBets: [{ bet: 'FanDuel parlay: Cavaliers ML (-560) + Spurs ML (-245), -152 (the pitch-5 night-before parlay)', taken: 'about 3:30 AM ET on the night-before numbers; Wembanyama and Fox ruled out and both lines moved two points toward the dog afterwards', result: 'pending' }],
     review: [],

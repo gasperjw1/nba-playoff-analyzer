@@ -10,7 +10,7 @@ From 12-01 there is no parlay. Each call stands on its own as a straight bet; th
 ones I would actually put money on, in order, and those are graded won-lost beside the call record.
 The three parlays (11-27 to 11-30) stay in the record as they were.
 
-Record: live 40-26 (game 12-4, player 28-22) through 12-25, 1 void; 12-27 column pending (6 schedule leans, 0 straights); no live column 12-18, 12-20, 12-21, 12-26 (backfilled blind); straight bets (from 12-01) 10-11 with 1 void; prop parlays 0-3, retired 12-01. Retro (blind backfill, training only): 11-28 5-6 with 1 void; 12-01 4-3, straights 2-1; 12-03 to 12-26 (18 nights) 45-31 with 3 voids (game 14-13, player 31-18), straights 25-16. See "Two weeks of backfill" after the 12-16 column.
+Record: live 40-26 (game 12-4, player 28-22) through 12-25, 1 void; 12-27 column pending (6 schedule leans, 1 straight); no live column 12-18, 12-20, 12-21, 12-26 (backfilled blind); straight bets (from 12-01) 10-11 with 1 void; prop parlays 0-3, retired 12-01. Retro (blind backfill, training only): 11-28 5-6 with 1 void; 12-01 4-3, straights 2-1; 12-03 to 12-26 (18 nights) 45-31 with 3 voids (game 14-13, player 31-18), straights 25-16. See "Two weeks of backfill" after the 12-16 column.
 
 ---
 
@@ -2156,6 +2156,8 @@ Three of the five sides moved hard before I wrote and all three moves were right
 
 One FanDuel parlay, logged by the daily session: Spurs ML (-185) + Lakers ML (+104) + Celtics ML (-230) at +351. Spurs and Celtics won; the Lakers lost by 22 to Philadelphia without Doncic, so the ticket lost on its one underdog leg. The Lakers side was the one game I passed as priced (Doncic out was already in the number).
 
+A second FanDuel parlay, sent by the user on 12-27: the column's four straights, each a line or two lower (Towns 10+ at -460, Robinson 4+ at -1200, McCain 2+ at -295, Podziemski 2+ at -350), +127 with Bet Protect. All four legs hit (Towns 11, Robinson 6, McCain 5, Podziemski 3) while the column's own lines went 2-2. That is the fourth time the user's lower line has beaten the column's (Camara, Quickley, now Towns and Robinson); the pre-registered 2+ versus 3+ test now also needs a rebounds arm: line minus two at the book's price against the rule's line.
+
 ## 2026-12-26 — Saturday backfill: eight games, written blind
 
 Blind backfill of Saturday the 26th, written Sunday afternoon before I read any of its results: team box scores through Wednesday the 23rd, the Saturday morning injury reports and the opening lines only. Nobody was on a back-to-back (only the ten Christmas teams played Friday, none of them Saturday), so sides can come only from absences. Rules 1-7. The moved-line pass cannot be applied in a backfill because I would have to look at the close to apply it; these calls stand at the open and are graded against the close as usual.
@@ -2264,3 +2266,7 @@ Live column, written before the 3:30 tip. Eleven of the thirty teams played Satu
 ### Your bets
 
 FanDuel parlay placed about 3:30 AM ET on the night-before numbers: Cavaliers ML (-560) + Spurs ML (-245) at -152, the daily session's pitch-5 parlay. Both legs moved against you after the price: Wembanyama (ankle) and Fox were ruled out and San Antonio went from -6.5 to -4.5; Cleveland went from -11.5 to -9.5 with Washington on a back-to-back. Both are still comfortable favourites; graded tonight.
+
+### Note, 15:00 ET
+
+Pulled the FanDuel and DraftKings player lines after all. Gobert's rebound line is 11.5, not the 12.5 the column assumed at 14:20: 14, 18, 13 is 3.5 above it, his last game is above it, and the spread is 1.5, so he clears the rebound rule. Added as call m7, Gobert 12+ rebounds, DraftKings +102, and he is tonight's one straight bet. The other near-misses stay passes: McCain and Bane are priced at 3.5 (a 4+ bet, not the one the attempts rule was built on; McCain +129, Bane -142), Markkanen is 2.5 at -160 but fails on attempts, Towns is 12.5 at even money but 2.5 above with a 10.5 spread.
