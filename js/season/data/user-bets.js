@@ -13,6 +13,7 @@
 // user may lower the line): parts list each player line as a minimum
 // (2+ threes is min 2), graded by hand from the box score, with no model
 // chance. Profit boosts are noted on the ticket; odds stay un-boosted.
+// from: 'night-1' marks a leg bet before the daily run: its chances come from night-ledger.js.
 // ============================================================
 const SEASON_USER_BETS = [
  {
@@ -1313,5 +1314,46 @@ const SEASON_USER_BETS = [
    "legsHit": 2,
    "settledAt": "2026-12-26T08:07:06.413Z"
   }
+ },
+ {
+  "id": "season-2026-12-27-001",
+  "date": "2026-12-27",
+  "loggedAt": "2026-12-27T08:35:47.622Z",
+  "type": "parlay",
+  "stake": null,
+  "americanOdds": -152,
+  "oddsSource": "FanDuel prices the user took (reported 2026-12-27, about 3:30 AM ET)",
+  "note": "No boost. The night's pitch-5 parlay (-138 at DraftKings when saved); placed on the night-before numbers",
+  "legs": [
+   {
+    "gameId": "401910196",
+    "team": "CLE",
+    "opponent": "WSH",
+    "side": "home",
+    "market": "moneyline",
+    "odds": -560,
+    "dkClose": null,
+    "from": "night-1",
+    "pOurs": 0.8677,
+    "pMarket": 0.8035,
+    "hit": null,
+    "final": null
+   },
+   {
+    "gameId": "401910202",
+    "team": "SA",
+    "opponent": "ATL",
+    "side": "home",
+    "market": "moneyline",
+    "odds": -245,
+    "dkClose": null,
+    "from": "night-1",
+    "pOurs": 0.7341,
+    "pMarket": 0.6666,
+    "hit": null,
+    "final": null
+   }
+  ],
+  "result": null
  }
 ];

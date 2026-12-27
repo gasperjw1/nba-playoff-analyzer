@@ -823,7 +823,9 @@ console.log('TEST 18: team priors + user bet log');
   c.SEASON_USER_BETS.forEach(b => {
     // An open ticket (result null) is checked against its games and recorded P; a graded one against results too.
     const legsOk = b.legs.every(l => {
-      const r = byId[l.gameId];
+      // A leg bet before the daily run is checked against the night-before row it was made on.
+      const nr = l.from === 'night-1' ? c.SEASON_NIGHT_LEDGER.find(x => x.id === l.gameId && x.date === b.date) : null;
+      const r = nr ? { ...nr, pOurs: nr.ours.pHome, result: nr.result || (byId[l.gameId] || {}).result } : byId[l.gameId];
       if (r && l.market === 'knower') {
         // A ball-knower prop leg (one or more player lines in one game, priced as one leg): no model chance;
         // each part hits at its minimum or better, and the leg hits only if every part does.
@@ -1706,7 +1708,7 @@ console.log('TEST 34: flat $25 moneylines (flat.js, spec flat-1)');
   const byId = Object.fromEntries(c.SEASON_LEDGER.map(x => [x.id, x]));
   const seen = new Set();
   const ok = c.SEASON_USER_LEGS.every(l => {
-    const g = byId[l.gameId], k = l.date + '|' + l.team;
+    const g = byId[l.gameId] || c.SEASON_NIGHT_LEDGER.find(x => x.id === l.gameId), k = l.date + '|' + l.team;   // a bet can come before the daily run
     if (!g || g.date !== l.date || (l.side === 'home' ? g.home : g.away) !== l.team || (l.side === 'home' ? g.away : g.home) !== l.opponent) return false;
     if (seen.has(k) || l.book !== 'FanDuel' || !(Math.abs(l.odds) >= 100)) return false;
     seen.add(k); return true;
