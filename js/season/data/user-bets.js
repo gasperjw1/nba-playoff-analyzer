@@ -1257,5 +1257,61 @@ const SEASON_USER_BETS = [
    "legsHit": 4,
    "settledAt": "2026-12-24T19:27:30.339Z"
   }
+ },
+ {
+  "id": "season-2026-12-25-001",
+  "date": "2026-12-25",
+  "loggedAt": "2026-12-26T08:07:06.413Z",
+  "type": "parlay",
+  "stake": null,
+  "americanOdds": 351,
+  "oddsSource": "FanDuel prices the user took (reported 2026-12-26)",
+  "note": "No boost reported",
+  "legs": [
+   {
+    "gameId": "401909097",
+    "team": "SA",
+    "opponent": "NY",
+    "side": "away",
+    "market": "moneyline",
+    "odds": -185,
+    "dkClose": -185,
+    "pOurs": 0.6988,
+    "pMarket": 0.6444,
+    "hit": true,
+    "final": "SA 93 – NY 91"
+   },
+   {
+    "gameId": "401909099",
+    "team": "LAL",
+    "opponent": "PHI",
+    "side": "home",
+    "market": "moneyline",
+    "odds": 104,
+    "dkClose": -131,
+    "pOurs": 0.5561,
+    "pMarket": 0.489,
+    "hit": false,
+    "final": "PHI 126 – LAL 104"
+   },
+   {
+    "gameId": "401909098",
+    "team": "BOS",
+    "opponent": "MIA",
+    "side": "home",
+    "market": "moneyline",
+    "odds": -230,
+    "dkClose": -230,
+    "pOurs": 0.7504,
+    "pMarket": 0.6698,
+    "hit": true,
+    "final": "MIA 85 – BOS 131"
+   }
+  ],
+  "result": {
+   "outcome": "loss",
+   "legsHit": 2,
+   "settledAt": "2026-12-26T08:07:06.413Z"
+  }
  }
 ];

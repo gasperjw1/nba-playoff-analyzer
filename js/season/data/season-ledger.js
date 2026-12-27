@@ -25565,7 +25565,24 @@ const SEASON_LEDGER = [
   "source": "nb.ai",
   "engine": "2026-11-07.rotcap",
   "recordedAt": "2026-12-25T16:38:42.860Z",
-  "result": null
+  "result": {
+   "homeScore": 91,
+   "awayScore": 93,
+   "settledAt": "2026-12-26T08:07:05.518Z"
+  },
+  "close": {
+   "mlHome": 155,
+   "mlAway": -185,
+   "spreadHome": 4.5,
+   "total": 211.5,
+   "book": "DraftKings",
+   "open": {
+    "mlHome": -120,
+    "mlAway": 100,
+    "spreadHome": -1.5,
+    "total": 229.5
+   }
+  }
  },
  {
   "id": "401909098",
@@ -25677,7 +25694,24 @@ const SEASON_LEDGER = [
   "source": "nb.ai",
   "engine": "2026-11-07.rotcap",
   "recordedAt": "2026-12-25T16:38:42.861Z",
-  "result": null
+  "result": {
+   "homeScore": 131,
+   "awayScore": 85,
+   "settledAt": "2026-12-26T08:07:05.518Z"
+  },
+  "close": {
+   "mlHome": -230,
+   "mlAway": 191,
+   "spreadHome": -6.5,
+   "total": 226.5,
+   "book": "DraftKings",
+   "open": {
+    "mlHome": -198,
+    "mlAway": 164,
+    "spreadHome": -5.5,
+    "total": 229.5
+   }
+  }
  },
  {
   "id": "401909099",
@@ -25789,7 +25823,24 @@ const SEASON_LEDGER = [
   "source": "nb.ai",
   "engine": "2026-11-07.rotcap",
   "recordedAt": "2026-12-25T16:38:42.862Z",
-  "result": null
+  "result": {
+   "homeScore": 104,
+   "awayScore": 126,
+   "settledAt": "2026-12-26T08:07:05.518Z"
+  },
+  "close": {
+   "mlHome": -131,
+   "mlAway": 111,
+   "spreadHome": -2.5,
+   "total": 218.5,
+   "book": "DraftKings",
+   "open": {
+    "mlHome": -120,
+    "mlAway": 100,
+    "spreadHome": -1.5,
+    "total": 234.5
+   }
+  }
  },
  {
   "id": "401909100",
@@ -25901,7 +25952,24 @@ const SEASON_LEDGER = [
   "source": "nb.ai",
   "engine": "2026-11-07.rotcap",
   "recordedAt": "2026-12-25T16:38:42.862Z",
-  "result": null
+  "result": {
+   "homeScore": 107,
+   "awayScore": 114,
+   "settledAt": "2026-12-26T08:07:05.567Z"
+  },
+  "close": {
+   "mlHome": -173,
+   "mlAway": 145,
+   "spreadHome": -3.5,
+   "total": 223.5,
+   "book": "DraftKings",
+   "open": {
+    "mlHome": 142,
+    "mlAway": -170,
+    "spreadHome": 3.5,
+    "total": 231.5
+   }
+  }
  },
  {
   "id": "401909101",
@@ -26013,6 +26081,23 @@ const SEASON_LEDGER = [
   "source": "nb.ai",
   "engine": "2026-11-07.rotcap",
   "recordedAt": "2026-12-25T16:38:42.863Z",
-  "result": null
+  "result": {
+   "homeScore": 108,
+   "awayScore": 116,
+   "settledAt": "2026-12-26T08:07:05.567Z"
+  },
+  "close": {
+   "mlHome": 131,
+   "mlAway": -156,
+   "spreadHome": 3.5,
+   "total": 236.5,
+   "book": "DraftKings",
+   "open": {
+    "mlHome": 114,
+    "mlAway": -135,
+    "spreadHome": 2.5,
+    "total": 233.5
+   }
+  }
  }
 ];
