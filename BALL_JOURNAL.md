@@ -10,7 +10,7 @@ From 12-01 there is no parlay. Each call stands on its own as a straight bet; th
 ones I would actually put money on, in order, and those are graded won-lost beside the call record.
 The three parlays (11-27 to 11-30) stay in the record as they were.
 
-Record: live 40-26 (game 12-4, player 28-22) through 12-25, 1 void; 12-27 column pending (6 schedule leans, 1 straight); no live column 12-18, 12-20, 12-21, 12-26 (backfilled blind); straight bets (from 12-01) 10-11 with 1 void; prop parlays 0-3, retired 12-01. Retro (blind backfill, training only): 11-28 5-6 with 1 void; 12-01 4-3, straights 2-1; 12-03 to 12-26 (18 nights) 45-31 with 3 voids (game 14-13, player 31-18), straights 25-16. See "Two weeks of backfill" after the 12-16 column.
+Record: live 43-30 (game 14-8, player 29-22) through 12-27, 1 void; 12-28 column pending (1 lean, 1 straight); no live column 12-18, 12-20, 12-21, 12-26 (backfilled blind); straight bets (from 12-01) 11-11 with 1 void; prop parlays 0-3, retired 12-01. Retro (blind backfill, training only): 11-28 5-6 with 1 void; 12-01 4-3, straights 2-1; 12-03 to 12-26 (18 nights) 45-31 with 3 voids (game 14-13, player 31-18), straights 25-16. See "Two weeks of backfill" after the 12-16 column.
 
 ---
 
@@ -2270,3 +2270,84 @@ FanDuel parlay placed about 3:30 AM ET on the night-before numbers: Cavaliers ML
 ### Note, 15:00 ET
 
 Pulled the FanDuel and DraftKings player lines after all. Gobert's rebound line is 11.5, not the 12.5 the column assumed at 14:20: 14, 18, 13 is 3.5 above it, his last game is above it, and the spread is 1.5, so he clears the rebound rule. Added as call m7, Gobert 12+ rebounds, DraftKings +102, and he is tonight's one straight bet. The other near-misses stay passes: McCain and Bane are priced at 3.5 (a 4+ bet, not the one the attempts rule was built on; McCain +129, Bane -142), Markkanen is 2.5 at -160 but fails on attempts, Towns is 12.5 at even money but 2.5 above with a 10.5 spread.
+
+### Grading (DraftKings close from the ESPN odds feed)
+
+| # | Call | What happened | Grade |
+|---|---|---|---|
+| 1 | Miami -9.5 (lean) | Charlotte won outright, 129-123, on the second night without Reid, White, Diabate and Knueppel. Miami closed -10.5. | LOSS |
+| 2 | New York -10.5 (lean) | Knicks by 9 against a close of -11.5; Brooklyn led after one and kept it inside ten. | LOSS |
+| 3 | Sacramento +2.5 (lean) | Utah won by 5 on the second night; the line moved to -3.5 after I wrote. | LOSS |
+| 4 | Denver -10.5 (lean) | Nuggets by 23; closed -12.5 and covered that too. | WIN |
+| 5 | Philadelphia -9.5 (lean) | 76ers by 2 against a close of -11.5; the Clippers without Garland kept it to the end. | LOSS |
+| 6 | Lakers -2.5 (lean) | Lakers by 12 with Doncic back; closed -1.5. | WIN |
+| 7 | Gobert 12+ rebounds (bet, DK +102) | 14 rebounds in 36 minutes of a one-point game. | WIN |
+| – | Thunder at Rockets: Side (passed) | Thunder won outright by 17 as a 17.5-point dog without five rotation players | – |
+| – | Thunder at Rockets: McCain threes (passed) | 5-9, 29 points; barred by the spread rule, would have won at 2.5 and at 3.5 | – |
+| – | Wizards at Cavaliers: Side (passed) | Cavaliers by 19; the passed schedule read would have covered | – |
+| – | Wizards at Cavaliers: Mitchell threes (passed) | 5-12 | – |
+| – | Wizards at Cavaliers: Mobley rebounds (passed) | 6 | – |
+| – | Hornets at Heat: Miller threes (passed) | not pulled | – |
+| – | Hornets at Heat: Adebayo rebounds (passed) | not pulled | – |
+| – | Nets at Knicks: Towns rebounds (passed) | 13, would have cleared 12.5 | – |
+| – | Nets at Knicks: Bridges threes (passed) | not pulled | – |
+| – | Nets at Knicks: Randle threes (passed) | not pulled | – |
+| – | Bucks at Magic: Side (passed) | Magic by 21 on the second night; the passed Milwaukee read would have lost | – |
+| – | Bucks at Magic: Bane threes (passed) | 3-8; the falling-makes pass would have lost at 3.5 and pushed nothing at 2.5 | – |
+| – | Bucks at Magic: Ware rebounds (passed) | not pulled | – |
+| – | Jazz at Kings: Markkanen threes (passed) | 6-11 | – |
+| – | Jazz at Kings: Sabonis rebounds (passed) | not pulled | – |
+| – | Jazz at Kings: Acuff threes (passed) | not pulled | – |
+| – | Blazers at Pistons: Side (passed) | Pistons by 7 | – |
+| – | Blazers at Pistons: Camara threes (passed) | not pulled | – |
+| – | Blazers at Pistons: Clingan rebounds (passed) | not pulled | – |
+| – | Hawks at Spurs: Side (passed) | Spurs by 36 without Wembanyama; the passed schedule read would have covered easily | – |
+| – | Hawks at Spurs: Castle threes (passed) | not pulled | – |
+| – | Hawks at Spurs: Okongwu threes (passed) | not pulled | – |
+| – | Pacers at Nuggets: Murray threes (passed) | 4-9 | – |
+| – | Pacers at Nuggets: Jokic rebounds (passed) | 7 | – |
+| – | Pacers at Nuggets: Zubac rebounds (passed) | not pulled | – |
+| – | Wolves at Warriors: Side (passed) | Warriors by 1 | – |
+| – | Wolves at Warriors: Podziemski threes (passed) | 2-11 | – |
+| – | Wolves at Warriors: Ball threes (passed) | 2-6 | – |
+| – | 76ers at Clippers: Maxey threes (passed) | not pulled | – |
+| – | 76ers at Clippers: LeBron threes (passed) | not pulled | – |
+| – | Grizzlies at Lakers: Coward threes (passed) | not pulled | – |
+| – | Grizzlies at Lakers: Spencer threes (passed) | not pulled | – |
+| – | Grizzlies at Lakers: Kessler rebounds (passed) | not pulled | – |
+
+3-4 (game 2-4, player 1-0); straights 1-0.
+
+### Review
+
+The schedule rule had its first bad night live: 2-4, and three of the four losses were double-digit favourites on the rested side that won the game and missed the number (Knicks by 9 against 11.5, 76ers by 2 against 11.5) or lost it outright (Heat). Rested-vs-second-night is now 6-4 live and 10-6 in backfill, a coin flip plus a little, and the loss pattern is the same as the heavy-favourite research in the main project: the rest edge is in the number already when the spread is ten or more. Pre-register: no schedule lean at a spread of 9.5 or more, from the next column, judged with the other queued changes.
+
+The two schedule reads the moved-line pass turned away both covered by twenty or more (Cleveland, San Antonio without Wembanyama), and the one it let through at two points with the read (Denver) also covered. Two nights running the market's move has been right about the direction and wrong about the size; the rule still protected me from Milwaukee, which lost by 21. Keep it as written.
+
+Gobert was the straight that the column almost missed by assuming a line. From now on the rebound rule is checked against the pulled line before the column is written, not after; that is a process fix, not a rule change. The user's Christmas ticket (all four straights at lower lines) and Towns at 13 tonight after I passed him at 12.5 both point the same way: the rebound rule's edge, if it has one, is in the player clearing a lower bar, not a higher one.
+
+---
+
+Your parlay won: Cavaliers by 19 and Spurs by 36, the two schedule reads the moved-line rule kept the column off. The night-before price (-152) beat anything available by tip.
+
+## 2026-12-28 — Monday column: four games
+
+Live column, written three and a half hours before the first tip, and this time the player lines were pulled before the calls were set. Rules 1-7; the queued changes (rebound bar to 9, last-game check, price cap, no threes spread bar, and from last night's review no schedule lean at 9.5 or more) stay queued and are not applied. Golden State and Cleveland are on the second night; Minnesota and Denver both are, which is no read; New Orleans and Toronto are rested.
+
+### What I read
+
+- Pelicans at Raptors (TOR -4.5, opened -5.5; 222.5). Both rested since Saturday; Toronto still without Barnes and Leonard. No read. Quickley 11, 5, 9 attempts fails on the 5. Porter Jr. 10, 9, 9 rebounds against a 6.5 line is 2.8 above: fails the rule by two tenths, at +112 at FanDuel, and I am not bending it.
+- Cavaliers at Celtics (BOS -10.5, unchanged; 221.5). Cleveland on the second night after beating Washington, Boston rested since Christmas. No Boston side by rule, and no player call at a 10.5 spread. Harden 9, 8, 8 attempts with makes 3, 5, 2 clears the attempts rule at +102 (FanDuel) and is barred by the spread; logged as a pass for the queued review. Allen 11, 11, 10 rebounds against 7.5 is 3.2 above but a 10.5 spread.
+- Warriors at Suns (PHX -9.5, opened -8.5; 219.5). Golden State on the second night after a one-point home win, flying to Phoenix without Curry, Green, Horford and Moody, all listed out this afternoon; Phoenix rested since Saturday. Rested against a second night, absences on the tired side, one point with the read. Lean Phoenix. This is the exact spot last night's review queued for removal (9.5 or more); it goes in as the rule stands so the queued change can be judged on it. Booker 10, 4, 10 attempts; Podziemski 10, 7, 11.
+- Wolves at Nuggets (DEN -5.5, unchanged; 230.5). Both on the second night, so no schedule read; Kuminga out for Minnesota, Hachimura day-to-day. Gobert 18, 13, 14 rebounds against 11.5: 3.5 above, last game above, spread 5.5, and the price is +102 at FanDuel and +101 at DraftKings. Clears the rule, same shape as last night's 14. Murray 12, 14, 9 attempts clears, makes 8, 5, 4 fall each night: pass by rule. Jokic 6, 14, 7 rebounds.
+
+### Calls (DraftKings sides and moneylines at 15:50 ET (ESPN odds feed); player lines FanDuel and DraftKings at 15:55 ET (The Odds API); afternoon injury reports)
+
+| # | Game | Call | Conf. | Why |
+|---|---|---|---|---|
+| 1 | Warriors at Suns (PHX -9.5 (opened -8.5), total 219.5) | Phoenix -9.5 (lean; DraftKings -372 on the moneyline) | lean | Rested against the Warriors' second night, with Curry, Green, Horford and Moody out; one point with the read. At the spread last night's review queued for removal; in as the rule stands. |
+| 2 | Wolves at Nuggets (DEN -5.5 (unchanged), total 230.5) | Gobert 12+ rebounds (book line 11.5; FanDuel +102, DraftKings +101) | like | 18, 13, 14 his last three, 3.5 above the line, last game above it, spread 5.5, plus money. Clears the rebound rule; line pulled before the call this time. |
+
+**Straight bets, in order:** Gobert 12+ rebounds (book line 11.5; FanDuel +102, DraftKings +101). Gobert is the one straight; the Phoenix side is a lean, graded against the close.
+
+**Passes.** Pelicans at Raptors: Side (Both rested, no new absence.) Pelicans at Raptors: Quickley threes (Attempts 11, 5, 9.) Pelicans at Raptors: Porter Jr. rebounds (10, 9, 9 is 2.8 above 6.5: fails the rule by two tenths.) Cavaliers at Celtics: Side (No Boston side by rule.) Cavaliers at Celtics: Harden threes (Attempts 9, 8, 8 and makes 3, 5, 2 clear the attempts rule at +102; barred by the 10.5 spread under rule 6. Logged for the queued review.) Cavaliers at Celtics: Allen rebounds (11, 11, 10 against 7.5 clears the average but the spread is 10.5.) Warriors at Suns: Booker threes (Attempts 10, 4, 10.) Warriors at Suns: Podziemski threes (Attempts 10, 7, 11.) Wolves at Nuggets: Side (Both on the second night; no read.) Wolves at Nuggets: Murray threes (Attempts 12, 14, 9 clear; makes 8, 5, 4 fall every night. Pass by rule.) Wolves at Nuggets: Jokic rebounds (6, 14, 7.)
