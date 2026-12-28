@@ -218,11 +218,14 @@ function seasonUserBetsSummary(rows, bets, legsIn) {
   const book = (b) => (/^FanDuel/i.test(b.oddsSource || '') ? 'FanDuel' : 'DraftKings');
   const tickets = (bets || []).map(b => {
     const hits = b.legs.map(legHit), out = b.result && b.result.outcome ? b.result.outcome : hits.some(h => h === false) ? 'loss' : hits.every(h => h === true) ? 'win' : null;
-    return { kind: 'parlay', date: b.date, legs: b.legs.map((l, i) => ({ team: l.label || l.team, hit: hits[i] })), odds: b.americanOdds, book: book(b), hit: out === 'win' ? true : out === 'loss' ? false : null, void: out === 'void' };
+    return { kind: 'parlay', date: b.date, legs: b.legs.map((l, i) => ({ team: l.label || l.team, hit: hits[i] })), odds: b.americanOdds, book: book(b), hit: out === 'win' ? true : out === 'loss' ? false : null, void: out === 'void',
+      // Cashed out: neither won nor lost. Its money is known only when the stake is.
+      cash: out === 'cashout' ? b.result.cashOut : null, cashProfit: out === 'cashout' && b.stake ? +(25 * (b.result.cashOut / b.stake - 1)).toFixed(2) : null };
   });
   const straights = (legsIn || []).filter(l => l.straight).map(l => ({ kind: 'straight', date: l.date, legs: [{ team: l.team, hit: legHit(l) }], odds: l.odds, book: l.book || 'FanDuel', hit: legHit(l), void: false }));
-  const tally = (list) => { const g = list.filter(b => b.hit != null && !b.void && _flatMl(b.odds));
-    return { n: g.length, won: g.filter(b => b.hit).length, open: list.filter(b => b.hit == null && !b.void).length, staked: g.length * 25, profit: +g.reduce((s, b) => s + flatProfit(b.odds, b.hit, 25), 0).toFixed(2) }; };
+  const tally = (list) => { const g = list.filter(b => b.hit != null && !b.void && _flatMl(b.odds)), cashed = list.filter(b => b.cash != null), paid = cashed.filter(b => b.cashProfit != null);
+    return { n: g.length, won: g.filter(b => b.hit).length, open: list.filter(b => b.hit == null && !b.void && b.cash == null).length, cashed: cashed.length, staked: (g.length + paid.length) * 25,
+      profit: +(g.reduce((s, b) => s + flatProfit(b.odds, b.hit, 25), 0) + paid.reduce((s, b) => s + b.cashProfit, 0)).toFixed(2) }; };
   const seen = new Set(), legs = { n: 0, won: 0, market: 0, ours: 0 };
   for (const b of bets || []) for (const l of b.legs) {
     const k = `${b.date}|${l.gameId}|${l.side}`, h = legHit(l);
@@ -239,18 +242,18 @@ function _pgUserBets(rows) {
   if (!bets.length && !ul.some(l => l.straight)) return '';
   const u = seasonUserBetsSummary(rows, bets, ul), T = u.tickets, St = u.straights, L = u.legs;
   const mark = (h) => (h == null ? '' : h ? ' <span class="pos">✓</span>' : ' <span class="neg">✗</span>');
-  const res = (b) => (b.void ? '<span class="pg-res">Void</span>' : b.hit == null ? '<span class="pg-res open">Open</span>' : b.hit ? '<span class="pg-res won">Won</span>' : '<span class="pg-res lost">Lost</span>');
+  const res = (b) => (b.cash != null ? '<span class="pg-res">Cashed</span>' : b.void ? '<span class="pg-res">Void</span>' : b.hit == null ? '<span class="pg-res open">Open</span>' : b.hit ? '<span class="pg-res won">Won</span>' : '<span class="pg-res lost">Lost</span>');
   const list = u.all.map(b => `<tr><td>${_pgDay(b.date)}</td><td>${b.kind === 'parlay' ? b.legs.map(l => `${l.team}${mark(l.hit)}`).join(' + ') : `${b.legs[0].team} to win`}</td>
     <td class="muted">${b.kind === 'parlay' ? `Parlay · ${b.legs.length} legs` : 'Straight'}</td><td class="num">${_pgOdds(b.odds)}</td><td class="muted">${b.book}</td><td>${res(b)}</td>
-    <td class="num">${b.hit == null || b.void ? '—' : _pgMoney(+flatProfit(b.odds, b.hit, 25).toFixed(2))}</td></tr>`).join('');
-  const tile = (t, label, n) => `<div class="score-tile"><div class="t">${label}</div><div class="v">${t.n ? _pgMoney(t.profit) : '—'}</div><div class="s">${t.n ? `${t.won} of ${t.n} won · $${t.staked} at $25 each` : 'none graded'}${t.open ? ` · ${t.open} open` : ''}</div></div>`;
+    <td class="num">${b.cashProfit != null ? _pgMoney(b.cashProfit) : b.cash != null ? `$${b.cash.toFixed(2)} back` : b.hit == null || b.void ? '—' : _pgMoney(+flatProfit(b.odds, b.hit, 25).toFixed(2))}</td></tr>`).join('');
+  const tile = (t, label, n) => `<div class="score-tile"><div class="t">${label}</div><div class="v">${t.n ? _pgMoney(t.profit) : '—'}</div><div class="s">${t.n ? `${t.won} of ${t.n} won · $${t.staked} at $25 each` : 'none graded'}${t.open ? ` · ${t.open} open` : ''}${t.cashed ? ` · ${t.cashed} cashed out` : ''}</div></div>`;
   return `<h3>Your bets <span class="res-tag">your own track</span></h3>
     <p class="muted">The bets you placed, kept out of the model's record: they mix your judgement with the site's picks, so they answer a different question — whether your picks beat the price. You didn't log stakes, so each is shown at $25 like the model's calls.</p>
     <div class="scorecard">${tile(T, 'Your parlays')}${tile(St, 'Your straight bets')}
       <div class="score-tile"><div class="t">Your legs against the price</div><div class="v">${L.n ? `${L.won} of ${L.n}` : '—'}</div><div class="s">${L.n ? `the market expected ${L.market}, our model ${L.ours}` : 'no graded legs yet'} · each leg once a night</div></div></div>
     <details class="pg-details"><summary>Every bet you logged (${u.all.length})</summary>
       <div style="overflow-x:auto"><table class="parlay-legs pg-bets"><tr><th>Night</th><th>Bet</th><th>Kind</th><th class="num">Odds</th><th>Price from</th><th>Result</th><th class="num">At $25</th></tr>${list}</table></div>
-      <p class="muted pg-small">Prices: FanDuel where you gave the price you took; DraftKings (the close, or our record that day) where you didn't. Straight bets come from the legs you said you also bet on their own.</p></details>`;
+      <p class="muted pg-small">Prices: FanDuel where you gave the price you took; DraftKings (the close, or our record that day) where you didn't. Straight bets come from the legs you said you also bet on their own. A cashed-out ticket counts as neither won nor lost, and its money counts only when you gave the stake.</p></details>`;
 }
 
 // Your choices: what you bet vs what the tickets recommended vs every recorded game, then the

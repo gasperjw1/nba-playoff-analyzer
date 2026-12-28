@@ -13,6 +13,7 @@
 // user may lower the line): parts list each player line as a minimum
 // (2+ threes is min 2), graded by hand from the box score, with no model
 // chance. Profit boosts are noted on the ticket; odds stay un-boosted.
+// outcome 'cashout': the user settled early for cashOut dollars; neither won nor lost, legs still graded.
 // from: 'night-1' marks a leg bet before the daily run: its chances come from night-ledger.js.
 // ============================================================
 const SEASON_USER_BETS = [
@@ -1332,12 +1333,12 @@ const SEASON_USER_BETS = [
     "side": "home",
     "market": "moneyline",
     "odds": -560,
-    "dkClose": null,
+    "dkClose": -397,
     "from": "night-1",
     "pOurs": 0.8677,
     "pMarket": 0.8035,
-    "hit": null,
-    "final": null
+    "hit": true,
+    "final": "WSH 104 – CLE 123"
    },
    {
     "gameId": "401910202",
@@ -1346,14 +1347,70 @@ const SEASON_USER_BETS = [
     "side": "home",
     "market": "moneyline",
     "odds": -245,
-    "dkClose": null,
+    "dkClose": -191,
     "from": "night-1",
     "pOurs": 0.7341,
     "pMarket": 0.6666,
-    "hit": null,
-    "final": null
+    "hit": true,
+    "final": "ATL 96 – SA 132"
    }
   ],
-  "result": null
+  "result": {
+   "outcome": "win",
+   "legsHit": 2,
+   "settledAt": "2026-12-28T08:01:36.615Z"
+  }
+ },
+ {
+  "id": "season-2026-12-27-002",
+  "date": "2026-12-27",
+  "loggedAt": "2026-12-28T08:04:52.000Z",
+  "type": "parlay",
+  "stake": null,
+  "americanOdds": 190,
+  "oddsSource": "FanDuel prices the user took (reported 2026-12-28); the parlay price is the two legs multiplied",
+  "note": "Cashed out for $47.18 after the Gobert leg hit, with Memphis ahead early; stake not given. Memphis lost, so the ticket would have lost. Gobert leg from the ball-knower session (it named 12+; the user took 10+)",
+  "legs": [
+   {
+    "gameId": "401910204",
+    "label": "Gobert 10+ rebounds",
+    "market": "knower",
+    "odds": -280,
+    "pOurs": null,
+    "pMarket": null,
+    "parts": [
+     {
+      "player": "3032976",
+      "name": "Rudy Gobert",
+      "team": "MIN",
+      "stat": "reb",
+      "min": 10,
+      "actual": 14,
+      "hit": true
+     }
+    ],
+    "hit": true,
+    "final": "MIN 104 – GS 105"
+   },
+   {
+    "gameId": "401910206",
+    "team": "MEM",
+    "opponent": "LAL",
+    "side": "away",
+    "market": "moneyline",
+    "odds": 114,
+    "dkClose": 105,
+    "pOurs": 0.5428,
+    "pMarket": 0.4553,
+    "hit": false,
+    "final": "MEM 98 – LAL 110"
+   }
+  ],
+  "result": {
+   "outcome": "cashout",
+   "cashOut": 47.18,
+   "legsHit": 1,
+   "settledAt": "2026-12-28T08:04:52.000Z"
+  }
  }
 ];

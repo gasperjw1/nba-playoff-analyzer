@@ -849,7 +849,8 @@ console.log('TEST 18: team priors + user bet log');
       return won === l.hit;
     });
     assert(legsOk, `${b.id}: every leg matches its ledger game, side, model P${b.result ? ' and result' : ' (open)'}`);
-    if (b.result) assert((b.result.outcome === 'win') === b.legs.every(l => l.hit) && b.result.legsHit === b.legs.filter(l => l.hit).length, `${b.id}: outcome follows its legs`);
+    const cashed = b.result && b.result.outcome === 'cashout';   // settled by the user before the legs finished: its outcome doesn't follow them
+    if (b.result) assert((cashed ? b.result.cashOut > 0 : (b.result.outcome === 'win') === b.legs.every(l => l.hit) && b.result.cashOut === undefined) && b.result.legsHit === b.legs.filter(l => l.hit).length, `${b.id}: outcome follows its legs${cashed ? ' (cashed out)' : ''}`);
     const d = b.legs.reduce((p, l) => p * dec(l.odds), 1);
     assert(Math.abs(dec(b.americanOdds) - d) / d < 0.01, `${b.id}: parlay odds are the product of the legs`);
   });
@@ -2157,6 +2158,14 @@ console.log('TEST 42: model upset calls (pitch4.js, spec pitch-4)');
   assert(u.tickets.n === 1 && u.tickets.won === 0 && u.tickets.open === 1 && u.tickets.profit === -25, 'tickets: the one with a lost leg is lost, the one with an open leg stays open');
   assert(u.straights.n === 1 && u.straights.won === 1 && u.straights.profit === 35, 'straights: only legs marked straight, +140 won = +$35');
   assert(u.legs.n === 2 && u.legs.won === 1 && Math.abs(u.legs.market - 0.7) < 1e-9 && Math.abs(u.legs.ours - 1.2) < 1e-9, 'legs: each graded leg once a night (Ha won once, Ac lost), against the market and our model');
+  // A cashed-out ticket is neither won nor lost, even with a losing leg; its money counts only with a stake.
+  const cash = (stake) => ({ date: '2026-11-29', americanOdds: 190, oddsSource: 'FanDuel', stake, result: { outcome: 'cashout', cashOut: 50, legsHit: 1 }, legs: [{ gameId: 'a', label: 'P 10+ rebounds', market: 'knower', hit: true, pOurs: null, pMarket: null }, { gameId: 'c', team: 'Ac', side: 'away', hit: false, pOurs: 0.65, pMarket: 0.3 }] });
+  const t0 = c.seasonUserBetsSummary(c.loadSeasonLedger(), c.SEASON_USER_BETS.concat(cash(null)), c.SEASON_USER_LEGS).tickets, t1 = c.seasonUserBetsSummary(c.loadSeasonLedger(), c.SEASON_USER_BETS.concat(cash(40)), c.SEASON_USER_LEGS).tickets;
+  assert(t0.n === 1 && t0.open === 1 && t0.cashed === 1 && t0.profit === -25 && t0.staked === 25, 'cash-out without a stake: counted apart, no money');
+  assert(t1.n === 1 && t1.won === 0 && t1.staked === 50 && t1.profit === -18.75, 'cash-out with a stake: $50 back on $40 is +$6.25 at $25');
+  const saved = c.SEASON_USER_BETS; c.SEASON_USER_BETS = saved.concat(cash(null));
+  assert(c.renderProfitTab().includes('>Cashed</span>') && c.renderProfitTab().includes('$50.00 back') && c.renderProfitTab().includes('1 cashed out'), 'Profit shows a cash-out as its own result');
+  c.SEASON_USER_BETS = saved;
   const pu = c.renderProfitTab();
   assert(pu.includes('Your bets') && pu.includes('your own track') && pu.includes('Ha <span class="pos">✓</span> + Hf') && pu.includes('DraftKings') && pu.includes('+$35.00') && !pu.includes('undefined'), 'Profit lists your bets on their own track');
 }
