@@ -1412,5 +1412,48 @@ const SEASON_USER_BETS = [
    "legsHit": 1,
    "settledAt": "2026-12-28T08:04:52.000Z"
   }
+ },
+ {
+  "id": "season-2026-12-28-001",
+  "date": "2026-12-28",
+  "loggedAt": "2026-12-29T22:54:32.629Z",
+  "type": "parlay",
+  "stake": null,
+  "americanOdds": -116,
+  "oddsSource": "FanDuel prices the user took (reported 2026-12-29, after the games)",
+  "note": "The night's pitch-5 parlay (-115 at DraftKings when saved). Time placed not given; chances are the daily run's",
+  "legs": [
+   {
+    "gameId": "401910208",
+    "team": "BOS",
+    "opponent": "CLE",
+    "side": "home",
+    "market": "moneyline",
+    "odds": -400,
+    "dkClose": -394,
+    "pOurs": 0.8282,
+    "pMarket": 0.7707,
+    "hit": true,
+    "final": "CLE 120 – BOS 134"
+   },
+   {
+    "gameId": "401910210",
+    "team": "DEN",
+    "opponent": "MIN",
+    "side": "home",
+    "market": "moneyline",
+    "odds": -205,
+    "dkClose": -250,
+    "pOurs": 0.5956,
+    "pMarket": 0.6568,
+    "hit": false,
+    "final": "MIN 113 – DEN 101"
+   }
+  ],
+  "result": {
+   "outcome": "loss",
+   "legsHit": 1,
+   "settledAt": "2026-12-29T22:54:32.629Z"
+  }
  }
 ];

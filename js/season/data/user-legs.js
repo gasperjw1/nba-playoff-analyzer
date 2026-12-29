@@ -75,5 +75,7 @@ const SEASON_USER_LEGS = [
  {"date":"2026-12-25","gameId":"401909098","team":"BOS","opponent":"MIA","side":"home","odds":-230,"book":"FanDuel","straight":false},
  {"date":"2026-12-27","gameId":"401910196","team":"CLE","opponent":"WSH","side":"home","odds":-560,"book":"FanDuel","straight":false},
  {"date":"2026-12-27","gameId":"401910202","team":"SA","opponent":"ATL","side":"home","odds":-245,"book":"FanDuel","straight":false},
- {"date":"2026-12-27","gameId":"401910206","team":"MEM","opponent":"LAL","side":"away","odds":114,"book":"FanDuel","straight":false}
+ {"date":"2026-12-27","gameId":"401910206","team":"MEM","opponent":"LAL","side":"away","odds":114,"book":"FanDuel","straight":false},
+ {"date":"2026-12-28","gameId":"401910208","team":"BOS","opponent":"CLE","side":"home","odds":-400,"book":"FanDuel","straight":false},
+ {"date":"2026-12-28","gameId":"401910210","team":"DEN","opponent":"MIN","side":"home","odds":-205,"book":"FanDuel","straight":false}
 ];
