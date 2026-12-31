@@ -1455,5 +1455,62 @@ const SEASON_USER_BETS = [
    "legsHit": 1,
    "settledAt": "2026-12-29T22:54:32.629Z"
   }
+ },
+ {
+  "id": "season-2026-12-29-001",
+  "date": "2026-12-29",
+  "loggedAt": "2026-12-31T03:17:44.155Z",
+  "type": "parlay",
+  "stake": null,
+  "americanOdds": 200,
+  "oddsSource": "FanDuel prices the user took, un-boosted from the boosted values shown (reported 2026-12-30)",
+  "boost": "30% profit boost (FanDuel); odds above are un-boosted",
+  "note": "User reported values OKC -452, DAL +121, POR -299; read as boosted (OKC and DAL sit above every DraftKings price recorded for them), originals worked out from the boost",
+  "legs": [
+   {
+    "gameId": "401910216",
+    "team": "OKC",
+    "opponent": "MIL",
+    "side": "home",
+    "market": "moneyline",
+    "odds": -670,
+    "dkClose": -593,
+    "pOurs": 0.8447,
+    "pMarket": 0.8304,
+    "hit": true,
+    "final": "MIL 104 – OKC 116"
+   },
+   {
+    "gameId": "401910214",
+    "team": "DAL",
+    "opponent": "MIA",
+    "side": "home",
+    "market": "moneyline",
+    "odds": 108,
+    "dkClose": 110,
+    "pOurs": 0.5606,
+    "pMarket": 0.4824,
+    "hit": true,
+    "final": "MIA 99 – DAL 115"
+   },
+   {
+    "gameId": "401910217",
+    "team": "POR",
+    "opponent": "BKN",
+    "side": "home",
+    "market": "moneyline",
+    "odds": -391,
+    "dkClose": -405,
+    "pOurs": 0.7224,
+    "pMarket": 0.7346,
+    "hit": true,
+    "final": "BKN 118 – POR 132"
+   }
+  ],
+  "result": {
+   "outcome": "win",
+   "legsHit": 3,
+   "settledAt": "2026-12-31T03:17:44.155Z"
+  }
  }
 ];
