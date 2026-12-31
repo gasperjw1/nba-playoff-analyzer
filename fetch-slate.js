@@ -343,7 +343,10 @@ async function nbaiSlate(ctx) {
   } catch (e) {
     console.warn('rankings unavailable (friend probabilities will be missing):', e.message);
   }
-  return ctx.adaptNbaiSlate(saved, rankings);
+  const slate = ctx.adaptNbaiSlate(saved, rankings);
+  const full = ctx.seasonFullTeamStats(slate, await seasonResults(slate.date));
+  if (full.fixed.length) console.log(`Feed team stats short of the full season for ${full.fixed.length} of ${Object.keys(slate.teams).length} teams; full-season totals used: ${full.fixed.map(f => `${f.team} ${f.feedGames} → ${f.games} games`).join(', ')}`);
+  return full.slate;
 }
 
 // Completed days and their box scores are cached (they never change);

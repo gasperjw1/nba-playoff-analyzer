@@ -1038,6 +1038,34 @@ console.log('TEST 22: opponent-adjusted line (tracked beside the picks engine)')
   assert(R.rows.every(r => typeof r.pOursAdj === 'number'), 'every replay row carries the adjusted variant');
 }
 
+// ── TEST 22b: feed team stats that miss part of the season ─────
+console.log('TEST 22b: feed team stats short of the season use the real totals');
+{
+  const c = loadCtx(false);
+  const slate = { ...makeSlate(c), date: '2026-12-31' };
+  const T = slate.teams;
+  T.AAA.current = { ppg: 130, papg: 100, games: 1 }; T.BBB.current = { ppg: 111, papg: 109, games: 3 };
+  const results = [
+    { date: '2026-10-25', home: 'AAA', away: 'BBB', homeScore: 100, awayScore: 110 },
+    { date: '2026-11-25', home: 'BBB', away: 'AAA', homeScore: 120, awayScore: 104 },
+    { date: '2026-12-25', home: 'AAA', away: 'BBB', homeScore: 130, awayScore: 100 },
+    { date: '2026-12-30', home: 'AAA', away: 'ZZZ', homeScore: null, awayScore: null },
+    { date: '2026-12-31', home: 'AAA', away: 'ZZZ', homeScore: 200, awayScore: 0 },
+  ];
+  const r = c.seasonFullTeamStats(slate, results), A = r.slate.teams.AAA.current;
+  assert(A.games === 3, 'short team gets its real game count (unfinished and same-day games left out)');
+  near(A.ppg, 334 / 3, 1e-9, 'points for over the whole season, home and away');
+  near(A.papg, 110, 1e-9, 'points against over the whole season');
+  assert(r.slate.teams.BBB === T.BBB, 'a team the feed has in full keeps the feed stats');
+  assert(r.fixed.length === 1 && r.fixed[0].team === 'AAA' && r.fixed[0].feedGames === 1 && r.fixed[0].games === 3, 'the correction is reported');
+  assert(T.AAA.current.ppg === 130 && r.slate.teams.AAA.players === T.AAA.players, 'input not mutated, players untouched');
+  assert(c.seasonFullTeamStats(slate, []).slate === slate, 'no results → slate unchanged');
+  const none = c.seasonFullTeamStats({ ...slate, teams: { ...T, AAA: { ...T.AAA, current: { ppg: null, papg: null, games: 0 } } } }, results);
+  assert(none.slate.teams.AAA.current.games === 3 && none.slate.teams.AAA.current.ppg != null, 'a feed that starts over at 0 games is filled in too');
+  const src = fs.readFileSync(path.join(__dirname, 'fetch-slate.js'), 'utf8');
+  assert(/async function nbaiSlate[\s\S]*?seasonFullTeamStats\(slate, await seasonResults\(slate\.date\)\)[\s\S]*?return full\.slate/.test(src), 'the daily loader applies it to the NB.AI feed');
+}
+
 console.log('TEST 23: frozen trust rules (edge, driver, closing-line value)');
 {
   const c = loadCtx(true, true);

@@ -150,6 +150,32 @@ function adaptNbaiSlate(saved, rankings) {
   };
 }
 
+// The feed's team stats should cover the whole season, but on some days they
+// have covered only the latest stretch (Dec 1, 5 and 31, 2026: 11–14 games of
+// 31–36 on the 31st). Any team the feed has fewer games for than it has played
+// gets its points for and against from the real results instead. Player stats
+// were right on those days and are left alone.
+// results: [{ date, home, away, homeScore, awayScore }], this season's finals.
+// Returns { slate, fixed: [{ team, feedGames, games }] }; input not mutated.
+function seasonFullTeamStats(slate, results) {
+  const sum = {};
+  for (const g of results || []) {
+    if (!g || g.homeScore == null || g.awayScore == null || !(g.date < slate.date)) continue;
+    for (const [t, f, a] of [[g.home, g.homeScore, g.awayScore], [g.away, g.awayScore, g.homeScore]]) {
+      const s = sum[t] || (sum[t] = { n: 0, f: 0, a: 0 });
+      s.n++; s.f += f; s.a += a;
+    }
+  }
+  const fixed = [], teams = {};
+  for (const [abbr, t] of Object.entries(slate.teams)) {
+    const s = sum[abbr], had = (t.current && t.current.games) || 0;
+    if (!s || had >= s.n) { teams[abbr] = t; continue; }
+    teams[abbr] = { ...t, current: { ...t.current, ppg: s.f / s.n, papg: s.a / s.n, games: s.n } };
+    fixed.push({ team: abbr, feedGames: had, games: s.n });
+  }
+  return { slate: fixed.length ? { ...slate, teams } : slate, fixed };
+}
+
 // League averages from the feed when it covers enough teams, else fallback.
 function deriveLeagueAverages(teams) {
   const list = Object.values(teams || {});
