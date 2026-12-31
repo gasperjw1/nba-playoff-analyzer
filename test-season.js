@@ -1179,6 +1179,27 @@ console.log('TEST 25: official injury report over a slate (fetch-slate.js --inju
   assert(r.slate.teams.MIL === slate.teams.MIL, 'a team not playing tonight is untouched');
   assert(r.changes.length === 3 && r.unmatched.length === 1 && r.unmatched[0].player === 'Tomlin, Nae\'Qwan', 'changes and unmatched names reported');
   assert(r.slate.injuryReport.name === 'Injury-Report_2026-11-06_07_00PM.pdf' && r.slate.injuryReport.changes === 3 && slate.teams.CLE.players[0].status === 'Questionable', 'stamped on a copy; input slate unchanged');
+  // Trades: Dec 30 2026, Davis (WSH → GS) and Green (GS → WSH) still listed under their old teams.
+  const nwt = (p) => ({ ...p, injury: 'Not With Team' });
+  const deal = { date: '2026-12-30', games: [{ home: 'TOR', away: 'WSH' }, { home: 'GS', away: 'HOU' }], teams: {
+    WSH: { players: [nwt(pl('1', 'Draymond Green', 'Out', 0)), pl('2', 'Moses Moody', 'Available', 1), pl('3', 'Kyshawn George', 'Questionable', 0.5), pl('4', 'Trae Young', 'Out', 0)] },
+    GS: { players: [nwt(pl('5', 'Anthony Davis', 'Out', 0)), pl('6', 'Stephen Curry', 'Questionable', 0.5)] },
+    TOR: { players: [pl('7', 'RJ Barrett', 'Available', 1), pl('8', 'Jakob Poeltl', 'Out', 0)] }, HOU: { players: [pl('9', 'Amen Thompson', 'Available', 1)] } } };
+  const d = (team, player, status, reason) => ({ gameDate: '12/30/2026', team, player, status, reason });
+  const lists = [d('Washington Wizards', 'Davis, Anthony', 'Out', 'Not With Team'), d('Washington Wizards', 'George, Kyshawn', 'Questionable', 'Injury/Illness - Groin'),
+    d('Golden State Warriors', 'Green, Draymond', 'Out', 'Not With Team'), d('Golden State Warriors', 'Moody, Moses', 'Out', 'Trade Pending'), d('Golden State Warriors', 'Curry, Stephen', 'Out', 'Injury/Illness - Knee'),
+    d('Houston Rockets', 'Poeltl, Jakob', 'Out', 'Injury/Illness - Back'), d('Toronto Raptors', 'Barnes, Scottie', 'Out', 'Injury/Illness - Knee')];
+  const overlay = (entries) => { const x = c.seasonApplyInjuryReport(deal, { name: 'r', at: 0, entries }); return { av: (n) => Object.values(x.slate.teams).flatMap(t => t.players).find(p => p.name === n), x }; };
+  const t1 = overlay(lists);
+  assert(t1.av('Anthony Davis').availability === 0 && t1.av('Draymond Green').availability === 0, 'traded player listed under his old team is not made Available by his new team omitting him');
+  assert(t1.av('Moses Moody').availability === 0 && t1.av('Moses Moody').status === 'Out' && t1.av('Moses Moody').injury === 'Trade Pending', 'feed Available but the old team lists him as Trade Pending → Out');
+  assert(t1.av('Trae Young').availability === 1 && t1.av('Kyshawn George').availability === 0.5 && t1.av('Stephen Curry').availability === 0, 'the rest of both teams follow their own listings as before');
+  assert(t1.av('Jakob Poeltl').availability === 0 && t1.av('RJ Barrett') === deal.teams.TOR.players[0], 'listed by another team for an injury → the feed status stands');
+  assert(t1.x.changes.map(q => q.name).sort().join() === 'Moses Moody,Stephen Curry,Trae Young', 'only real changes are reported');
+  const t2 = overlay(lists.filter(q => q.team !== 'Golden State Warriors'));
+  assert(t2.av('Draymond Green').availability === 0 && t2.av('Trae Young').availability === 1, 'old team not on the report: a feed "Not With Team" mark still stands');
+  const t3 = overlay(lists.filter(q => q.team !== 'Washington Wizards'));
+  assert(t3.av('Moses Moody').availability === 0 && t3.av('Kyshawn George').availability === 0.5 && t3.av('Trae Young').availability === 0, 'new team not filed yet: only the traded player changes');
 }
 
 console.log('TEST 26: props ledger (record, merge, settle, calibration)');
