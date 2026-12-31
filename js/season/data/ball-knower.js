@@ -1584,7 +1584,7 @@ const BALL_KNOWER_COLUMNS = [
         ],
         passes: [{ call: 'Coward threes', why: 'Attempts 7, 8, 8.', result: 'not pulled' }, { call: 'Spencer threes', why: 'Attempts 8, 8, 7.', result: 'not pulled' }, { call: 'Kessler rebounds', why: '20, 4, 15.', result: 'not pulled' }] },
     ],
-    notes: [{ at: 'Sun 12-27, 15:00 ET', text: 'Pulled the player lines after all. Gobert is 11.5, not the 12.5 the column assumed, so 14, 18, 13 clears the rebound rule; added as m7 and the straight. The other near-misses stay passes: McCain and Bane are both at 3.5 (a 4+ bet, not the rule), Markkanen fails on attempts, Towns is 2.5 above 12.5 at a 10.5 spread.' }],
+    notes: [{ at: 'Sun 12-27, 15:00 ET', text: 'Pulled the player lines after all. Gobert is 11.5, not the 12.5 the column assumed, so 14, 18, 13 clears the rebound rule; added as m7 and the straight. The other near-misses stay passes: McCain and Bane are both at 3.5 (a 4+ bet, not the rule), Markkanen fails on attempts, Towns is 2.5 above 12.5 at a 10.5 spread.' }, { at: 'Thu 12-31, 11:40 ET', text: 'Correction: the Lakers grading says Doncic was back on the 27th. He was not; he sat the 25th and the 27th and returned on the 29th (40 points at Houston). The lean and its grade stand, the reason given for the margin does not.' }],
     bets: ['m7'],
     betsWhy: 'No straight bets tonight: no player call clears a rule at a bettable spread, and sides are leans, never bets. Six schedule leans, graded against the close.',
     userBets: [{ bet: 'FanDuel parlay: Cavaliers ML (-560) + Spurs ML (-245), -152 (the pitch-5 night-before parlay)', taken: 'about 3:30 AM ET on the night-before numbers; Wembanyama and Fox ruled out and both lines moved two points toward the dog afterwards', result: 'won: Cavaliers by 19, Spurs by 36 without Wembanyama' }],
@@ -1631,5 +1631,67 @@ const BALL_KNOWER_COLUMNS = [
       'Gobert 20 and the Suns by 3: the night is the week in one line. The rebound rule with the line pulled first is 2-0 at plus money; the rested-favourite lean at 9.5 or more is now 0-4 over two nights and the queued change (no schedule lean at 9.5 or more) has its evidence before the review. Rested against second night overall: 6-5 live.',
       'No live column on the 29th (nine games) or the 30th: the first a missed day, the second a late question about a game in progress. Both are gaps, not backfills, unless written blind later.',
     ],
+  },
+  {
+    date: '2026-12-31', kind: 'live', title: 'New Year\'s Eve column: nine games', written: 'Thu 12-31, 11:40 ET',
+    pricesAt: 'DraftKings sides at 11:15 ET (ESPN odds feed; opening moneylines from the daily session\'s morning ledger, no opening spreads); player lines FanDuel and DraftKings at 11:25 ET (The Odds API); 11 AM injury reports',
+    intro: 'Live column, written before the 1 PM tip with every player line pulled first. Rules 1-7; the queued changes (rebound bar to 9, last-game check, price cap, no threes spread bar, no schedule lean at 9.5 or more) stay queued. Only three teams played last night: New Orleans, New York and Phoenix. The Knicks and Suns play each other, so the one schedule read on the slate is the rested Lakers at New Orleans, and the moneyline has moved against it since the open (-610 to -537), which is a pass by rule. No other side has a read. Three player calls clear a rule, all of them straights.',
+    read: [
+      'Spurs at Hornets (SA -9.5; 205.5). Both played Tuesday. Wembanyama back with 25 and 9 on Tuesday; Charlotte without White, Knueppel and Williams. Reid 3-7, 4-7 attempts in two games back; Miller 4, 10, 7; Castle 6, 9, 3. Nothing clears.',
+      'Bucks at Hawks (ATL -10.5; 229.5). Both played Tuesday. Alexander-Walker 1-8, 1-9, 6-15 clears the attempts rule but the book has him at 3.5 (+119), a 4+ bet, and the spread is 10.5: pass twice. Daniels 14, 8, 15 rebounds against 8.5 at -126 is 3.8 above with the last game above it and is barred by the 10.5 spread; logged for the review. Ware 19, 11, 10 against 10.5 is 2.8 above.',
+      'Clippers at Cavaliers (CLE -11.5; 229.5). Cleveland rested since Sunday, the Clippers since Tuesday: no schedule read. Garland out, Beal out. Harden 8, 8, 8 attempts with makes 5, 2, 3 clears the attempts rule at 2.5 (-115 FanDuel) and is barred by the 11.5 spread; logged. Mitchell 6, 12, 10; Allen 11, 10, 6 rebounds.',
+      'Magic at Pacers (IND -2.5; 217.5). Both played Tuesday. Zubac 14, 11, 11 rebounds against 10.5 is 1.5 above. Bane 9, 8, 6 attempts fails on the 6 and is at 3.5 anyway; da Silva 8, 7, 10. Pass.',
+      'Nuggets at Wolves (DEN -2.5; 230.5). Both rested since Monday, when Minnesota beat Denver by 12. Gobert 13, 14, 20 rebounds: 4.2 above DraftKings\' 11.5 (-138) and 3.2 above FanDuel\'s 12.5 (+108), last game above both, spread 2.5. Clears the rule at either number; written at DraftKings\' 11.5 as the rule\'s line, with FanDuel\'s 13+ at +108 the better price for the same run. Murray 14, 9, 5 attempts fails; Ball 8, 6, 8 fails; Jokic 14, 7, 7 rebounds against 10.5.',
+      'Nets at Kings (BKN -4.5; 224.5). Both played Tuesday; Sacramento without Murray, Black, Simmons and Vincent after losing by 43. No read. Brown Jr. 10, 5, 8 attempts; Randle 8, 3, 5; Sabonis 7, 12, 11 rebounds against 11.5. Pass.',
+      'Lakers at Pelicans (LAL -10.5; 226.5). Lakers rested since Tuesday, Pelicans on the second night after losing by 18 in Detroit, and Doncic back (40 on Tuesday after missing Christmas and Saturday). Rested against second night is the read, but the Lakers\' moneyline has come in from -610 at the open to -537, about a point against it: pass by rule. It is also the 10.5 spot the queued change would remove. Kessler 15, 11, 14 rebounds against 11.5 is 1.8 above; Reaves 5, 8, 3 attempts; Grimes 8, 10, 7.',
+      'Heat at Thunder (OKC -2.5; 226.5). Both played Tuesday. Holmgren, Williams, Wallace and Mitchell out; Gilgeous-Alexander and Hartenstein back. McCain 5-9, 5-9, 3-8 as a starter: eight or more attempts each night, makes 5, 5, 3, flat then a dip rather than a fall. Clears the attempts rule at 2.5, -139 at DraftKings, spread 2.5. Giannis 7, 10, 9 rebounds against 11.5; Thompson 4, 6, 8 attempts.',
+      'Knicks at Suns (NY -2.5; 213.5). Both on the second night, no read. Booker 4-10, 5-10, 5-9 as a starter: nine or more attempts each night, makes rising. Clears the attempts rule at 2.5, +116 at DraftKings, spread 2.5. Towns 11, 13, 13 rebounds against 12.5 is 0.3 below; Bridges 5, 13, 6 attempts; Brunson 5, 5, 7.',
+    ],
+    games: [
+      { matchup: 'Spurs at Hornets', tip: '1:00 ET', line: 'SA -9.5, total 205.5', close: '', score: '',
+        calls: [
+        ],
+        passes: [{ call: 'Side', why: 'Both played Tuesday; no read.', result: '' }, { call: 'Miller threes', why: 'Attempts 4, 10, 7.', result: '' }, { call: 'Wembanyama rebounds', why: '9, 13 in two games back against 11.5.', result: '' }] },
+      { matchup: 'Bucks at Hawks', tip: '3:00 ET', line: 'ATL -10.5, total 229.5', close: '', score: '',
+        calls: [
+        ],
+        passes: [{ call: 'Side', why: 'Both played Tuesday; no read.', result: '' }, { call: 'Alexander-Walker threes', why: 'Attempts 8, 9, 15 clear; the book\'s line is 3.5 and the spread 10.5.', result: '' }, { call: 'Daniels rebounds', why: '14, 8, 15 against 8.5 clears the average and the last game; barred by the 10.5 spread. Logged for the review.', result: '' }, { call: 'Ware rebounds', why: '19, 11, 10 is 2.8 above 10.5.', result: '' }] },
+      { matchup: 'Clippers at Cavaliers', tip: '3:00 ET', line: 'CLE -11.5, total 229.5', close: '', score: '',
+        calls: [
+        ],
+        passes: [{ call: 'Side', why: 'Neither team on a back-to-back; no read.', result: '' }, { call: 'Harden threes', why: 'Attempts 8, 8, 8 and makes 5, 2, 3 clear the attempts rule at 2.5; barred by the 11.5 spread. Logged for the review.', result: '' }, { call: 'Mitchell threes', why: 'Attempts 6, 12, 10.', result: '' }] },
+      { matchup: 'Magic at Pacers', tip: '3:00 ET', line: 'IND -2.5, total 217.5', close: '', score: '',
+        calls: [
+        ],
+        passes: [{ call: 'Side', why: 'Both played Tuesday; no read.', result: '' }, { call: 'Zubac rebounds', why: '14, 11, 11 is 1.5 above 10.5.', result: '' }, { call: 'Bane threes', why: 'Attempts 9, 8, 6, and the line is 3.5.', result: '' }] },
+      { matchup: 'Nuggets at Wolves', tip: '4:00 ET', line: 'DEN -2.5, total 230.5', close: '', score: '',
+        calls: [
+          { id: 'q1', type: 'player', call: 'Gobert 12+ rebounds (DraftKings line 11.5, -138; FanDuel 12.5, +108 for 13+)', conf: 'like', why: '13, 14, 20 his last three: 4.2 above 11.5, 3.2 above 12.5, last game above both, spread 2.5. Clears the rule at either book; FanDuel\'s 13+ at +108 is the better price on the same run.', result: '', outcome: 'pending' },
+        ],
+        passes: [{ call: 'Side', why: 'Both rested; no read.', result: '' }, { call: 'Murray threes', why: 'Attempts 14, 9, 5.', result: '' }, { call: 'Jokic rebounds', why: '14, 7, 7 against 10.5.', result: '' }] },
+      { matchup: 'Nets at Kings', tip: '6:00 ET', line: 'BKN -4.5, total 224.5', close: '', score: '',
+        calls: [
+        ],
+        passes: [{ call: 'Side', why: 'Both played Tuesday; no read.', result: '' }, { call: 'Brown Jr. threes', why: 'Attempts 10, 5, 8.', result: '' }, { call: 'Sabonis rebounds', why: '7, 12, 11 against 11.5.', result: '' }] },
+      { matchup: 'Lakers at Pelicans', tip: '8:00 ET', line: 'LAL -10.5 (moneyline -537, opened -610), total 226.5', close: '', score: '',
+        calls: [
+        ],
+        passes: [{ call: 'Side', why: 'Rested Lakers against New Orleans\' second night is the read; the moneyline moved from -610 to -537 against it since the open. Pass by rule, and the queued 9.5 bar would pass it too.', result: '' }, { call: 'Kessler rebounds', why: '15, 11, 14 is 1.8 above 11.5.', result: '' }, { call: 'Reaves threes', why: 'Attempts 5, 8, 3.', result: '' }] },
+      { matchup: 'Heat at Thunder', tip: '8:00 ET', line: 'OKC -2.5, total 226.5', close: '', score: '',
+        calls: [
+          { id: 'q2', type: 'player', call: 'McCain 3+ made threes (book line 2.5; DraftKings -139, FanDuel -140)', conf: 'like', why: '5-9, 5-9, 3-8 as a starter: eight or more attempts each night; makes 5, 5, 3 is flat then a dip, not a fall. Clears the attempts rule at 2.5 with the spread at 2.5. The price sits one tick inside the queued -140 cap.', result: '', outcome: 'pending' },
+        ],
+        passes: [{ call: 'Side', why: 'Both played Tuesday; no read.', result: '' }, { call: 'Giannis rebounds', why: '7, 10, 9 against 11.5.', result: '' }, { call: 'Thompson threes', why: 'Attempts 4, 6, 8.', result: '' }] },
+      { matchup: 'Knicks at Suns', tip: '9:00 ET', line: 'NY -2.5, total 213.5', close: '', score: '',
+        calls: [
+          { id: 'q3', type: 'player', call: 'Booker 3+ made threes (book line 2.5; DraftKings +116, FanDuel +102)', conf: 'like', why: '4-10, 5-10, 5-9 as a starter: nine or more attempts each night, makes rising, plus money, spread 2.5. Clears the attempts rule.', result: '', outcome: 'pending' },
+        ],
+        passes: [{ call: 'Side', why: 'Both on the second night; no read.', result: '' }, { call: 'Towns rebounds', why: '11, 13, 13 is 0.3 below 12.5.', result: '' }, { call: 'Bridges threes', why: 'Attempts 5, 13, 6.', result: '' }, { call: 'Anunoby threes', why: 'Attempts 5, 5, 8.', result: '' }] },
+    ],
+    notes: [],
+    bets: ['q3', 'q1', 'q2'],
+    betsWhy: 'Three straights, plus money first: Booker +116, Gobert at DraftKings\' 11.5 (-138) or FanDuel\'s 13+ (+108), McCain -139. No side has a read that survives the rules tonight.',
+    userBets: [],
+    review: [],
   },
 ];
