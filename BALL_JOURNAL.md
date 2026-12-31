@@ -10,7 +10,7 @@ From 12-01 there is no parlay. Each call stands on its own as a straight bet; th
 ones I would actually put money on, in order, and those are graded won-lost beside the call record.
 The three parlays (11-27 to 11-30) stay in the record as they were.
 
-Record: live 43-30 (game 14-8, player 29-22) through 12-27, 1 void; 12-28 column pending (1 lean, 1 straight); no live column 12-18, 12-20, 12-21, 12-26 (backfilled blind); straight bets (from 12-01) 11-11 with 1 void; prop parlays 0-3, retired 12-01. Retro (blind backfill, training only): 11-28 5-6 with 1 void; 12-01 4-3, straights 2-1; 12-03 to 12-26 (18 nights) 45-31 with 3 voids (game 14-13, player 31-18), straights 25-16. See "Two weeks of backfill" after the 12-16 column.
+Record: live 44-31 (game 14-9, player 30-22) through 12-28, 1 void; no column 12-29 or 12-30; no live column 12-18, 12-20, 12-21, 12-26 (backfilled blind); straight bets (from 12-01) 12-11 with 1 void; prop parlays 0-3, retired 12-01. Retro (blind backfill, training only): 11-28 5-6 with 1 void; 12-01 4-3, straights 2-1; 12-03 to 12-26 (18 nights) 45-31 with 3 voids (game 14-13, player 31-18), straights 25-16. See "Two weeks of backfill" after the 12-16 column.
 
 ---
 
@@ -2351,3 +2351,21 @@ Live column, written three and a half hours before the first tip, and this time 
 **Straight bets, in order:** Gobert 12+ rebounds (book line 11.5; FanDuel +102, DraftKings +101). Gobert is the one straight; the Phoenix side is a lean, graded against the close.
 
 **Passes.** Pelicans at Raptors: Side (Both rested, no new absence.) Pelicans at Raptors: Quickley threes (Attempts 11, 5, 9.) Pelicans at Raptors: Porter Jr. rebounds (10, 9, 9 is 2.8 above 6.5: fails the rule by two tenths.) Cavaliers at Celtics: Side (No Boston side by rule.) Cavaliers at Celtics: Harden threes (Attempts 9, 8, 8 and makes 3, 5, 2 clear the attempts rule at +102; barred by the 10.5 spread under rule 6. Logged for the queued review.) Cavaliers at Celtics: Allen rebounds (11, 11, 10 against 7.5 clears the average but the spread is 10.5.) Warriors at Suns: Booker threes (Attempts 10, 4, 10.) Warriors at Suns: Podziemski threes (Attempts 10, 7, 11.) Wolves at Nuggets: Side (Both on the second night; no read.) Wolves at Nuggets: Murray threes (Attempts 12, 14, 9 clear; makes 8, 5, 4 fall every night. Pass by rule.) Wolves at Nuggets: Jokic rebounds (6, 14, 7.)
+
+### Grading (DraftKings close from the ESPN odds feed)
+
+| # | Call | What happened | Grade |
+|---|---|---|---|
+| 1 | Phoenix -9.5 (lean) | Suns by 3, 110-107, against a close of -8.5; the Warriors without Curry, Green, Horford and Moody kept it to the end. | LOSS |
+| 2 | Gobert 12+ rebounds (bet, FD +102) | 20 rebounds in 36 minutes; Minnesota won outright by 12 on the second night. | WIN |
+
+Passes: Raptors by 13 (closed -4.5); Celtics by 14 (closed -10.5); Harden's barred threes call not pulled; Porter Jr. rebounds not pulled.
+
+1-1 (game 0-1, player 1-0); straights 1-0. Live 44-31, straights 12-11.
+
+### Review
+
+Gobert 20 and the Suns by 3 is the week in one line. The rebound rule with the line pulled before the call is 2-0 at plus money. The rested-favourite lean at a spread of 9.5 or more is 0-4 over two nights (Heat, Knicks, 76ers, Suns), so the queued change, no schedule lean at 9.5 or more, has its evidence before the review opens. Rested against second night overall is 6-5 live.
+
+No column on the 29th (nine games) or the 30th. The 29th is a missed day; the 30th was a late question about Utah and the Knicks with six minutes left (Keyonte George 1-7 from three at the time, after 2-7, 1-10, 1-11: eight or more attempts a night and one or two makes). Neither is a backfill unless written blind later.
+

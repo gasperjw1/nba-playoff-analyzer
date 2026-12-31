@@ -1604,22 +1604,22 @@ const BALL_KNOWER_COLUMNS = [
       'Wolves at Nuggets (DEN -5.5, unchanged; 230.5). Both on the second night, so no schedule read; Kuminga out for Minnesota, Hachimura day-to-day. Gobert 18, 13, 14 rebounds against 11.5: 3.5 above, last game above, spread 5.5, and the price is +102 at FanDuel and +101 at DraftKings. Clears the rule, same shape as last night\'s 14. Murray 12, 14, 9 attempts clears, makes 8, 5, 4 fall each night: pass by rule. Jokic 6, 14, 7 rebounds.',
     ],
     games: [
-      { matchup: 'Pelicans at Raptors', tip: '7:30 ET', line: 'TOR -4.5 (opened -5.5), total 222.5', close: '', score: '',
+      { matchup: 'Pelicans at Raptors', tip: '7:30 ET', line: 'TOR -4.5 (opened -5.5), total 222.5', close: 'TOR -4.5', score: 'TOR 108-95',
         calls: [
         ],
         passes: [{ call: 'Side', why: 'Both rested, no new absence.', result: '' }, { call: 'Quickley threes', why: 'Attempts 11, 5, 9.', result: '' }, { call: 'Porter Jr. rebounds', why: '10, 9, 9 is 2.8 above 6.5: fails the rule by two tenths.', result: '' }] },
-      { matchup: 'Cavaliers at Celtics', tip: '8:00 ET', line: 'BOS -10.5 (unchanged), total 221.5', close: '', score: '',
+      { matchup: 'Cavaliers at Celtics', tip: '8:00 ET', line: 'BOS -10.5 (unchanged), total 221.5', close: 'BOS -10.5', score: 'BOS 134-120',
         calls: [
         ],
         passes: [{ call: 'Side', why: 'No Boston side by rule.', result: '' }, { call: 'Harden threes', why: 'Attempts 9, 8, 8 and makes 3, 5, 2 clear the attempts rule at +102; barred by the 10.5 spread under rule 6. Logged for the queued review.', result: '' }, { call: 'Allen rebounds', why: '11, 11, 10 against 7.5 clears the average but the spread is 10.5.', result: '' }] },
-      { matchup: 'Warriors at Suns', tip: '9:00 ET', line: 'PHX -9.5 (opened -8.5), total 219.5', close: '', score: '',
+      { matchup: 'Warriors at Suns', tip: '9:00 ET', line: 'PHX -9.5 (opened -8.5), total 219.5', close: 'PHX -8.5', score: 'PHX 110-107',
         calls: [
-          { id: 'p1', type: 'game', call: 'Phoenix -9.5 (lean; DraftKings -372 on the moneyline)', conf: 'lean', why: 'Rested against the Warriors\' second night, with Curry, Green, Horford and Moody out; one point with the read. At the spread last night\'s review queued for removal; in as the rule stands.', result: '', outcome: 'pending' },
+          { id: 'p1', type: 'game', call: 'Phoenix -9.5 (lean; DraftKings -372 on the moneyline)', conf: 'lean', why: 'Rested against the Warriors\' second night, with Curry, Green, Horford and Moody out; one point with the read. At the spread last night\'s review queued for removal; in as the rule stands.', result: 'Suns by 3 against a close of -8.5; the short-handed Warriors kept it to the end. Second night running a rested double-digit favourite missed the number.', outcome: 'loss' },
         ],
         passes: [{ call: 'Booker threes', why: 'Attempts 10, 4, 10.', result: '' }, { call: 'Podziemski threes', why: 'Attempts 10, 7, 11.', result: '' }] },
-      { matchup: 'Wolves at Nuggets', tip: '10:30 ET', line: 'DEN -5.5 (unchanged), total 230.5', close: '', score: '',
+      { matchup: 'Wolves at Nuggets', tip: '10:30 ET', line: 'DEN -5.5 (unchanged), total 230.5', close: 'DEN -6.5', score: 'MIN 113-101',
         calls: [
-          { id: 'p2', type: 'player', call: 'Gobert 12+ rebounds (book line 11.5; FanDuel +102, DraftKings +101)', conf: 'like', why: '18, 13, 14 his last three, 3.5 above the line, last game above it, spread 5.5, plus money. Clears the rebound rule; line pulled before the call this time.', result: '', outcome: 'pending' },
+          { id: 'p2', type: 'player', call: 'Gobert 12+ rebounds (book line 11.5; FanDuel +102, DraftKings +101)', conf: 'like', why: '18, 13, 14 his last three, 3.5 above the line, last game above it, spread 5.5, plus money. Clears the rebound rule; line pulled before the call this time.', result: '20 rebounds in 36 minutes; Wolves won outright by 12 on the second night.', outcome: 'win' },
         ],
         passes: [{ call: 'Side', why: 'Both on the second night; no read.', result: '' }, { call: 'Murray threes', why: 'Attempts 12, 14, 9 clear; makes 8, 5, 4 fall every night. Pass by rule.', result: '' }, { call: 'Jokic rebounds', why: '6, 14, 7.', result: '' }] },
     ],
@@ -1627,6 +1627,9 @@ const BALL_KNOWER_COLUMNS = [
     bets: ['p2'],
     betsWhy: 'Gobert is the one straight; the Phoenix side is a lean, graded against the close.',
     userBets: [],
-    review: [],
+    review: [
+      'Gobert 20 and the Suns by 3: the night is the week in one line. The rebound rule with the line pulled first is 2-0 at plus money; the rested-favourite lean at 9.5 or more is now 0-4 over two nights and the queued change (no schedule lean at 9.5 or more) has its evidence before the review. Rested against second night overall: 6-5 live.',
+      'No live column on the 29th (nine games) or the 30th: the first a missed day, the second a late question about a game in progress. Both are gaps, not backfills, unless written blind later.',
+    ],
   },
 ];
