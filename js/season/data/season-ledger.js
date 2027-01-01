@@ -30489,7 +30489,24 @@ const SEASON_LEDGER = [
   "source": "nb.ai",
   "engine": "2026-11-07.rotcap",
   "recordedAt": "2026-12-31T16:13:49.364Z",
-  "result": null
+  "result": {
+   "homeScore": 93,
+   "awayScore": 115,
+   "settledAt": "2027-01-01T17:27:59.522Z"
+  },
+  "close": {
+   "mlHome": 286,
+   "mlAway": -358,
+   "spreadHome": 8.5,
+   "total": 204.5,
+   "book": "DraftKings",
+   "open": {
+    "mlHome": 290,
+    "mlAway": -364,
+    "spreadHome": 9.5,
+    "total": 209.5
+   }
+  }
  },
  {
   "id": "401910227",
@@ -30601,7 +30618,24 @@ const SEASON_LEDGER = [
   "source": "nb.ai",
   "engine": "2026-11-07.rotcap",
   "recordedAt": "2026-12-31T16:13:49.367Z",
-  "result": null
+  "result": {
+   "homeScore": 128,
+   "awayScore": 111,
+   "settledAt": "2027-01-01T17:27:59.522Z"
+  },
+  "close": {
+   "mlHome": -517,
+   "mlAway": 393,
+   "spreadHome": -11.5,
+   "total": 228.5,
+   "book": "DraftKings",
+   "open": {
+    "mlHome": -426,
+    "mlAway": 333,
+    "spreadHome": -9.5,
+    "total": 228.5
+   }
+  }
  },
  {
   "id": "401910228",
@@ -30713,7 +30747,24 @@ const SEASON_LEDGER = [
   "source": "nb.ai",
   "engine": "2026-11-07.rotcap",
   "recordedAt": "2026-12-31T16:13:49.369Z",
-  "result": null
+  "result": {
+   "homeScore": 135,
+   "awayScore": 123,
+   "settledAt": "2027-01-01T17:27:59.522Z"
+  },
+  "close": {
+   "mlHome": -465,
+   "mlAway": 359,
+   "spreadHome": -10.5,
+   "total": 230.5,
+   "book": "DraftKings",
+   "open": {
+    "mlHome": -539,
+    "mlAway": 407,
+    "spreadHome": -11.5,
+    "total": 229.5
+   }
+  }
  },
  {
   "id": "401910229",
@@ -30825,7 +30876,24 @@ const SEASON_LEDGER = [
   "source": "nb.ai",
   "engine": "2026-11-07.rotcap",
   "recordedAt": "2026-12-31T16:13:49.371Z",
-  "result": null
+  "result": {
+   "homeScore": 110,
+   "awayScore": 135,
+   "settledAt": "2027-01-01T17:27:59.522Z"
+  },
+  "close": {
+   "mlHome": -119,
+   "mlAway": 101,
+   "spreadHome": -1.5,
+   "total": 216.5,
+   "book": "DraftKings",
+   "open": {
+    "mlHome": -139,
+    "mlAway": 117,
+    "spreadHome": -2.5,
+    "total": 219.5
+   }
+  }
  },
  {
   "id": "401910230",
@@ -30937,7 +31005,24 @@ const SEASON_LEDGER = [
   "source": "nb.ai",
   "engine": "2026-11-07.rotcap",
   "recordedAt": "2026-12-31T16:13:49.373Z",
-  "result": null
+  "result": {
+   "homeScore": 114,
+   "awayScore": 123,
+   "settledAt": "2027-01-01T17:27:59.522Z"
+  },
+  "close": {
+   "mlHome": 119,
+   "mlAway": -140,
+   "spreadHome": 2.5,
+   "total": 229.5,
+   "book": "DraftKings",
+   "open": {
+    "mlHome": 103,
+    "mlAway": -122,
+    "spreadHome": 1.5,
+    "total": 228.5
+   }
+  }
  },
  {
   "id": "401910231",
@@ -31049,7 +31134,24 @@ const SEASON_LEDGER = [
   "source": "nb.ai",
   "engine": "2026-11-07.rotcap",
   "recordedAt": "2026-12-31T16:13:49.374Z",
-  "result": null
+  "result": {
+   "homeScore": 105,
+   "awayScore": 129,
+   "settledAt": "2027-01-01T17:27:59.522Z"
+  },
+  "close": {
+   "mlHome": 170,
+   "mlAway": -204,
+   "spreadHome": 5.5,
+   "total": 224.5,
+   "book": "DraftKings",
+   "open": {
+    "mlHome": 159,
+    "mlAway": -191,
+    "spreadHome": 4.5,
+    "total": 225.5
+   }
+  }
  },
  {
   "id": "401910232",
@@ -31161,7 +31263,24 @@ const SEASON_LEDGER = [
   "source": "nb.ai",
   "engine": "2026-11-07.rotcap",
   "recordedAt": "2026-12-31T16:13:49.376Z",
-  "result": null
+  "result": {
+   "homeScore": 111,
+   "awayScore": 116,
+   "settledAt": "2027-01-01T17:27:59.568Z"
+  },
+  "close": {
+   "mlHome": 465,
+   "mlAway": -640,
+   "spreadHome": 11.5,
+   "total": 226.5,
+   "book": "DraftKings",
+   "open": {
+    "mlHome": 447,
+    "mlAway": -610,
+    "spreadHome": 12.5,
+    "total": 227.5
+   }
+  }
  },
  {
   "id": "401910233",
@@ -31273,7 +31392,24 @@ const SEASON_LEDGER = [
   "source": "nb.ai",
   "engine": "2026-11-07.rotcap",
   "recordedAt": "2026-12-31T16:13:49.377Z",
-  "result": null
+  "result": {
+   "homeScore": 114,
+   "awayScore": 109,
+   "settledAt": "2027-01-01T17:27:59.568Z"
+  },
+  "close": {
+   "mlHome": -141,
+   "mlAway": 119,
+   "spreadHome": -2.5,
+   "total": 224.5,
+   "book": "DraftKings",
+   "open": {
+    "mlHome": -126,
+    "mlAway": 106,
+    "spreadHome": -1.5,
+    "total": 230.5
+   }
+  }
  },
  {
   "id": "401910234",
@@ -31385,6 +31521,702 @@ const SEASON_LEDGER = [
   "source": "nb.ai",
   "engine": "2026-11-07.rotcap",
   "recordedAt": "2026-12-31T16:13:49.379Z",
+  "result": {
+   "homeScore": 121,
+   "awayScore": 102,
+   "settledAt": "2027-01-01T17:27:59.568Z"
+  },
+  "close": {
+   "mlHome": 105,
+   "mlAway": -124,
+   "spreadHome": 1.5,
+   "total": 215.5,
+   "book": "DraftKings",
+   "open": {
+    "mlHome": 111,
+    "mlAway": -131,
+    "spreadHome": 2.5,
+    "total": 212.5
+   }
+  }
+ },
+ {
+  "id": "401910235",
+  "date": "2027-01-01",
+  "tip": "2027-01-01T22:00Z",
+  "home": "WSH",
+  "away": "SA",
+  "pOurs": 0.1407,
+  "marginOurs": -13.46,
+  "totalOurs": 217.2,
+  "pOursClean": 0.1313,
+  "marginOursClean": -14,
+  "totalOursClean": 219.7,
+  "pOursAdj": null,
+  "marginOursAdj": null,
+  "totalOursAdj": null,
+  "trust": {
+   "side": "away",
+   "p": 0.8687,
+   "ml": -690,
+   "implied": 0.8734,
+   "edge": -0.0047,
+   "gap": -1.5,
+   "driver": "change",
+   "rule": null,
+   "minEdge": 0.03,
+   "book": "DraftKings",
+   "comps": {
+    "prior": -5.47,
+    "current": -10.73,
+    "absent": 0.97,
+    "change": -2.8,
+    "aging": -0.19,
+    "fit": 0.22,
+    "rest": 2,
+    "hca": 2
+   }
+  },
+  "late": {
+   "home": "WSH",
+   "away": "SA",
+   "tip": "2027-01-01T22:00Z",
+   "pEve": 0.1061,
+   "pNow": 0.1561,
+   "marginEve": -15.59,
+   "marginNow": -12.63,
+   "flip": false,
+   "side": "away",
+   "compsEve": {
+    "prior": -5.51,
+    "current": -10.46,
+    "absent": -1.42,
+    "change": -2.22,
+    "aging": -0.21,
+    "fit": 0.23,
+    "rest": 2,
+    "hca": 2
+   },
+   "compsNow": {
+    "prior": -5.47,
+    "current": -10.73,
+    "absent": 0.3,
+    "change": -0.39,
+    "aging": -0.2,
+    "fit": -0.14,
+    "rest": 2,
+    "hca": 2
+   },
+   "reportEve": "Injury-Report_2026-12-31_08_30PM.pdf",
+   "reportNow": "Injury-Report_2027-01-01_12_00PM.pdf",
+   "engine": "2026-11-07.rotcap",
+   "spec": "replay-9"
+  },
+  "pOursReport": 0.1405,
+  "report": {
+   "name": "Injury-Report_2027-01-01_12_00PM.pdf",
+   "margin": -13.47,
+   "changes": [
+    {
+     "team": "WSH",
+     "name": "Anthony Gill",
+     "from": "Available",
+     "to": "Out"
+    }
+   ]
+  },
+  "b2b": {
+   "spec": "b2b-1",
+   "home": {
+    "b2b": false,
+    "split": -5.493,
+    "nB2b": 6,
+    "nRest": 28,
+    "n": 34
+   },
+   "away": {
+    "b2b": true,
+    "split": -0.344,
+    "nB2b": 6,
+    "nRest": 31,
+    "n": 37
+   },
+   "feature": 0.344,
+   "shift": 0.096,
+   "pOurs": 0.1424
+  },
+  "pFriend": 0.3516,
+  "pMarket": 0.1607,
+  "pBlend": 0.2296,
+  "mlHome": 498,
+  "mlAway": -690,
+  "spreadHome": 12.5,
+  "totalMarket": 217.5,
+  "book": "DraftKings",
+  "feedVersion": "0.6",
+  "source": "nb.ai",
+  "engine": "2026-11-07.rotcap",
+  "recordedAt": "2027-01-01T17:28:14.885Z",
+  "result": null
+ },
+ {
+  "id": "401910236",
+  "date": "2027-01-01",
+  "tip": "2027-01-02T00:30Z",
+  "home": "DET",
+  "away": "ORL",
+  "pOurs": 0.7147,
+  "marginOurs": 7.09,
+  "totalOurs": 210.8,
+  "pOursClean": 0.759,
+  "marginOursClean": 8.79,
+  "totalOursClean": 212.5,
+  "pOursAdj": null,
+  "marginOursAdj": null,
+  "totalOursAdj": null,
+  "trust": {
+   "side": "home",
+   "p": 0.759,
+   "ml": -268,
+   "implied": 0.7283,
+   "edge": 0.0307,
+   "gap": 1.29,
+   "driver": "current",
+   "rule": null,
+   "minEdge": 0.03,
+   "book": "DraftKings",
+   "comps": {
+    "prior": 2.14,
+    "current": 1.51,
+    "absent": 0.41,
+    "change": 0.96,
+    "aging": -0.06,
+    "fit": -0.17,
+    "rest": 2,
+    "hca": 2
+   }
+  },
+  "late": {
+   "home": "DET",
+   "away": "ORL",
+   "tip": "2027-01-02T00:30Z",
+   "pEve": 0.7724,
+   "pNow": 0.7587,
+   "marginEve": 9.34,
+   "marginNow": 8.78,
+   "flip": false,
+   "side": "home",
+   "compsEve": {
+    "prior": 2.14,
+    "current": 1.97,
+    "absent": -2.29,
+    "change": 3.76,
+    "aging": -0.06,
+    "fit": -0.18,
+    "rest": 2,
+    "hca": 2
+   },
+   "compsNow": {
+    "prior": 2.14,
+    "current": 1.51,
+    "absent": -2.3,
+    "change": 3.66,
+    "aging": -0.06,
+    "fit": -0.17,
+    "rest": 2,
+    "hca": 2
+   },
+   "reportEve": "Injury-Report_2026-12-31_08_30PM.pdf",
+   "reportNow": "Injury-Report_2027-01-01_12_00PM.pdf",
+   "engine": "2026-11-07.rotcap",
+   "spec": "replay-9"
+  },
+  "pOursReport": 0.7147,
+  "report": {
+   "name": "Injury-Report_2027-01-01_12_00PM.pdf",
+   "margin": 7.09,
+   "changes": []
+  },
+  "b2b": {
+   "spec": "b2b-1",
+   "home": {
+    "b2b": false,
+    "split": -0.508,
+    "nB2b": 7,
+    "nRest": 26,
+    "n": 33
+   },
+   "away": {
+    "b2b": true,
+    "split": 2.548,
+    "nB2b": 5,
+    "nRest": 28,
+    "n": 33
+   },
+   "feature": -2.548,
+   "shift": -0.713,
+   "pOurs": 0.695
+  },
+  "pFriend": 0.6174,
+  "pMarket": 0.6997,
+  "pBlend": 0.6678,
+  "mlHome": -268,
+  "mlAway": 220,
+  "spreadHome": -7.5,
+  "totalMarket": 211.5,
+  "book": "DraftKings",
+  "feedVersion": "0.6",
+  "source": "nb.ai",
+  "engine": "2026-11-07.rotcap",
+  "recordedAt": "2027-01-01T17:28:14.887Z",
+  "result": null
+ },
+ {
+  "id": "401910237",
+  "date": "2027-01-01",
+  "tip": "2027-01-02T00:30Z",
+  "home": "TOR",
+  "away": "LAC",
+  "pOurs": 0.7451,
+  "marginOurs": 8.24,
+  "totalOurs": 217.8,
+  "pOursClean": 0.7247,
+  "marginOursClean": 7.46,
+  "totalOursClean": 220.6,
+  "pOursAdj": null,
+  "marginOursAdj": null,
+  "totalOursAdj": null,
+  "trust": {
+   "side": "away",
+   "p": 0.2753,
+   "ml": 277,
+   "implied": 0.2653,
+   "edge": 0.01,
+   "gap": -1.04,
+   "driver": null,
+   "rule": null,
+   "minEdge": 0.03,
+   "book": "DraftKings",
+   "comps": {
+    "prior": 0.47,
+    "current": 4.54,
+    "absent": -3.79,
+    "change": 1.69,
+    "aging": 0.31,
+    "fit": 0.24,
+    "rest": 2,
+    "hca": 2
+   }
+  },
+  "late": {
+   "home": "TOR",
+   "away": "LAC",
+   "tip": "2027-01-02T00:30Z",
+   "pEve": 0.7049,
+   "pNow": 0.7252,
+   "marginEve": 6.73,
+   "marginNow": 7.48,
+   "flip": false,
+   "side": "home",
+   "compsEve": {
+    "prior": 0.46,
+    "current": 4.4,
+    "absent": -3.7,
+    "change": 1,
+    "aging": 0.31,
+    "fit": 0.26,
+    "rest": 2,
+    "hca": 2
+   },
+   "compsNow": {
+    "prior": 0.47,
+    "current": 4.54,
+    "absent": -3.58,
+    "change": 1.41,
+    "aging": 0.3,
+    "fit": 0.34,
+    "rest": 2,
+    "hca": 2
+   },
+   "reportEve": "Injury-Report_2026-12-31_08_30PM.pdf",
+   "reportNow": "Injury-Report_2027-01-01_12_00PM.pdf",
+   "engine": "2026-11-07.rotcap",
+   "spec": "replay-9"
+  },
+  "pOursReport": 0.7451,
+  "report": {
+   "name": "Injury-Report_2027-01-01_12_00PM.pdf",
+   "margin": 8.24,
+   "changes": []
+  },
+  "b2b": {
+   "spec": "b2b-1",
+   "home": {
+    "b2b": false,
+    "split": -7.826,
+    "nB2b": 6,
+    "nRest": 27,
+    "n": 33
+   },
+   "away": {
+    "b2b": true,
+    "split": -1.847,
+    "nB2b": 4,
+    "nRest": 29,
+    "n": 33
+   },
+   "feature": 1.847,
+   "shift": 0.517,
+   "pOurs": 0.7582
+  },
+  "pFriend": 0.5187,
+  "pMarket": 0.7451,
+  "pBlend": 0.6396,
+  "mlHome": -345,
+  "mlAway": 277,
+  "spreadHome": -8.5,
+  "totalMarket": 218.5,
+  "book": "DraftKings",
+  "feedVersion": "0.6",
+  "source": "nb.ai",
+  "engine": "2026-11-07.rotcap",
+  "recordedAt": "2027-01-01T17:28:14.889Z",
+  "result": null
+ },
+ {
+  "id": "401910238",
+  "date": "2027-01-01",
+  "tip": "2027-01-02T01:00Z",
+  "home": "MIL",
+  "away": "PHI",
+  "pOurs": 0.1594,
+  "marginOurs": -12.46,
+  "totalOurs": 225.5,
+  "pOursClean": 0.1658,
+  "marginOursClean": -12.14,
+  "totalOursClean": 226.9,
+  "pOursAdj": null,
+  "marginOursAdj": null,
+  "totalOursAdj": null,
+  "trust": {
+   "side": "home",
+   "p": 0.1658,
+   "ml": 446,
+   "implied": 0.1832,
+   "edge": -0.0174,
+   "gap": -0.64,
+   "driver": "absent",
+   "rule": null,
+   "minEdge": 0.03,
+   "book": "DraftKings",
+   "comps": {
+    "prior": -1.69,
+    "current": -7.16,
+    "absent": -0.26,
+    "change": -3.38,
+    "aging": -0.11,
+    "fit": -0.04,
+    "rest": -1.5,
+    "hca": 2
+   }
+  },
+  "late": {
+   "home": "MIL",
+   "away": "PHI",
+   "tip": "2027-01-02T01:00Z",
+   "pEve": 0.163,
+   "pNow": 0.1589,
+   "marginEve": -12.28,
+   "marginNow": -12.49,
+   "flip": false,
+   "side": "away",
+   "compsEve": {
+    "prior": -1.72,
+    "current": -6.97,
+    "absent": -0.67,
+    "change": -3.13,
+    "aging": -0.13,
+    "fit": -0.16,
+    "rest": -1.5,
+    "hca": 2
+   },
+   "compsNow": {
+    "prior": -1.69,
+    "current": -7.16,
+    "absent": -0.5,
+    "change": -3.35,
+    "aging": -0.13,
+    "fit": -0.16,
+    "rest": -1.5,
+    "hca": 2
+   },
+   "reportEve": "Injury-Report_2026-12-31_08_30PM.pdf",
+   "reportNow": "Injury-Report_2027-01-01_12_00PM.pdf",
+   "engine": "2026-11-07.rotcap",
+   "spec": "replay-9"
+  },
+  "pOursReport": 0.1594,
+  "report": {
+   "name": "Injury-Report_2027-01-01_12_00PM.pdf",
+   "margin": -12.46,
+   "changes": []
+  },
+  "b2b": {
+   "spec": "b2b-1",
+   "home": {
+    "b2b": true,
+    "split": 2.89,
+    "nB2b": 5,
+    "nRest": 30,
+    "n": 35
+   },
+   "away": {
+    "b2b": false,
+    "split": -2.862,
+    "nB2b": 6,
+    "nRest": 28,
+    "n": 34
+   },
+   "feature": 2.89,
+   "shift": 0.809,
+   "pOurs": 0.1756
+  },
+  "pFriend": 0.337,
+  "pMarket": 0.1757,
+  "pBlend": 0.2369,
+  "mlHome": 446,
+  "mlAway": -610,
+  "spreadHome": 11.5,
+  "totalMarket": 228.5,
+  "book": "DraftKings",
+  "feedVersion": "0.6",
+  "source": "nb.ai",
+  "engine": "2026-11-07.rotcap",
+  "recordedAt": "2027-01-01T17:28:14.892Z",
+  "result": null
+ },
+ {
+  "id": "401910239",
+  "date": "2027-01-01",
+  "tip": "2027-01-02T01:30Z",
+  "home": "HOU",
+  "away": "DAL",
+  "pOurs": 0.856,
+  "marginOurs": 13.28,
+  "totalOurs": 221.9,
+  "pOursClean": 0.8734,
+  "marginOursClean": 14.28,
+  "totalOursClean": 222.8,
+  "pOursAdj": null,
+  "marginOursAdj": null,
+  "totalOursAdj": null,
+  "trust": {
+   "side": "away",
+   "p": 0.1266,
+   "ml": 600,
+   "implied": 0.1429,
+   "edge": -0.0163,
+   "gap": -0.22,
+   "driver": "fit",
+   "rule": null,
+   "minEdge": 0.03,
+   "book": "DraftKings",
+   "comps": {
+    "prior": 3.05,
+    "current": 2.83,
+    "absent": 5.75,
+    "change": 1.14,
+    "aging": 0.06,
+    "fit": -0.05,
+    "rest": -0.5,
+    "hca": 2
+   }
+  },
+  "late": {
+   "home": "HOU",
+   "away": "DAL",
+   "tip": "2027-01-02T01:30Z",
+   "pEve": 0.8733,
+   "pNow": 0.8733,
+   "marginEve": 14.27,
+   "marginNow": 14.27,
+   "flip": false,
+   "side": "home",
+   "compsEve": {
+    "prior": 3.05,
+    "current": 2.83,
+    "absent": 5.77,
+    "change": 1.11,
+    "aging": 0.06,
+    "fit": -0.05,
+    "rest": -0.5,
+    "hca": 2
+   },
+   "compsNow": {
+    "prior": 3.05,
+    "current": 2.83,
+    "absent": 5.77,
+    "change": 1.11,
+    "aging": 0.06,
+    "fit": -0.05,
+    "rest": -0.5,
+    "hca": 2
+   },
+   "reportEve": "Injury-Report_2026-12-31_08_30PM.pdf",
+   "reportNow": "Injury-Report_2027-01-01_12_00PM.pdf",
+   "engine": "2026-11-07.rotcap",
+   "spec": "replay-9"
+  },
+  "pOursReport": 0.856,
+  "report": {
+   "name": "Injury-Report_2027-01-01_12_00PM.pdf",
+   "margin": 13.28,
+   "changes": []
+  },
+  "b2b": {
+   "spec": "b2b-1",
+   "home": {
+    "b2b": false,
+    "split": -4.615,
+    "nB2b": 6,
+    "nRest": 27,
+    "n": 33
+   },
+   "away": {
+    "b2b": false,
+    "split": -8.125,
+    "nB2b": 6,
+    "nRest": 25,
+    "n": 31
+   },
+   "feature": 0,
+   "shift": 0,
+   "pOurs": 0.856
+  },
+  "pFriend": 0.7379,
+  "pMarket": 0.8627,
+  "pBlend": 0.8036,
+  "mlHome": -880,
+  "mlAway": 600,
+  "spreadHome": -14.5,
+  "totalMarket": 221.5,
+  "book": "DraftKings",
+  "feedVersion": "0.6",
+  "source": "nb.ai",
+  "engine": "2026-11-07.rotcap",
+  "recordedAt": "2027-01-01T17:28:14.893Z",
+  "result": null
+ },
+ {
+  "id": "401910240",
+  "date": "2027-01-01",
+  "tip": "2027-01-02T02:30Z",
+  "home": "UTAH",
+  "away": "BOS",
+  "pOurs": 0.1902,
+  "marginOurs": -10.96,
+  "totalOurs": 219.6,
+  "pOursClean": 0.1806,
+  "marginOursClean": -11.41,
+  "totalOursClean": 224.5,
+  "pOursAdj": null,
+  "marginOursAdj": null,
+  "totalOursAdj": null,
+  "trust": {
+   "side": "away",
+   "p": 0.8194,
+   "ml": -348,
+   "implied": 0.7768,
+   "edge": 0.0426,
+   "gap": -2.91,
+   "driver": "prior",
+   "rule": "R1",
+   "minEdge": 0.03,
+   "book": "DraftKings",
+   "comps": {
+    "prior": -4.45,
+    "current": -10.25,
+    "absent": -0.74,
+    "change": 1.38,
+    "aging": 0.24,
+    "fit": 0.41,
+    "rest": 0,
+    "hca": 2
+   }
+  },
+  "late": {
+   "home": "UTAH",
+   "away": "BOS",
+   "tip": "2027-01-02T02:30Z",
+   "pEve": 0.1804,
+   "pNow": 0.1804,
+   "marginEve": -11.42,
+   "marginNow": -11.42,
+   "flip": false,
+   "side": "away",
+   "compsEve": {
+    "prior": -4.45,
+    "current": -10.25,
+    "absent": -0.74,
+    "change": 1.38,
+    "aging": 0.24,
+    "fit": 0.4,
+    "rest": 0,
+    "hca": 2
+   },
+   "compsNow": {
+    "prior": -4.45,
+    "current": -10.25,
+    "absent": -0.74,
+    "change": 1.38,
+    "aging": 0.24,
+    "fit": 0.4,
+    "rest": 0,
+    "hca": 2
+   },
+   "reportEve": "Injury-Report_2026-12-31_08_30PM.pdf",
+   "reportNow": "Injury-Report_2027-01-01_12_00PM.pdf",
+   "engine": "2026-11-07.rotcap",
+   "spec": "replay-9"
+  },
+  "pOursReport": 0.1902,
+  "report": {
+   "name": "Injury-Report_2027-01-01_12_00PM.pdf",
+   "margin": -10.96,
+   "changes": []
+  },
+  "b2b": {
+   "spec": "b2b-1",
+   "home": {
+    "b2b": false,
+    "split": 1.265,
+    "nB2b": 5,
+    "nRest": 29,
+    "n": 34
+   },
+   "away": {
+    "b2b": false,
+    "split": -4.963,
+    "nB2b": 7,
+    "nRest": 27,
+    "n": 34
+   },
+   "feature": 0,
+   "shift": 0,
+   "pOurs": 0.1902
+  },
+  "pFriend": 0.4261,
+  "pMarket": 0.254,
+  "pBlend": 0.2946,
+  "mlHome": 278,
+  "mlAway": -348,
+  "spreadHome": 8.5,
+  "totalMarket": 226.5,
+  "book": "DraftKings",
+  "feedVersion": "0.6",
+  "source": "nb.ai",
+  "engine": "2026-11-07.rotcap",
+  "recordedAt": "2027-01-01T17:28:14.895Z",
   "result": null
  }
 ];
